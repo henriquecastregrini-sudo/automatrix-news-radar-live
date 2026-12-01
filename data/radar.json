@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:29:54.067Z",
-  "generatedLabel": "1 de dez. de 2026 · 04:29",
+  "generatedAt": "2026-12-01T11:39:27.044Z",
+  "generatedLabel": "1 de dez. de 2026 · 08:39",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -76,7 +76,7 @@
       "title": "Claude-BugHunter",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,5 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,6 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "broll": [
         "GitHub Trending",
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars": 30598,
-      "forks": 3119,
-      "issues": 24,
+      "stars": 30888,
+      "forks": 3149,
+      "issues": 36,
       "language": "Python",
       "pushedAt": "2026-12-01T04:35:35Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 1516,
+      "pushedLabel": "push há 7h",
+      "trendingStarsToday": 1590,
       "score": 76,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -102,7 +102,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,5 mil stars hoje",
+          "label": "GitHub Trending · 1,6 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -129,7 +129,7 @@
       "title": "firecrawl",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 794 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 814 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "broll": [
         "GitHub Trending",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 213977,
-      "forks": 11388,
+      "stars": 214104,
+      "forks": 11402,
       "issues": 854,
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T07:24:43Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 794,
+      "pushedAt": "2026-12-01T08:49:56Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 814,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -155,7 +155,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 794 stars hoje",
+          "label": "GitHub Trending · 814 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -191,14 +191,14 @@
         "vídeo demonstrativo"
       ],
       "url": "https://github.com/obra/superpowers",
-      "stars": 331074,
-      "forks": 29520,
+      "stars": 331256,
+      "forks": 29544,
       "issues": 378,
       "language": "Shell",
       "pushedAt": "2026-11-28T05:13:56Z",
       "pushedLabel": "push há 3d",
-      "trendingStarsToday": 911,
-      "score": 69,
+      "trendingStarsToday": 1020,
+      "score": 70,
       "social": [
         {
           "platform": "Reddit",
@@ -225,7 +225,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 911 stars hoje",
+          "label": "GitHub Trending · 1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -258,64 +258,11 @@
       "rank": 3
     },
     {
-      "repo": "HKUDS/CLI-Anything",
-      "title": "CLI-Anything",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 723 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 69029,
-      "forks": 6456,
-      "issues": 346,
-      "language": "Python",
-      "pushedAt": "2026-11-20T10:05:15Z",
-      "pushedLabel": "push há 11d",
-      "trendingStarsToday": 723,
-      "score": 65,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 723 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=HKUDS%20CLI-Anything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=CLI-Anything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=CLI-Anything%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "repo": "jingyaogong/minimind",
       "title": "minimind",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 681 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 696 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "broll": [
         "GitHub Trending",
@@ -324,13 +271,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/jingyaogong/minimind",
-      "stars": 73916,
-      "forks": 9785,
-      "issues": 74,
+      "stars": 74070,
+      "forks": 9820,
+      "issues": 77,
       "language": "Python",
       "pushedAt": "2026-11-26T08:55:11Z",
       "pushedLabel": "push há 5d",
-      "trendingStarsToday": 681,
+      "trendingStarsToday": 696,
       "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -341,7 +288,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 681 stars hoje",
+          "label": "GitHub Trending · 696 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -361,6 +308,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 4
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "title": "CLI-Anything",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 617 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "stars": 69134,
+      "forks": 6476,
+      "issues": 351,
+      "language": "Python",
+      "pushedAt": "2026-11-20T10:05:15Z",
+      "pushedLabel": "push há 11d",
+      "trendingStarsToday": 617,
+      "score": 64,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 617 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=HKUDS%20CLI-Anything%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=CLI-Anything%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=CLI-Anything%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 5
     },
     {
@@ -368,7 +368,7 @@
       "title": "openvino",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 143 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 165 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "broll": [
         "GitHub Trending",
@@ -377,14 +377,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/openvinotoolkit/openvino",
-      "stars": 13364,
-      "forks": 3993,
-      "issues": 1275,
+      "stars": 13393,
+      "forks": 4006,
+      "issues": 1271,
       "language": "C++",
-      "pushedAt": "2026-12-01T06:22:53Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 143,
-      "score": 59,
+      "pushedAt": "2026-12-01T11:38:44Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 165,
+      "score": 60,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -394,7 +394,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 143 stars hoje",
+          "label": "GitHub Trending · 165 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -429,12 +429,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31289,
+      "stars": 31298,
       "forks": 3070,
-      "issues": 864,
+      "issues": 867,
       "language": "TypeScript",
       "pushedAt": "2026-12-01T02:15:48Z",
-      "pushedLabel": "push há 5h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -476,9 +476,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116304,
-      "forks": 10477,
-      "issues": 176,
+      "stars": 116349,
+      "forks": 10481,
+      "issues": 177,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
       "pushedLabel": "push há 7d",
@@ -545,7 +545,7 @@
       "title": "Compare AI models side by side in a spreadsheet format",
       "url": "https://news.ycombinator.com/item?id=50703208",
       "relatedUrl": "https://gentable.ai/",
-      "points": 46,
+      "points": 49,
       "comments": 12,
       "publishedAt": "2026-11-30T17:47:14Z",
       "source": "Hacker News official API"
@@ -599,51 +599,51 @@
   "trending": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "starsToday": 1516
+      "starsToday": 1590
     },
     {
       "repo": "obra/superpowers",
-      "starsToday": 911
+      "starsToday": 1020
     },
     {
       "repo": "HKUDS/CLI-Anything",
-      "starsToday": 723
+      "starsToday": 617
     },
     {
       "repo": "jingyaogong/minimind",
-      "starsToday": 681
+      "starsToday": 696
     },
     {
       "repo": "cursor/plugins",
-      "starsToday": 247
+      "starsToday": 231
     },
     {
       "repo": "firecrawl/firecrawl",
-      "starsToday": 794
+      "starsToday": 814
     },
     {
       "repo": "nginx/nginx",
-      "starsToday": 143
+      "starsToday": 145
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "starsToday": 143
+      "starsToday": 165
     },
     {
       "repo": "cathrynlavery/diagram-design",
-      "starsToday": 683
+      "starsToday": 893
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "starsToday": 763
+      "starsToday": 754
     },
     {
       "repo": "google-labs-code/stitch-skills",
-      "starsToday": 571
+      "starsToday": 468
     },
     {
       "repo": "mjmirza/app-store-compliance",
-      "starsToday": 538
+      "starsToday": 569
     }
   ],
   "monitored": [
@@ -660,12 +660,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31289,
+      "stars": 31298,
       "forks": 3070,
-      "issues": 864,
+      "issues": 867,
       "language": "TypeScript",
       "pushedAt": "2026-12-01T02:15:48Z",
-      "pushedLabel": "push há 5h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -707,9 +707,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116304,
-      "forks": 10477,
-      "issues": 176,
+      "stars": 116349,
+      "forks": 10481,
+      "issues": 177,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
       "pushedLabel": "push há 7d",
