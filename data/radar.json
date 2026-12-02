@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T11:39:27.044Z",
-  "generatedLabel": "1 de dez. de 2026 · 08:39",
+  "generatedAt": "2026-12-02T08:19:04.019Z",
+  "generatedLabel": "2 de dez. de 2026 · 05:19",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars": 30888,
-      "forks": 3149,
-      "issues": 36,
+      "stars": 32203,
+      "forks": 3247,
+      "issues": 20,
       "language": "Python",
-      "pushedAt": "2026-12-01T04:35:35Z",
-      "pushedLabel": "push há 7h",
-      "trendingStarsToday": 1590,
+      "pushedAt": "2026-12-02T07:01:33Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 1587,
       "score": 76,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,12 +138,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 214104,
-      "forks": 11402,
-      "issues": 854,
+      "stars": 214805,
+      "forks": 11448,
+      "issues": 857,
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T08:49:56Z",
-      "pushedLabel": "push há 3h",
+      "pushedAt": "2026-12-02T06:47:07Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": 814,
       "score": 75,
       "social": [],
@@ -191,13 +191,13 @@
         "vídeo demonstrativo"
       ],
       "url": "https://github.com/obra/superpowers",
-      "stars": 331256,
-      "forks": 29544,
-      "issues": 378,
+      "stars": 330846,
+      "forks": 29616,
+      "issues": 382,
       "language": "Shell",
       "pushedAt": "2026-11-28T05:13:56Z",
-      "pushedLabel": "push há 3d",
-      "trendingStarsToday": 1020,
+      "pushedLabel": "push há 4d",
+      "trendingStarsToday": 1022,
       "score": 70,
       "social": [
         {
@@ -262,7 +262,7 @@
       "title": "minimind",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 696 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 699 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "broll": [
         "GitHub Trending",
@@ -271,13 +271,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/jingyaogong/minimind",
-      "stars": 74070,
-      "forks": 9820,
-      "issues": 77,
+      "stars": 74511,
+      "forks": 9888,
+      "issues": 81,
       "language": "Python",
       "pushedAt": "2026-11-26T08:55:11Z",
-      "pushedLabel": "push há 5d",
-      "trendingStarsToday": 696,
+      "pushedLabel": "push há 6d",
+      "trendingStarsToday": 699,
       "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -288,7 +288,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 696 stars hoje",
+          "label": "GitHub Trending · 699 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -315,7 +315,7 @@
       "title": "CLI-Anything",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 617 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 618 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "broll": [
         "GitHub Trending",
@@ -324,13 +324,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 69134,
-      "forks": 6476,
-      "issues": 351,
+      "stars": 69623,
+      "forks": 6539,
+      "issues": 368,
       "language": "Python",
       "pushedAt": "2026-11-20T10:05:15Z",
-      "pushedLabel": "push há 11d",
-      "trendingStarsToday": 617,
+      "pushedLabel": "push há 12d",
+      "trendingStarsToday": 618,
       "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -341,7 +341,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 617 stars hoje",
+          "label": "GitHub Trending · 618 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -368,7 +368,7 @@
       "title": "openvino",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 165 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 164 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "broll": [
         "GitHub Trending",
@@ -377,13 +377,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/openvinotoolkit/openvino",
-      "stars": 13393,
-      "forks": 4006,
-      "issues": 1271,
+      "stars": 13529,
+      "forks": 4031,
+      "issues": 1278,
       "language": "C++",
-      "pushedAt": "2026-12-01T11:38:44Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 165,
+      "pushedAt": "2026-12-02T06:58:04Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 164,
       "score": 60,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -394,7 +394,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 165 stars hoje",
+          "label": "GitHub Trending · 164 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -429,12 +429,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31298,
-      "forks": 3070,
-      "issues": 867,
+      "stars": 31308,
+      "forks": 3077,
+      "issues": 874,
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T02:15:48Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-02T07:49:44Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -476,12 +476,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116349,
-      "forks": 10481,
-      "issues": 177,
+      "stars": 116566,
+      "forks": 10502,
+      "issues": 176,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 7d",
+      "pushedLabel": "push há 8d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -542,80 +542,80 @@
   ],
   "news": [
     {
+      "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+      "url": "https://news.ycombinator.com/item?id=50716524",
+      "relatedUrl": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
+      "points": 11,
+      "comments": 1,
+      "publishedAt": "2026-12-01T15:55:17Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+      "url": "https://news.ycombinator.com/item?id=50720923",
+      "relatedUrl": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "points": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-01T20:57:22Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+      "url": "https://news.ycombinator.com/item?id=50719147",
+      "relatedUrl": "https://github.com/summationai/sandprobe",
+      "points": 10,
+      "comments": 0,
+      "publishedAt": "2026-12-01T18:43:04Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "One: Let AI agents use your apps without handing over credentials",
+      "url": "https://news.ycombinator.com/item?id=50718707",
+      "relatedUrl": "https://www.withone.ai/blog/introducing-one-trust-layer-for-ai-agents",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-01T18:12:45Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Compare AI models side by side in a spreadsheet format",
       "url": "https://news.ycombinator.com/item?id=50703208",
       "relatedUrl": "https://gentable.ai/",
-      "points": 49,
+      "points": 50,
       "comments": 12,
       "publishedAt": "2026-11-30T17:47:14Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Inside Google's Plan to Turn Search into a Personal AI Agent",
-      "url": "https://news.ycombinator.com/item?id=50701422",
-      "relatedUrl": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "points": 6,
-      "comments": 2,
-      "publishedAt": "2026-11-30T15:51:34Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://news.ycombinator.com/item?id=50705609",
-      "relatedUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "points": 2,
-      "comments": 2,
-      "publishedAt": "2026-11-30T20:17:41Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
-      "url": "https://news.ycombinator.com/item?id=50698716",
-      "relatedUrl": "https://github.com/JustVugg/bunshin",
-      "points": 6,
-      "comments": 0,
-      "publishedAt": "2026-11-30T11:52:48Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://news.ycombinator.com/item?id=50687817",
-      "relatedUrl": "https://pequalnp.com/pnp",
-      "points": 94,
-      "comments": 88,
-      "publishedAt": "2026-11-29T13:43:04Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Agentic AI Native OS Veda Comes with Full Agentic Mode",
-      "url": "https://news.ycombinator.com/item?id=50689417",
-      "relatedUrl": "https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417",
-      "points": 2,
-      "comments": 2,
-      "publishedAt": "2026-11-29T16:26:59Z",
+      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "url": "https://news.ycombinator.com/item?id=50701614",
+      "relatedUrl": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "points": 26,
+      "comments": 8,
+      "publishedAt": "2026-11-30T16:07:12Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "elementalsouls/Claude-BugHunter",
-      "starsToday": 1590
+      "starsToday": 1587
     },
     {
       "repo": "obra/superpowers",
-      "starsToday": 1020
+      "starsToday": 1022
     },
     {
       "repo": "HKUDS/CLI-Anything",
-      "starsToday": 617
+      "starsToday": 618
     },
     {
       "repo": "jingyaogong/minimind",
-      "starsToday": 696
+      "starsToday": 699
     },
     {
       "repo": "cursor/plugins",
-      "starsToday": 231
+      "starsToday": 228
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -627,23 +627,23 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "starsToday": 165
+      "starsToday": 164
     },
     {
       "repo": "cathrynlavery/diagram-design",
-      "starsToday": 893
+      "starsToday": 897
     },
     {
       "repo": "mvanhorn/last30days-skill",
-      "starsToday": 754
+      "starsToday": 757
     },
     {
       "repo": "google-labs-code/stitch-skills",
-      "starsToday": 468
+      "starsToday": 465
     },
     {
       "repo": "mjmirza/app-store-compliance",
-      "starsToday": 569
+      "starsToday": 571
     }
   ],
   "monitored": [
@@ -660,12 +660,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31298,
-      "forks": 3070,
-      "issues": 867,
+      "stars": 31308,
+      "forks": 3077,
+      "issues": 874,
       "language": "TypeScript",
-      "pushedAt": "2026-12-01T02:15:48Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-02T07:49:44Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -707,12 +707,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116349,
-      "forks": 10481,
-      "issues": 177,
+      "stars": 116566,
+      "forks": 10502,
+      "issues": 176,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 7d",
+      "pushedLabel": "push há 8d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
