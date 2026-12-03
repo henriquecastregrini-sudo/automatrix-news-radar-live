@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T12:58:32.013Z",
-  "generatedLabel": "3 de dez. de 2026 · 09:58",
+  "generatedAt": "2026-12-03T18:36:36.546Z",
+  "generatedLabel": "3 de dez. de 2026 · 15:36",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -90,7 +90,7 @@
       "issues": 873,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T09:04:56Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": 969,
       "score": 76,
       "social": [],
@@ -143,7 +143,7 @@
       "issues": 14,
       "language": "Python",
       "pushedAt": "2026-12-03T08:56:13Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": 1418,
       "score": 75,
       "social": [],
@@ -196,7 +196,7 @@
       "issues": 388,
       "language": "Shell",
       "pushedAt": "2026-11-28T05:13:56Z",
-      "pushedLabel": "push há 5d",
+      "pushedLabel": "push há 6d",
       "trendingStarsToday": 906,
       "score": 69,
       "social": [
@@ -382,7 +382,7 @@
       "issues": 1299,
       "language": "C++",
       "pushedAt": "2026-12-03T12:40:53Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 128,
       "score": 58,
       "social": [],
@@ -434,7 +434,7 @@
       "issues": 858,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T02:17:08Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -551,11 +551,20 @@
       "source": "Hacker News official API"
     },
     {
+      "title": "One AI agent does the work, another reviews it, a human signs off",
+      "url": "https://news.ycombinator.com/item?id=50749806",
+      "relatedUrl": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-03T17:58:50Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
       "url": "https://news.ycombinator.com/item?id=50733032",
       "relatedUrl": "https://pumpup.com",
       "points": 19,
-      "comments": 17,
+      "comments": 18,
       "publishedAt": "2026-12-02T18:12:40Z",
       "source": "Hacker News official API"
     },
@@ -569,12 +578,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
-      "url": "https://news.ycombinator.com/item?id=50716524",
-      "relatedUrl": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
-      "points": 11,
-      "comments": 1,
-      "publishedAt": "2026-12-01T15:55:17Z",
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "url": "https://news.ycombinator.com/item?id=50732905",
+      "relatedUrl": "https://getresident.app",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-02T18:03:35Z",
       "source": "Hacker News official API"
     },
     {
@@ -584,15 +593,6 @@
       "points": 6,
       "comments": 2,
       "publishedAt": "2026-12-01T20:57:22Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
-      "url": "https://news.ycombinator.com/item?id=50719147",
-      "relatedUrl": "https://github.com/summationai/sandprobe",
-      "points": 10,
-      "comments": 0,
-      "publishedAt": "2026-12-01T18:43:04Z",
       "source": "Hacker News official API"
     }
   ],
@@ -665,7 +665,7 @@
       "issues": 858,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T02:17:08Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
