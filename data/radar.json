@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:02:31.051Z",
-  "generatedLabel": "3 de dez. de 2026 · 19:02",
+  "generatedAt": "2026-12-04T11:29:23.837Z",
+  "generatedLabel": "4 de dez. de 2026 · 08:29",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,349 +72,336 @@
   ],
   "repos": [
     {
-      "repo": "firecrawl/firecrawl",
-      "title": "firecrawl",
-      "type": "Novo no GitHub Trending",
+      "repo": "mattpocock/skills",
+      "title": "Skills para agentes",
+      "type": "Skills para agentes",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 969 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "hook": "O jeito de programar com IA mudou: quem ainda usa só prompt está ficando para trás.",
+      "thesis": "Conhecimento de engenharia virou infraestrutura reutilizável para agentes.",
       "broll": [
+        "README",
+        "diretório .agents",
         "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
+        "vídeo do criador"
       ],
-      "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 216189,
-      "forks": 11532,
-      "issues": 877,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-03T20:34:25Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 969,
-      "score": 76,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 969 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=firecrawl%20firecrawl%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=firecrawl%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=firecrawl%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "title": "Claude-BugHunter",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,4 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars": 34352,
-      "forks": 3362,
-      "issues": 15,
-      "language": "Python",
-      "pushedAt": "2026-12-03T08:56:13Z",
-      "pushedLabel": "push há 13h",
-      "trendingStarsToday": 1418,
-      "score": 75,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,4 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=elementalsouls%20Claude-BugHunter%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Claude-BugHunter%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Claude-BugHunter%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "repo": "obra/superpowers",
-      "title": "Superpowers",
-      "type": "Metodologia para agentes",
-      "status": "Gravar agora",
-      "hook": "Este projeto tenta acabar com o vibe coding: o agente precisa planejar, testar e revisar antes de dizer que terminou.",
-      "thesis": "Skills em Markdown estão virando uma camada de engenharia reutilizável entre Claude, Codex, Cursor e outros agentes.",
-      "broll": [
-        "fluxo brainstorming → plano → TDD",
-        "lista de skills",
-        "README",
-        "vídeo demonstrativo"
-      ],
-      "url": "https://github.com/obra/superpowers",
-      "stars": 332213,
-      "forks": 29720,
-      "issues": 389,
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 338912,
+      "forks": 28603,
+      "issues": 253,
       "language": "Shell",
-      "pushedAt": "2026-11-28T05:13:56Z",
-      "pushedLabel": "push há 6d",
-      "trendingStarsToday": 906,
-      "score": 69,
+      "pushedAt": "2026-12-04T09:07:10Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 743,
+      "score": 75,
       "social": [
         {
+          "platform": "YouTube · métrica via espelho",
+          "label": "Matt Pocock · lançamento skills v1.3 (/pr, /implement-spec, /retro) · 214,1k views e 3,6k likes exibidos por espelho em 08 OUT; página nativa do YouTube limitou a verificação",
+          "url": "https://www.youtube.com/watch?v=BsJGo1wFTvQ",
+          "views": 214144,
+          "likes": 3600,
+          "publishedAt": "2026-10-05",
+          "verifiedAt": "08 OUT 2026"
+        },
+        {
           "platform": "Reddit",
-          "label": "r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
-          "engagement": 324,
-          "publishedAt": "2026-09-26",
+          "label": "r/claudeskills · usuários comparam Matt Pocock, Superpowers e OpenSpec; discussão sobre utilidade vs. custo de contexto · 85 votos públicos · publicado 03 OUT",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1wwqyom/matt_pocock_superpowers_openspec_do_you_pick_one/",
+          "engagement": 85,
+          "publishedAt": "2026-10-03",
+          "verifiedAt": "07 OUT 2026"
+        },
+        {
+          "platform": "Reddit",
+          "label": "r/AgentSkills · comparação de packs de skills que inclui mattpocock/skills · 105 votos públicos · publicado 05 SET",
+          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
+          "engagement": 105,
+          "publishedAt": "2026-09-05",
           "verifiedAt": "01 OUT 2026"
         },
         {
-          "platform": "Bilibili",
-          "label": "Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
-          "views": 17000,
-          "publishedAt": "2026-03-04",
-          "verifiedAt": "09 SET 2026"
+          "platform": "Reddit",
+          "label": "r/ClaudeAI · skills com subagentes especialistas · 3 votos públicos · publicado 23 SET",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1wnszxk/matt_pococks_skills_my_own_specialist_subagents/",
+          "engagement": 3,
+          "publishedAt": "2026-09-23",
+          "verifiedAt": "25 SET 2026"
+        },
+        {
+          "platform": "YouTube",
+          "label": "Matt Pocock · workflow completo · 424k views · publicado 16 JUL",
+          "url": "https://www.youtube.com/watch?v=M6mYodf0dJM",
+          "views": 424060,
+          "publishedAt": "2026-07-16",
+          "verifiedAt": "07 SET 2026"
         }
       ],
       "socialStatus": "somente referência histórica — sem prova social recente",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/obra/superpowers",
+          "url": "https://github.com/mattpocock/skills",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 906 stars hoje",
+          "label": "GitHub Trending · 743 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
-          "label": "Reddit · r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
+          "label": "YouTube · métrica via espelho · Matt Pocock · lançamento skills v1.3 (/pr, /implement-spec, /retro) · 214,1k views e 3,6k likes exibidos por espelho em 08 OUT; página nativa do YouTube limitou a verificação",
+          "url": "https://www.youtube.com/watch?v=BsJGo1wFTvQ",
           "kind": "social"
         },
         {
-          "label": "Bilibili · Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
+          "label": "Reddit · r/claudeskills · usuários comparam Matt Pocock, Superpowers e OpenSpec; discussão sobre utilidade vs. custo de contexto · 85 votos públicos · publicado 03 OUT",
+          "url": "https://www.reddit.com/r/claudeskills/comments/1wwqyom/matt_pocock_superpowers_openspec_do_you_pick_one/",
+          "kind": "social"
+        },
+        {
+          "label": "Reddit · r/AgentSkills · comparação de packs de skills que inclui mattpocock/skills · 105 votos públicos · publicado 05 SET",
+          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
+          "kind": "social"
+        },
+        {
+          "label": "Reddit · r/ClaudeAI · skills com subagentes especialistas · 3 votos públicos · publicado 23 SET",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1wnszxk/matt_pococks_skills_my_own_specialist_subagents/",
+          "kind": "social"
+        },
+        {
+          "label": "YouTube · Matt Pocock · workflow completo · 424k views · publicado 16 JUL",
+          "url": "https://www.youtube.com/watch?v=M6mYodf0dJM",
           "kind": "social"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=obra%20superpowers%20AI",
+          "url": "https://www.youtube.com/results?search_query=mattpocock%20skills%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Superpowers%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Skills%20para%20agentes%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Superpowers%20AI",
+          "url": "https://www.tiktok.com/search?q=Skills%20para%20agentes%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "repo": "thesysdev/openui",
+      "title": "openui",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 222 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "The Open Standard for Generative UI",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 16695,
+      "forks": 1143,
+      "issues": 226,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T11:20:50Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 222,
+      "score": 62,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thesysdev/openui",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 222 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=thesysdev%20openui%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=openui%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=openui%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "chrome-devtools-mcp",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 156 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Chrome DevTools for coding agents",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60438,
+      "forks": 4859,
+      "issues": 75,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-03T15:55:33Z",
+      "pushedLabel": "push há 20h",
+      "trendingStarsToday": 156,
+      "score": 62,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 156 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=ChromeDevTools%20chrome-devtools-mcp%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=chrome-devtools-mcp%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=chrome-devtools-mcp%20AI",
           "kind": "busca"
         }
       ],
       "rank": 3
     },
     {
-      "repo": "HKUDS/CLI-Anything",
-      "title": "CLI-Anything",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 588 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "stars": 70487,
-      "forks": 6612,
-      "issues": 385,
-      "language": "Python",
-      "pushedAt": "2026-11-20T10:05:15Z",
-      "pushedLabel": "push há 14d",
-      "trendingStarsToday": 588,
-      "score": 64,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 588 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=HKUDS%20CLI-Anything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=CLI-Anything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=CLI-Anything%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "repo": "jingyaogong/minimind",
-      "title": "minimind",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 512 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/jingyaogong/minimind",
-      "stars": 75260,
-      "forks": 9971,
-      "issues": 75,
-      "language": "Python",
-      "pushedAt": "2026-11-26T08:55:11Z",
-      "pushedLabel": "push há 8d",
-      "trendingStarsToday": 512,
-      "score": 63,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/jingyaogong/minimind",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 512 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=jingyaogong%20minimind%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=minimind%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=minimind%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "title": "openvino",
+      "repo": "TauricResearch/TradingAgents",
+      "title": "TradingAgents",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 128 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "hook": "Este repositório ganhou 212 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "TradingAgents: Towards Agentic Finance Research",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "stars": 13732,
-      "forks": 4051,
-      "issues": 1303,
-      "language": "C++",
-      "pushedAt": "2026-12-03T21:22:56Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 128,
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 124713,
+      "forks": 23847,
+      "issues": 164,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-01T22:10:33Z",
+      "pushedLabel": "push há 3d",
+      "trendingStarsToday": 212,
       "score": 58,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/openvinotoolkit/openvino",
+          "url": "https://github.com/TauricResearch/TradingAgents",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 128 stars hoje",
+          "label": "GitHub Trending · 212 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=openvinotoolkit%20openvino%20AI",
+          "url": "https://www.youtube.com/results?search_query=TauricResearch%20TradingAgents%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=openvino%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TradingAgents%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=openvino%20AI",
+          "url": "https://www.tiktok.com/search?q=TradingAgents%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 4
+    },
+    {
+      "repo": "Infisical/infisical",
+      "title": "infisical",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 102 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/Infisical/infisical",
+      "stars": 31081,
+      "forks": 2517,
+      "issues": 895,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T10:28:01Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 102,
+      "score": 58,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Infisical/infisical",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 102 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=Infisical%20infisical%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=infisical%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=infisical%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 5
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -429,12 +416,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31330,
+      "stars": 31342,
       "forks": 3081,
-      "issues": 858,
+      "issues": 861,
       "language": "TypeScript",
-      "pushedAt": "2026-12-03T14:11:31Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-04T02:13:31Z",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -461,7 +448,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -476,12 +463,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116939,
-      "forks": 10559,
-      "issues": 180,
+      "stars": 117088,
+      "forks": 10562,
+      "issues": 183,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 9d",
+      "pushedLabel": "push há 10d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -537,10 +524,19 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 7
     }
   ],
   "news": [
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://news.ycombinator.com/item?id=50754860",
+      "relatedUrl": "https://drawsolve.com/blog/building-with-ai",
+      "points": 625,
+      "comments": 301,
+      "publishedAt": "2026-12-04T00:55:48Z",
+      "source": "Hacker News official API"
+    },
     {
       "title": "Pencils Down – AI agents that stop at every phase for human review",
       "url": "https://news.ycombinator.com/item?id=50742545",
@@ -548,6 +544,15 @@
       "points": 2,
       "comments": 4,
       "publishedAt": "2026-12-03T08:27:57Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "AI Agents Enable Mass Profiling",
+      "url": "https://news.ycombinator.com/item?id=50753414",
+      "relatedUrl": "https://arxiv.org/abs/2612.02638",
+      "points": 5,
+      "comments": 2,
+      "publishedAt": "2026-12-03T22:29:50Z",
       "source": "Hacker News official API"
     },
     {
@@ -560,12 +565,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
-      "url": "https://news.ycombinator.com/item?id=50748684",
-      "relatedUrl": "https://macotron.statico.io/",
-      "points": 6,
-      "comments": 0,
-      "publishedAt": "2026-12-03T16:54:58Z",
+      "title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+      "url": "https://news.ycombinator.com/item?id=50753963",
+      "relatedUrl": "https://www.pedbench.com",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-03T23:25:11Z",
       "source": "Hacker News official API"
     },
     {
@@ -576,74 +581,48 @@
       "comments": 19,
       "publishedAt": "2026-12-02T18:12:40Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone",
-      "url": "https://news.ycombinator.com/item?id=50727081",
-      "relatedUrl": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
-      "points": 5,
-      "comments": 4,
-      "publishedAt": "2026-12-02T09:40:37Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
-      "url": "https://news.ycombinator.com/item?id=50732905",
-      "relatedUrl": "https://getresident.app",
-      "points": 3,
-      "comments": 2,
-      "publishedAt": "2026-12-02T18:03:35Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "starsToday": 1418
+      "repo": "mattpocock/skills",
+      "starsToday": 743
     },
     {
-      "repo": "obra/superpowers",
-      "starsToday": 906
+      "repo": "bitcoin/bitcoin",
+      "starsToday": 47
     },
     {
-      "repo": "HKUDS/CLI-Anything",
-      "starsToday": 588
+      "repo": "thesysdev/openui",
+      "starsToday": 222
     },
     {
-      "repo": "jingyaogong/minimind",
-      "starsToday": 512
+      "repo": "andrewyng/openworker",
+      "starsToday": 291
+    },
+    {
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "starsToday": 58
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "starsToday": 134
+    },
+    {
+      "repo": "Infisical/infisical",
+      "starsToday": 102
     },
     {
       "repo": "cursor/plugins",
-      "starsToday": 287
+      "starsToday": 279
     },
     {
-      "repo": "firecrawl/firecrawl",
-      "starsToday": 969
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "starsToday": 156
     },
     {
-      "repo": "nginx/nginx",
-      "starsToday": 119
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "starsToday": 128
-    },
-    {
-      "repo": "cathrynlavery/diagram-design",
-      "starsToday": 761
-    },
-    {
-      "repo": "mvanhorn/last30days-skill",
-      "starsToday": 687
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "starsToday": 493
-    },
-    {
-      "repo": "mjmirza/app-store-compliance",
-      "starsToday": 399
+      "repo": "TauricResearch/TradingAgents",
+      "starsToday": 212
     }
   ],
   "monitored": [
@@ -660,12 +639,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31330,
+      "stars": 31342,
       "forks": 3081,
-      "issues": 858,
+      "issues": 861,
       "language": "TypeScript",
-      "pushedAt": "2026-12-03T14:11:31Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-04T02:13:31Z",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -692,7 +671,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -707,12 +686,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 116939,
-      "forks": 10559,
-      "issues": 180,
+      "stars": 117088,
+      "forks": 10562,
+      "issues": 183,
       "language": "Python",
       "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 9d",
+      "pushedLabel": "push há 10d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -768,7 +747,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 7
     }
   ]
 }
