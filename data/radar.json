@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:29:42.325Z",
-  "generatedLabel": "4 de dez. de 2026 · 16:29",
+  "generatedAt": "2026-12-04T23:38:25.312Z",
+  "generatedLabel": "4 de dez. de 2026 · 20:38",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,14 +85,14 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 338912,
-      "forks": 28603,
-      "issues": 253,
+      "stars": 339505,
+      "forks": 28683,
+      "issues": 248,
       "language": "Shell",
-      "pushedAt": "2026-12-04T09:07:10Z",
-      "pushedLabel": "push há 10h",
-      "trendingStarsToday": 743,
-      "score": 75,
+      "pushedAt": "2026-12-04T20:12:35Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 946,
+      "score": 77,
       "social": [
         {
           "platform": "YouTube · métrica via espelho",
@@ -144,7 +144,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 743 stars hoje",
+          "label": "GitHub Trending · 946 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -192,6 +192,59 @@
       "rank": 1
     },
     {
+      "repo": "TauricResearch/TradingAgents",
+      "title": "TradingAgents",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 212 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "TradingAgents: Towards Agentic Finance Research",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 125074,
+      "forks": 23913,
+      "issues": 159,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T19:03:17Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 212,
+      "score": 65,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 212 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TauricResearch%20TradingAgents%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TradingAgents%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TradingAgents%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 2
+    },
+    {
       "repo": "thesysdev/openui",
       "title": "openui",
       "type": "Novo no GitHub Trending",
@@ -205,12 +258,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 16695,
-      "forks": 1143,
-      "issues": 226,
+      "stars": 17155,
+      "forks": 1190,
+      "issues": 225,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T11:20:50Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-04T22:46:20Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": 222,
       "score": 62,
       "social": [],
@@ -242,7 +295,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -258,8 +311,8 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 60438,
-      "forks": 4859,
+      "stars": 60591,
+      "forks": 4900,
       "issues": 75,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T15:55:33Z",
@@ -295,59 +348,6 @@
           "kind": "busca"
         }
       ],
-      "rank": 3
-    },
-    {
-      "repo": "TauricResearch/TradingAgents",
-      "title": "TradingAgents",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 212 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "TradingAgents: Towards Agentic Finance Research",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 124713,
-      "forks": 23847,
-      "issues": 164,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-01T22:10:33Z",
-      "pushedLabel": "push há 3d",
-      "trendingStarsToday": 212,
-      "score": 58,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TauricResearch/TradingAgents",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 212 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TauricResearch%20TradingAgents%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TradingAgents%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TradingAgents%20AI",
-          "kind": "busca"
-        }
-      ],
       "rank": 4
     },
     {
@@ -364,12 +364,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Infisical/infisical",
-      "stars": 31081,
-      "forks": 2517,
-      "issues": 895,
+      "stars": 31335,
+      "forks": 2562,
+      "issues": 886,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T10:28:01Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-04T23:38:14Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 102,
       "score": 58,
       "social": [],
@@ -404,53 +404,6 @@
       "rank": 5
     },
     {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31342,
-      "forks": 3081,
-      "issues": 861,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-04T02:13:31Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
       "status": "Monitorar hoje",
@@ -463,14 +416,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117088,
-      "forks": 10562,
-      "issues": 183,
+      "stars": 117194,
+      "forks": 10579,
+      "issues": 185,
       "language": "Python",
-      "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 10d",
+      "pushedAt": "2026-12-04T13:06:06Z",
+      "pushedLabel": "push há 11h",
       "trendingStarsToday": null,
-      "score": 35,
+      "score": 42,
       "social": [
         {
           "platform": "Reddit",
@@ -524,6 +477,53 @@
           "kind": "busca"
         }
       ],
+      "rank": 6
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31345,
+      "forks": 3082,
+      "issues": 862,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T14:08:30Z",
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 7
     }
   ],
@@ -532,9 +532,36 @@
       "title": "I quit big tech to build with AI",
       "url": "https://news.ycombinator.com/item?id=50754860",
       "relatedUrl": "https://drawsolve.com/blog/building-with-ai",
-      "points": 812,
-      "comments": 427,
+      "points": 831,
+      "comments": 437,
       "publishedAt": "2026-12-04T00:55:48Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "url": "https://news.ycombinator.com/item?id=50766825",
+      "relatedUrl": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+      "points": 5,
+      "comments": 4,
+      "publishedAt": "2026-12-04T21:03:40Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Can AI agents secretly play chess?",
+      "url": "https://news.ycombinator.com/item?id=50765872",
+      "relatedUrl": "https://infotheorylab.github.io/Covert_Chess/",
+      "points": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-04T19:47:14Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Port your codebase to Rust with AI coding agents",
+      "url": "https://news.ycombinator.com/item?id=50767806",
+      "relatedUrl": "https://github.com/erkamyaman/rust-anything",
+      "points": 7,
+      "comments": 1,
+      "publishedAt": "2026-12-04T22:30:07Z",
       "source": "Hacker News official API"
     },
     {
@@ -554,39 +581,12 @@
       "comments": 2,
       "publishedAt": "2026-12-03T22:29:50Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "One AI agent does the work, another reviews it, a human signs off",
-      "url": "https://news.ycombinator.com/item?id=50749806",
-      "relatedUrl": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
-      "points": 4,
-      "comments": 2,
-      "publishedAt": "2026-12-03T17:58:50Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
-      "url": "https://news.ycombinator.com/item?id=50748684",
-      "relatedUrl": "https://macotron.statico.io/",
-      "points": 8,
-      "comments": 0,
-      "publishedAt": "2026-12-03T16:54:58Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Ask: Devin AI Replacement?",
-      "url": "https://news.ycombinator.com/item?id=50739264",
-      "relatedUrl": "https://www.agentconnect.md/",
-      "points": 2,
-      "comments": 3,
-      "publishedAt": "2026-12-03T01:15:35Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "mattpocock/skills",
-      "starsToday": 743
+      "starsToday": 946
     },
     {
       "repo": "bitcoin/bitcoin",
@@ -627,53 +627,6 @@
   ],
   "monitored": [
     {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31342,
-      "forks": 3081,
-      "issues": 861,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-04T02:13:31Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
       "status": "Monitorar hoje",
@@ -686,14 +639,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117088,
-      "forks": 10562,
-      "issues": 183,
+      "stars": 117194,
+      "forks": 10579,
+      "issues": 185,
       "language": "Python",
-      "pushedAt": "2026-11-24T12:25:18Z",
-      "pushedLabel": "push há 10d",
+      "pushedAt": "2026-12-04T13:06:06Z",
+      "pushedLabel": "push há 11h",
       "trendingStarsToday": null,
-      "score": 35,
+      "score": 42,
       "social": [
         {
           "platform": "Reddit",
@@ -744,6 +697,53 @@
         {
           "label": "Buscar TikTok",
           "url": "https://www.tiktok.com/search?q=Agent-Reach%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31345,
+      "forks": 3082,
+      "issues": 862,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T14:08:30Z",
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
           "kind": "busca"
         }
       ],
