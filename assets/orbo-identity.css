@@ -27,7 +27,7 @@ body::before, body::after {
   content: "0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A1\A0\A1\A0\A0\A1\A1\A0\A1\A0\A0\A1\A0\A1\A0\A1";
   position: fixed;
   top: -65vh;
-  z-index: 0;
+  z-index: 2;
   color: rgba(213,173,114,.22);
   font: 600 14px/1.65 ui-monospace, monospace;
   white-space: pre;
