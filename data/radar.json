@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:38:25.312Z",
-  "generatedLabel": "4 de dez. de 2026 · 20:38",
+  "generatedAt": "2026-12-05T04:11:03.682Z",
+  "generatedLabel": "5 de dez. de 2026 · 01:11",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,14 +85,14 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 339505,
-      "forks": 28683,
+      "stars": 339667,
+      "forks": 28727,
       "issues": 248,
       "language": "Shell",
       "pushedAt": "2026-12-04T20:12:35Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 946,
-      "score": 77,
+      "pushedLabel": "push há 8h",
+      "trendingStarsToday": 694,
+      "score": 75,
       "social": [
         {
           "platform": "YouTube · métrica via espelho",
@@ -144,7 +144,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 946 stars hoje",
+          "label": "GitHub Trending · 694 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -196,7 +196,7 @@
       "title": "TradingAgents",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 212 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 215 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "TradingAgents: Towards Agentic Finance Research",
       "broll": [
         "GitHub Trending",
@@ -205,13 +205,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 125074,
-      "forks": 23913,
+      "stars": 125211,
+      "forks": 23939,
       "issues": 159,
       "language": "TypeScript",
       "pushedAt": "2026-12-04T19:03:17Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 212,
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": 215,
       "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -222,7 +222,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 212 stars hoje",
+          "label": "GitHub Trending · 215 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -249,7 +249,7 @@
       "title": "openui",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 222 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 231 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The Open Standard for Generative UI",
       "broll": [
         "GitHub Trending",
@@ -258,13 +258,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 17155,
-      "forks": 1190,
-      "issues": 225,
+      "stars": 17326,
+      "forks": 1208,
+      "issues": 227,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T22:46:20Z",
+      "pushedAt": "2026-12-05T03:13:21Z",
       "pushedLabel": "push há 1h",
-      "trendingStarsToday": 222,
+      "trendingStarsToday": 231,
       "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -275,7 +275,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 222 stars hoje",
+          "label": "GitHub Trending · 231 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -302,7 +302,7 @@
       "title": "chrome-devtools-mcp",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 156 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 158 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Chrome DevTools for coding agents",
       "broll": [
         "GitHub Trending",
@@ -311,13 +311,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 60591,
-      "forks": 4900,
-      "issues": 75,
+      "stars": 60660,
+      "forks": 4919,
+      "issues": 77,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T15:55:33Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 156,
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 158,
       "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -328,7 +328,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 156 stars hoje",
+          "label": "GitHub Trending · 158 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -355,7 +355,7 @@
       "title": "infisical",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 102 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 66 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "broll": [
         "GitHub Trending",
@@ -364,14 +364,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Infisical/infisical",
-      "stars": 31335,
-      "forks": 2562,
-      "issues": 886,
+      "stars": 31438,
+      "forks": 2581,
+      "issues": 889,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T23:38:14Z",
+      "pushedAt": "2026-12-05T04:04:54Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 102,
-      "score": 58,
+      "trendingStarsToday": 66,
+      "score": 55,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -381,7 +381,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 102 stars hoje",
+          "label": "GitHub Trending · 66 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -404,6 +404,59 @@
       "rank": 5
     },
     {
+      "repo": "BitterSecurity/Decepticon",
+      "title": "Decepticon",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 28 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Autonomous Hacking Agent for Red Team",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 7254,
+      "forks": 1465,
+      "issues": 7,
+      "language": "Python",
+      "pushedAt": "2026-12-05T01:34:37Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 28,
+      "score": 47,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 28 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=BitterSecurity%20Decepticon%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Decepticon%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Decepticon%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
+    },
+    {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
       "status": "Monitorar hoje",
@@ -416,12 +469,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117194,
-      "forks": 10579,
-      "issues": 185,
+      "stars": 117228,
+      "forks": 10585,
+      "issues": 184,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 15h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -477,7 +530,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -496,8 +549,8 @@
       "forks": 3082,
       "issues": 862,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T14:08:30Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-05T02:11:01Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -524,7 +577,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 8
     }
   ],
   "news": [
@@ -532,8 +585,8 @@
       "title": "I quit big tech to build with AI",
       "url": "https://news.ycombinator.com/item?id=50754860",
       "relatedUrl": "https://drawsolve.com/blog/building-with-ai",
-      "points": 831,
-      "comments": 437,
+      "points": 844,
+      "comments": 465,
       "publishedAt": "2026-12-04T00:55:48Z",
       "source": "Hacker News official API"
     },
@@ -547,21 +600,21 @@
       "source": "Hacker News official API"
     },
     {
+      "title": "Port your codebase to Rust with AI coding agents",
+      "url": "https://news.ycombinator.com/item?id=50767806",
+      "relatedUrl": "https://github.com/erkamyaman/rust-anything",
+      "points": 10,
+      "comments": 1,
+      "publishedAt": "2026-12-04T22:30:07Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Show HN: Can AI agents secretly play chess?",
       "url": "https://news.ycombinator.com/item?id=50765872",
       "relatedUrl": "https://infotheorylab.github.io/Covert_Chess/",
       "points": 6,
       "comments": 2,
       "publishedAt": "2026-12-04T19:47:14Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Port your codebase to Rust with AI coding agents",
-      "url": "https://news.ycombinator.com/item?id=50767806",
-      "relatedUrl": "https://github.com/erkamyaman/rust-anything",
-      "points": 7,
-      "comments": 1,
-      "publishedAt": "2026-12-04T22:30:07Z",
       "source": "Hacker News official API"
     },
     {
@@ -586,31 +639,35 @@
   "trending": [
     {
       "repo": "mattpocock/skills",
-      "starsToday": 946
+      "starsToday": 694
     },
     {
       "repo": "bitcoin/bitcoin",
-      "starsToday": 47
+      "starsToday": 49
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 222
+      "starsToday": 231
     },
     {
       "repo": "andrewyng/openworker",
-      "starsToday": 291
+      "starsToday": 297
     },
     {
       "repo": "Universidade-Livre/ciencia-da-computacao",
-      "starsToday": 58
+      "starsToday": 59
     },
     {
       "repo": "ravindu644/Droidspaces-OSS",
-      "starsToday": 134
+      "starsToday": 135
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "starsToday": 28
     },
     {
       "repo": "Infisical/infisical",
-      "starsToday": 102
+      "starsToday": 66
     },
     {
       "repo": "cursor/plugins",
@@ -618,11 +675,11 @@
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "starsToday": 156
+      "starsToday": 158
     },
     {
       "repo": "TauricResearch/TradingAgents",
-      "starsToday": 212
+      "starsToday": 215
     }
   ],
   "monitored": [
@@ -639,12 +696,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117194,
-      "forks": 10579,
-      "issues": 185,
+      "stars": 117228,
+      "forks": 10585,
+      "issues": 184,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 15h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -700,7 +757,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -719,8 +776,8 @@
       "forks": 3082,
       "issues": 862,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T14:08:30Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-05T02:11:01Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -747,7 +804,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 8
     }
   ]
 }
