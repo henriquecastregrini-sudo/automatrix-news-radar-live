@@ -35,8 +35,8 @@ body::before, body::after {
   pointer-events: none;
   animation: orbo-codefall 16s linear infinite;
 }
-body::before { left: 5vw; box-shadow: 18vw 15vh 0 rgba(213,173,114,.34), 34vw -10vh 0 rgba(213,173,114,.2); }
-body::after { right: 5vw; background: repeating-linear-gradient(to bottom, transparent 0 9px, rgba(0,245,139,.56) 9px 11px, transparent 11px 22px); box-shadow: -18vw 12vh 0 rgba(0,245,139,.28), -34vw -8vh 0 rgba(0,245,139,.2); animation-delay: -8s; }
+body::before { left: 1.5vw; }
+body::after { right: 1.5vw; background: repeating-linear-gradient(to bottom, transparent 0 9px, rgba(0,245,139,.56) 9px 11px, transparent 11px 22px); animation-delay: -8s; }
 @keyframes orbo-codefall { to { transform: translateY(175vh); } }
 
 @media (prefers-reduced-motion: reduce) {
