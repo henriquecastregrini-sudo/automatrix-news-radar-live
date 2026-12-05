@@ -27,7 +27,7 @@ body::before, body::after {
   content: "";
   position: fixed;
   top: -48vh;
-  z-index: 2;
+  z-index: 0;
   width: 1px;
   height: 42vh;
   background: repeating-linear-gradient(to bottom, transparent 0 11px, rgba(213,173,114,.62) 11px 13px, transparent 13px 24px);
