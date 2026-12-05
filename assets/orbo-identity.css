@@ -1,0 +1,44 @@
+/* Skin ORBO: applied over the original radar without replacing its content or layout. */
+:root {
+  --bg: #080908;
+  --panel: #11120f;
+  --line: #67583d;
+  --green: #d5ad72;
+  --ink: #fff8ed;
+  --muted: #c7bca9;
+  --yellow: #f0d49c;
+}
+
+body { position: relative; isolation: isolate; }
+.radar-shell { position: relative; z-index: 1; }
+.brand b { color: #17140f; background: #d5ad72; border-color: #d5ad72; }
+.brand span, .brand i, .sonar-copy b, .chip, .section .head h2,
+.hero-live aside strong, .topic-card .hook b { color: #e0bd87; }
+.sonar-ring, .sonar-grid { border-color: rgba(213,173,114,.42); }
+.sonar-grid.horizontal { background: rgba(213,173,114,.24); }
+.sonar-grid.vertical { background: rgba(213,173,114,.24); }
+.sonar-sweep { background: conic-gradient(from 0deg, transparent 0 72%, rgba(213,173,114,.08) 82%, rgba(213,173,114,.72) 100%); }
+.sonar-core { background: #f0d49c; box-shadow: 0 0 18px #d5ad72; }
+.sonar-ping { border-color: rgba(213,173,114,.8); }
+.radar-nav a:hover, .links a:hover, .source-grid a:hover { color: #f0d49c; }
+.topic-card .hook, .news-card strong { border-color: #d5ad72 !important; }
+
+body::before, body::after {
+  content: "0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A1\A0\A1\A0\A0\A1\A1\A0\A1\A0\A0\A1\A0\A1\A0\A1";
+  position: fixed;
+  top: -65vh;
+  z-index: 0;
+  color: rgba(213,173,114,.22);
+  font: 600 14px/1.65 ui-monospace, monospace;
+  white-space: pre;
+  pointer-events: none;
+  text-shadow: 0 0 8px rgba(213,173,114,.35);
+  animation: orbo-codefall 18s linear infinite;
+}
+body::before { left: 5vw; }
+body::after { right: 5vw; color: rgba(0,245,139,.20); animation-delay: -9s; }
+@keyframes orbo-codefall { to { transform: translateY(175vh); } }
+
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after, .sonar-sweep, .sonar-core, .sonar-ping { animation: none !important; }
+}
