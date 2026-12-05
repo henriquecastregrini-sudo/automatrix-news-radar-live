@@ -24,19 +24,19 @@ body { position: relative; isolation: isolate; }
 .topic-card .hook, .news-card strong { border-color: #d5ad72 !important; }
 
 body::before, body::after {
-  content: "0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A0\A1\A0\A1\A1\A0\A0\A1\A0\A1\A0\A1\A0\A1\A0\A0\A1\A1\A0\A1\A0\A0\A1\A0\A1\A0\A1";
+  content: "";
   position: fixed;
-  top: -65vh;
+  top: -48vh;
   z-index: 2;
-  color: rgba(213,173,114,.22);
-  font: 600 14px/1.65 ui-monospace, monospace;
-  white-space: pre;
+  width: 1px;
+  height: 42vh;
+  background: repeating-linear-gradient(to bottom, transparent 0 11px, rgba(213,173,114,.62) 11px 13px, transparent 13px 24px);
+  box-shadow: 1px 0 7px rgba(213,173,114,.35);
   pointer-events: none;
-  text-shadow: 0 0 8px rgba(213,173,114,.35);
-  animation: orbo-codefall 18s linear infinite;
+  animation: orbo-codefall 16s linear infinite;
 }
-body::before { left: 5vw; }
-body::after { right: 5vw; color: rgba(0,245,139,.20); animation-delay: -9s; }
+body::before { left: 5vw; box-shadow: 18vw 15vh 0 rgba(213,173,114,.34), 34vw -10vh 0 rgba(213,173,114,.2); }
+body::after { right: 5vw; background: repeating-linear-gradient(to bottom, transparent 0 9px, rgba(0,245,139,.56) 9px 11px, transparent 11px 22px); box-shadow: -18vw 12vh 0 rgba(0,245,139,.28), -34vw -8vh 0 rgba(0,245,139,.2); animation-delay: -8s; }
 @keyframes orbo-codefall { to { transform: translateY(175vh); } }
 
 @media (prefers-reduced-motion: reduce) {
