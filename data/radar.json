@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:46:47.361Z",
-  "generatedLabel": "6 de dez. de 2026 · 00:46",
+  "generatedAt": "2026-12-06T18:56:22.078Z",
+  "generatedLabel": "6 de dez. de 2026 · 15:56",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,184 +72,11 @@
   ],
   "repos": [
     {
-      "repo": "mattpocock/skills",
-      "title": "Skills para agentes",
-      "type": "Skills para agentes",
-      "status": "Gravar agora",
-      "hook": "O jeito de programar com IA mudou: quem ainda usa só prompt está ficando para trás.",
-      "thesis": "Conhecimento de engenharia virou infraestrutura reutilizável para agentes.",
-      "broll": [
-        "README",
-        "diretório .agents",
-        "GitHub Trending",
-        "vídeo do criador"
-      ],
-      "url": "https://github.com/mattpocock/skills",
-      "stars": 340596,
-      "forks": 28902,
-      "issues": 246,
-      "language": "Shell",
-      "pushedAt": "2026-12-05T12:05:08Z",
-      "pushedLabel": "push há 16h",
-      "trendingStarsToday": 1125,
-      "score": 78,
-      "social": [
-        {
-          "platform": "YouTube · métrica via espelho",
-          "label": "Matt Pocock · lançamento skills v1.3 (/pr, /implement-spec, /retro) · 214,1k views e 3,6k likes exibidos por espelho em 08 OUT; página nativa do YouTube limitou a verificação",
-          "url": "https://www.youtube.com/watch?v=BsJGo1wFTvQ",
-          "views": 214144,
-          "likes": 3600,
-          "publishedAt": "2026-10-05",
-          "verifiedAt": "08 OUT 2026"
-        },
-        {
-          "platform": "Reddit",
-          "label": "r/claudeskills · usuários comparam Matt Pocock, Superpowers e OpenSpec; discussão sobre utilidade vs. custo de contexto · 85 votos públicos · publicado 03 OUT",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wwqyom/matt_pocock_superpowers_openspec_do_you_pick_one/",
-          "engagement": 85,
-          "publishedAt": "2026-10-03",
-          "verifiedAt": "07 OUT 2026"
-        },
-        {
-          "platform": "Reddit",
-          "label": "r/AgentSkills · comparação de packs de skills que inclui mattpocock/skills · 105 votos públicos · publicado 05 SET",
-          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
-          "engagement": 105,
-          "publishedAt": "2026-09-05",
-          "verifiedAt": "01 OUT 2026"
-        },
-        {
-          "platform": "Reddit",
-          "label": "r/ClaudeAI · skills com subagentes especialistas · 3 votos públicos · publicado 23 SET",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1wnszxk/matt_pococks_skills_my_own_specialist_subagents/",
-          "engagement": 3,
-          "publishedAt": "2026-09-23",
-          "verifiedAt": "25 SET 2026"
-        },
-        {
-          "platform": "YouTube",
-          "label": "Matt Pocock · workflow completo · 424k views · publicado 16 JUL",
-          "url": "https://www.youtube.com/watch?v=M6mYodf0dJM",
-          "views": 424060,
-          "publishedAt": "2026-07-16",
-          "verifiedAt": "07 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/mattpocock/skills",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,1 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "YouTube · métrica via espelho · Matt Pocock · lançamento skills v1.3 (/pr, /implement-spec, /retro) · 214,1k views e 3,6k likes exibidos por espelho em 08 OUT; página nativa do YouTube limitou a verificação",
-          "url": "https://www.youtube.com/watch?v=BsJGo1wFTvQ",
-          "kind": "social"
-        },
-        {
-          "label": "Reddit · r/claudeskills · usuários comparam Matt Pocock, Superpowers e OpenSpec; discussão sobre utilidade vs. custo de contexto · 85 votos públicos · publicado 03 OUT",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wwqyom/matt_pocock_superpowers_openspec_do_you_pick_one/",
-          "kind": "social"
-        },
-        {
-          "label": "Reddit · r/AgentSkills · comparação de packs de skills que inclui mattpocock/skills · 105 votos públicos · publicado 05 SET",
-          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
-          "kind": "social"
-        },
-        {
-          "label": "Reddit · r/ClaudeAI · skills com subagentes especialistas · 3 votos públicos · publicado 23 SET",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1wnszxk/matt_pococks_skills_my_own_specialist_subagents/",
-          "kind": "social"
-        },
-        {
-          "label": "YouTube · Matt Pocock · workflow completo · 424k views · publicado 16 JUL",
-          "url": "https://www.youtube.com/watch?v=M6mYodf0dJM",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=mattpocock%20skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Skills%20para%20agentes%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Skills%20para%20agentes%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "repo": "thesysdev/openui",
-      "title": "openui",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 964 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "The Open Standard for Generative UI",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/thesysdev/openui",
-      "stars": 18350,
-      "forks": 1344,
-      "issues": 226,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-05T23:37:17Z",
-      "pushedLabel": "push há 4h",
-      "trendingStarsToday": 964,
-      "score": 72,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/thesysdev/openui",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 964 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=thesysdev%20openui%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=openui%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=openui%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
       "repo": "Niko1221/Strata",
       "title": "Strata",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 804 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,2 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "broll": [
         "GitHub Trending",
@@ -258,14 +85,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Niko1221/Strata",
-      "stars": 52130,
-      "forks": 6044,
-      "issues": 2218,
+      "stars": 53407,
+      "forks": 6152,
+      "issues": 2358,
       "language": "C++",
       "pushedAt": "2026-12-05T21:13:44Z",
-      "pushedLabel": "push há 7h",
-      "trendingStarsToday": 804,
-      "score": 72,
+      "pushedLabel": "push há 22h",
+      "trendingStarsToday": 1171,
+      "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -275,7 +102,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 804 stars hoje",
+          "label": "GitHub Trending · 1,2 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -295,14 +122,108 @@
           "kind": "busca"
         }
       ],
-      "rank": 3
+      "rank": 1
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "title": "VoiceStudio",
+      "type": "Voz e dublagem local",
+      "status": "Gravar agora",
+      "hook": "Esta alternativa aberta ao ElevenLabs clona vozes, dubla vídeos e roda localmente sem assinatura.",
+      "thesis": "Voz generativa está virando infraestrutura local: privacidade, custo zero por uso e centenas de idiomas criam uma narrativa forte contra plataformas fechadas.",
+      "broll": [
+        "galeria de vozes",
+        "clonagem com amostra curta",
+        "editor de dublagem",
+        "comparação local versus nuvem"
+      ],
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "stars": 124257,
+      "forks": 13934,
+      "issues": 16,
+      "language": "Python",
+      "pushedAt": "2026-12-06T18:54:35Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 736,
+      "score": 73,
+      "social": [
+        {
+          "platform": "X · menções indexadas pelo Trendshift",
+          "label": "5 posts indexados em 14 OUT; perfis @Chris480096, @limuvibecoding, @maga_musk, @a89eef9371 e @wanmeiyinshen. Repetem alegações sobre execução local/646 idiomas; métricas nativas e validação independente não visíveis",
+          "url": "https://trendshift.io/repositories/28176",
+          "publishedAt": "2026-10-14",
+          "verifiedAt": "14 OUT 2026"
+        },
+        {
+          "platform": "Instagram",
+          "label": "@niyi.tech · alternativa local ao ElevenLabs · 1,9k likes públicos · observado 21 AGO",
+          "url": "https://www.instagram.com/reel/DYg7o7Um4Qb/",
+          "likes": 1900,
+          "publishedAt": "2026-08-21",
+          "verifiedAt": "14 SET 2026"
+        },
+        {
+          "platform": "YouTube",
+          "label": "AiThatSpeaks · clonagem e dublagem local · 7,8k views · 158 likes · publicado 17 JUL",
+          "url": "https://www.youtube.com/watch?v=xkFkvxYKe1Q",
+          "views": 7823,
+          "likes": 158,
+          "comments": 58,
+          "publishedAt": "2026-07-17",
+          "verifiedAt": "15 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: Trendshift indexa 5 posts de X hoje, mas repetem alegações promocionais sem métricas nativas. YouTube/Instagram encontrados são históricos; LinkedIn tem menções sem permalink/data/engajamento verificáveis. Sem referência atual atribuível de Shorts, Reels ou TikTok.",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 736 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "X · menções indexadas pelo Trendshift · 5 posts indexados em 14 OUT; perfis @Chris480096, @limuvibecoding, @maga_musk, @a89eef9371 e @wanmeiyinshen. Repetem alegações sobre execução local/646 idiomas; métricas nativas e validação independente não visíveis",
+          "url": "https://trendshift.io/repositories/28176",
+          "kind": "social"
+        },
+        {
+          "label": "Instagram · @niyi.tech · alternativa local ao ElevenLabs · 1,9k likes públicos · observado 21 AGO",
+          "url": "https://www.instagram.com/reel/DYg7o7Um4Qb/",
+          "kind": "social"
+        },
+        {
+          "label": "YouTube · AiThatSpeaks · clonagem e dublagem local · 7,8k views · 158 likes · publicado 17 JUL",
+          "url": "https://www.youtube.com/watch?v=xkFkvxYKe1Q",
+          "kind": "social"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=debpalash%20VoiceStudio%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=VoiceStudio%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=VoiceStudio%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 2
     },
     {
       "repo": "Infisical/infisical",
       "title": "infisical",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 499 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 702 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "broll": [
         "GitHub Trending",
@@ -311,14 +232,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Infisical/infisical",
-      "stars": 32039,
-      "forks": 2727,
-      "issues": 902,
+      "stars": 32458,
+      "forks": 2758,
+      "issues": 906,
       "language": "TypeScript",
-      "pushedAt": "2026-12-06T03:32:09Z",
+      "pushedAt": "2026-12-06T18:34:18Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 499,
-      "score": 69,
+      "trendingStarsToday": 702,
+      "score": 71,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -328,7 +249,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 499 stars hoje",
+          "label": "GitHub Trending · 702 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -348,120 +269,67 @@
           "kind": "busca"
         }
       ],
-      "rank": 4
+      "rank": 3
     },
     {
-      "repo": "unslothai/unsloth",
-      "title": "unsloth",
+      "repo": "RinDig/icm-architect",
+      "title": "icm-architect",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 181 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 2,8 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/unslothai/unsloth",
-      "stars": 81274,
-      "forks": 7680,
-      "issues": 802,
+      "url": "https://github.com/RinDig/icm-architect",
+      "stars": 7037,
+      "forks": 602,
+      "issues": 16,
       "language": "Python",
-      "pushedAt": "2026-12-06T03:44:09Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 181,
-      "score": 64,
+      "pushedAt": "2026-10-24T02:19:43Z",
+      "pushedLabel": "push há 44d",
+      "trendingStarsToday": 2810,
+      "score": 66,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/unslothai/unsloth",
+          "url": "https://github.com/RinDig/icm-architect",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 181 stars hoje",
+          "label": "GitHub Trending · 2,8 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
+          "url": "https://www.youtube.com/results?search_query=RinDig%20icm-architect%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=icm-architect%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
+          "url": "https://www.tiktok.com/search?q=icm-architect%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 5
-    },
-    {
-      "repo": "ggml-org/llama.cpp",
-      "title": "llama.cpp",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 173 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "LLM inference in C/C++",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "stars": 137687,
-      "forks": 26683,
-      "issues": 2848,
-      "language": "C++",
-      "pushedAt": "2026-12-06T03:23:07Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 173,
-      "score": 64,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ggml-org/llama.cpp",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 173 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ggml-org%20llama.cpp%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=llama.cpp%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=llama.cpp%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
+      "rank": 4
     },
     {
       "repo": "jundot/omlx",
       "title": "omlx",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 81 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 307 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "broll": [
         "GitHub Trending",
@@ -470,14 +338,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/jundot/omlx",
-      "stars": 24517,
-      "forks": 2358,
-      "issues": 521,
+      "stars": 24689,
+      "forks": 2394,
+      "issues": 484,
       "language": "Python",
-      "pushedAt": "2026-12-06T03:22:07Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 81,
-      "score": 56,
+      "pushedAt": "2026-12-06T16:06:56Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 307,
+      "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -487,7 +355,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 81 stars hoje",
+          "label": "GitHub Trending · 307 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -507,6 +375,106 @@
           "kind": "busca"
         }
       ],
+      "rank": 5
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "chrome-devtools-mcp",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 405 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Chrome DevTools for coding agents",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 61272,
+      "forks": 5070,
+      "issues": 78,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-03T15:55:33Z",
+      "pushedLabel": "push há 3d",
+      "trendingStarsToday": 405,
+      "score": 61,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 405 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=ChromeDevTools%20chrome-devtools-mcp%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=chrome-devtools-mcp%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=chrome-devtools-mcp%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31368,
+      "forks": 3085,
+      "issues": 864,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-06T14:07:22Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 7
     },
     {
@@ -522,14 +490,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117439,
-      "forks": 10610,
-      "issues": 186,
+      "stars": 117605,
+      "forks": 10636,
+      "issues": 192,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
-      "score": 42,
+      "score": 35,
       "social": [
         {
           "platform": "Reddit",
@@ -584,53 +552,6 @@
         }
       ],
       "rank": 8
-    },
-    {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31360,
-      "forks": 3085,
-      "issues": 863,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-06T02:11:53Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 9
     }
   ],
   "news": [
@@ -638,27 +559,27 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://news.ycombinator.com/item?id=50774578",
       "relatedUrl": "https://mistral.ai/products/vibe/",
-      "points": 346,
-      "comments": 121,
+      "points": 474,
+      "comments": 161,
       "publishedAt": "2026-12-05T15:38:36Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
-      "url": "https://news.ycombinator.com/item?id=50775764",
-      "relatedUrl": "https://arxiv.org/abs/2612.02638",
-      "points": 12,
-      "comments": 0,
-      "publishedAt": "2026-12-05T17:34:14Z",
       "source": "Hacker News official API"
     },
     {
       "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
       "url": "https://news.ycombinator.com/item?id=50770664",
       "relatedUrl": "https://uikits.tech",
-      "points": 7,
-      "comments": 2,
+      "points": 9,
+      "comments": 3,
       "publishedAt": "2026-12-05T05:39:49Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://news.ycombinator.com/item?id=50775764",
+      "relatedUrl": "https://arxiv.org/abs/2612.02638",
+      "points": 13,
+      "comments": 0,
+      "publishedAt": "2026-12-05T17:34:14Z",
       "source": "Hacker News official API"
     },
     {
@@ -691,55 +612,102 @@
   ],
   "trending": [
     {
-      "repo": "Infisical/infisical",
-      "starsToday": 499
-    },
-    {
-      "repo": "jundot/omlx",
-      "starsToday": 81
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "starsToday": 181
-    },
-    {
-      "repo": "mattpocock/skills",
-      "starsToday": 1125
+      "repo": "Niko1221/Strata",
+      "starsToday": 1171
     },
     {
       "repo": "bitcoin/bitcoin",
+      "starsToday": 276
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "starsToday": 498
+    },
+    {
+      "repo": "jundot/omlx",
       "starsToday": 307
     },
     {
-      "repo": "Niko1221/Strata",
-      "starsToday": 804
-    },
-    {
-      "repo": "ggml-org/llama.cpp",
-      "starsToday": 173
-    },
-    {
-      "repo": "cursor/plugins",
-      "starsToday": 274
-    },
-    {
-      "repo": "thesysdev/openui",
-      "starsToday": 964
-    },
-    {
-      "repo": "Alishahryar1/free-claude-code",
-      "starsToday": 397
-    },
-    {
-      "repo": "figma/mcp-server-guide",
-      "starsToday": 14
+      "repo": "Infisical/infisical",
+      "starsToday": 702
     },
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "starsToday": 345
+      "starsToday": 405
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "starsToday": 736
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "starsToday": 2810
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "starsToday": 476
+    },
+    {
+      "repo": "thesysdev/openui",
+      "starsToday": 1055
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "starsToday": 357
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "starsToday": 73
     }
   ],
   "monitored": [
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31368,
+      "forks": 3085,
+      "issues": 864,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-06T14:07:22Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 7
+    },
     {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
@@ -753,14 +721,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117439,
-      "forks": 10610,
-      "issues": 186,
+      "stars": 117605,
+      "forks": 10636,
+      "issues": 192,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
-      "score": 42,
+      "score": 35,
       "social": [
         {
           "platform": "Reddit",
@@ -815,53 +783,6 @@
         }
       ],
       "rank": 8
-    },
-    {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31360,
-      "forks": 3085,
-      "issues": 863,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-06T02:11:53Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 9
     }
   ]
 }
