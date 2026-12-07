@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:03:54.800Z",
-  "generatedLabel": "6 de dez. de 2026 · 20:03",
+  "generatedAt": "2026-12-07T04:07:46.559Z",
+  "generatedLabel": "7 de dez. de 2026 · 01:07",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Niko1221/Strata",
-      "stars": 53703,
-      "forks": 6197,
-      "issues": 2389,
+      "stars": 54400,
+      "forks": 6266,
+      "issues": 2415,
       "language": "C++",
       "pushedAt": "2026-12-05T21:13:44Z",
       "pushedLabel": "push há 1d",
-      "trendingStarsToday": 1171,
+      "trendingStarsToday": 1170,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -125,100 +125,6 @@
       "rank": 1
     },
     {
-      "repo": "debpalash/VoiceStudio",
-      "title": "VoiceStudio",
-      "type": "Voz e dublagem local",
-      "status": "Gravar agora",
-      "hook": "Esta alternativa aberta ao ElevenLabs clona vozes, dubla vídeos e roda localmente sem assinatura.",
-      "thesis": "Voz generativa está virando infraestrutura local: privacidade, custo zero por uso e centenas de idiomas criam uma narrativa forte contra plataformas fechadas.",
-      "broll": [
-        "galeria de vozes",
-        "clonagem com amostra curta",
-        "editor de dublagem",
-        "comparação local versus nuvem"
-      ],
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "stars": 124476,
-      "forks": 13979,
-      "issues": 21,
-      "language": "Python",
-      "pushedAt": "2026-12-06T22:54:03Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 736,
-      "score": 73,
-      "social": [
-        {
-          "platform": "X · menções indexadas pelo Trendshift",
-          "label": "5 posts indexados em 14 OUT; perfis @Chris480096, @limuvibecoding, @maga_musk, @a89eef9371 e @wanmeiyinshen. Repetem alegações sobre execução local/646 idiomas; métricas nativas e validação independente não visíveis",
-          "url": "https://trendshift.io/repositories/28176",
-          "publishedAt": "2026-10-14",
-          "verifiedAt": "14 OUT 2026"
-        },
-        {
-          "platform": "Instagram",
-          "label": "@niyi.tech · alternativa local ao ElevenLabs · 1,9k likes públicos · observado 21 AGO",
-          "url": "https://www.instagram.com/reel/DYg7o7Um4Qb/",
-          "likes": 1900,
-          "publishedAt": "2026-08-21",
-          "verifiedAt": "14 SET 2026"
-        },
-        {
-          "platform": "YouTube",
-          "label": "AiThatSpeaks · clonagem e dublagem local · 7,8k views · 158 likes · publicado 17 JUL",
-          "url": "https://www.youtube.com/watch?v=xkFkvxYKe1Q",
-          "views": 7823,
-          "likes": 158,
-          "comments": 58,
-          "publishedAt": "2026-07-17",
-          "verifiedAt": "15 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: Trendshift indexa 5 posts de X hoje, mas repetem alegações promocionais sem métricas nativas. YouTube/Instagram encontrados são históricos; LinkedIn tem menções sem permalink/data/engajamento verificáveis. Sem referência atual atribuível de Shorts, Reels ou TikTok.",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 736 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "X · menções indexadas pelo Trendshift · 5 posts indexados em 14 OUT; perfis @Chris480096, @limuvibecoding, @maga_musk, @a89eef9371 e @wanmeiyinshen. Repetem alegações sobre execução local/646 idiomas; métricas nativas e validação independente não visíveis",
-          "url": "https://trendshift.io/repositories/28176",
-          "kind": "social"
-        },
-        {
-          "label": "Instagram · @niyi.tech · alternativa local ao ElevenLabs · 1,9k likes públicos · observado 21 AGO",
-          "url": "https://www.instagram.com/reel/DYg7o7Um4Qb/",
-          "kind": "social"
-        },
-        {
-          "label": "YouTube · AiThatSpeaks · clonagem e dublagem local · 7,8k views · 158 likes · publicado 17 JUL",
-          "url": "https://www.youtube.com/watch?v=xkFkvxYKe1Q",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=debpalash%20VoiceStudio%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=VoiceStudio%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=VoiceStudio%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
       "repo": "Infisical/infisical",
       "title": "infisical",
       "type": "Novo no GitHub Trending",
@@ -232,12 +138,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Infisical/infisical",
-      "stars": 32552,
-      "forks": 2792,
+      "stars": 32665,
+      "forks": 2814,
       "issues": 911,
       "language": "TypeScript",
       "pushedAt": "2026-12-06T20:14:25Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": 702,
       "score": 71,
       "social": [],
@@ -269,6 +175,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 2
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "title": "unsloth",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 476 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 81744,
+      "forks": 7748,
+      "issues": 808,
+      "language": "Python",
+      "pushedAt": "2026-12-07T04:05:46Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 476,
+      "score": 70,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unslothai/unsloth",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 476 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 3
     },
     {
@@ -276,7 +235,7 @@
       "title": "icm-architect",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2,8 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 2,7 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "broll": [
         "GitHub Trending",
@@ -285,14 +244,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/RinDig/icm-architect",
-      "stars": 7214,
-      "forks": 633,
-      "issues": 16,
+      "stars": 7502,
+      "forks": 665,
+      "issues": 17,
       "language": "Python",
       "pushedAt": "2026-10-24T02:19:43Z",
       "pushedLabel": "push há 44d",
-      "trendingStarsToday": 2810,
-      "score": 66,
+      "trendingStarsToday": 2723,
+      "score": 67,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -302,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 2,8 mil stars hoje",
+          "label": "GitHub Trending · 2,7 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -329,7 +288,7 @@
       "title": "omlx",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 307 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 306 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "broll": [
         "GitHub Trending",
@@ -338,13 +297,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/jundot/omlx",
-      "stars": 24740,
-      "forks": 2422,
-      "issues": 501,
+      "stars": 24807,
+      "forks": 2441,
+      "issues": 513,
       "language": "Python",
-      "pushedAt": "2026-12-06T16:06:56Z",
-      "pushedLabel": "push há 7h",
-      "trendingStarsToday": 307,
+      "pushedAt": "2026-12-07T02:30:46Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 306,
       "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -355,7 +314,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 307 stars hoje",
+          "label": "GitHub Trending · 306 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -391,12 +350,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 61321,
-      "forks": 5094,
+      "stars": 61413,
+      "forks": 5110,
       "issues": 78,
       "language": "TypeScript",
       "pushedAt": "2026-12-03T15:55:33Z",
-      "pushedLabel": "push há 3d",
+      "pushedLabel": "push há 4d",
       "trendingStarsToday": 405,
       "score": 61,
       "social": [],
@@ -443,12 +402,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31368,
-      "forks": 3085,
+      "stars": 31374,
+      "forks": 3086,
       "issues": 865,
       "language": "TypeScript",
-      "pushedAt": "2026-12-06T14:07:22Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-07T02:13:02Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -490,12 +449,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117642,
-      "forks": 10642,
+      "stars": 117692,
+      "forks": 10648,
       "issues": 192,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 2d",
+      "pushedLabel": "push há 3d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -565,19 +524,19 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
-      "url": "https://news.ycombinator.com/item?id=50784478",
-      "relatedUrl": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-      "points": 1,
-      "comments": 3,
-      "publishedAt": "2026-12-06T15:20:35Z",
+      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+      "url": "https://news.ycombinator.com/item?id=50787527",
+      "relatedUrl": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
+      "points": 8,
+      "comments": 0,
+      "publishedAt": "2026-12-06T20:44:44Z",
       "source": "Hacker News official API"
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://news.ycombinator.com/item?id=50774578",
       "relatedUrl": "https://mistral.ai/products/vibe/",
-      "points": 478,
+      "points": 482,
       "comments": 161,
       "publishedAt": "2026-12-05T15:38:36Z",
       "source": "Hacker News official API"
@@ -613,7 +572,7 @@
   "trending": [
     {
       "repo": "Niko1221/Strata",
-      "starsToday": 1171
+      "starsToday": 1170
     },
     {
       "repo": "bitcoin/bitcoin",
@@ -621,11 +580,11 @@
     },
     {
       "repo": "andrewyng/openworker",
-      "starsToday": 498
+      "starsToday": 427
     },
     {
       "repo": "jundot/omlx",
-      "starsToday": 307
+      "starsToday": 306
     },
     {
       "repo": "jesdga95/basalt",
@@ -640,12 +599,8 @@
       "starsToday": 405
     },
     {
-      "repo": "debpalash/VoiceStudio",
-      "starsToday": 736
-    },
-    {
       "repo": "RinDig/icm-architect",
-      "starsToday": 2810
+      "starsToday": 2723
     },
     {
       "repo": "unslothai/unsloth",
@@ -653,11 +608,15 @@
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 1055
+      "starsToday": 1056
     },
     {
       "repo": "ArnasDon/wacrm",
       "starsToday": 357
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "starsToday": 73
     }
   ],
   "monitored": [
@@ -674,12 +633,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31368,
-      "forks": 3085,
+      "stars": 31374,
+      "forks": 3086,
       "issues": 865,
       "language": "TypeScript",
-      "pushedAt": "2026-12-06T14:07:22Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-07T02:13:02Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -721,12 +680,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 117642,
-      "forks": 10642,
+      "stars": 117692,
+      "forks": 10648,
       "issues": 192,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 2d",
+      "pushedLabel": "push há 3d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
