@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T08:05:19.628Z",
-  "generatedLabel": "8 de dez. de 2026 · 05:05",
+  "generatedAt": "2026-12-08T22:07:23.912Z",
+  "generatedLabel": "8 de dez. de 2026 · 19:07",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,53 +72,53 @@
   ],
   "repos": [
     {
-      "repo": "Niko1221/Strata",
-      "title": "Strata",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2,9 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "repo": "magnitudedev/magnitude",
+      "type": "Inferência local",
+      "status": "Monitorar hoje",
+      "hook": "A corrida da IA pode estar saindo da nuvem e voltando para o seu próprio hardware.",
+      "thesis": "Modelos locais + agente próprio diminuem a dependência de cloud.",
       "broll": [
-        "GitHub Trending",
         "README",
-        "demo oficial",
-        "histórico do projeto"
+        "hardware",
+        "terminal",
+        "benchmark"
       ],
-      "url": "https://github.com/Niko1221/Strata",
-      "stars": 56885,
-      "forks": 6589,
-      "issues": 2475,
-      "language": "C++",
-      "pushedAt": "2026-12-08T06:17:55Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 2852,
-      "score": 77,
+      "title": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars": 12960,
+      "forks": 1090,
+      "issues": 76,
+      "language": "Rust",
+      "pushedAt": "2026-12-08T21:47:32Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 1416,
+      "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/Niko1221/Strata",
+          "url": "https://github.com/magnitudedev/magnitude",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 2,9 mil stars hoje",
+          "label": "GitHub Trending · 1,4 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Niko1221%20Strata%20AI",
+          "url": "https://www.youtube.com/results?search_query=magnitudedev%20magnitude%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Strata%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=magnitude%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Strata%20AI",
+          "url": "https://www.tiktok.com/search?q=magnitude%20AI",
           "kind": "busca"
         }
       ],
@@ -129,7 +129,7 @@
       "title": "openui",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,2 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The Open Standard for Generative UI",
       "broll": [
         "GitHub Trending",
@@ -138,14 +138,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 21000,
-      "forks": 1646,
-      "issues": 230,
+      "stars": 21464,
+      "forks": 1681,
+      "issues": 238,
       "language": "TypeScript",
-      "pushedAt": "2026-12-08T07:56:04Z",
+      "pushedAt": "2026-12-08T21:43:00Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1306,
-      "score": 74,
+      "trendingStarsToday": 1182,
+      "score": 73,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -155,7 +155,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "label": "GitHub Trending · 1,2 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -178,237 +178,117 @@
       "rank": 2
     },
     {
-      "repo": "tt-a1i/archify",
-      "type": "Ferramenta visual para dev",
+      "repo": "BitterSecurity/Decepticon",
+      "title": "Decepticon",
+      "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Esse repo lê seu código e desenha a arquitetura inteira sozinho.",
-      "thesis": "A IA deixa de explicar código e passa a torná-lo visual.",
+      "hook": "Este repositório ganhou 713 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Autonomous Hacking Agent for Red Team",
       "broll": [
-        "demo oficial",
-        "mapa interativo",
+        "GitHub Trending",
         "README",
-        "código virando diagrama"
+        "demo oficial",
+        "histórico do projeto"
       ],
-      "title": "archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "stars": 105887,
-      "forks": 7322,
-      "issues": 373,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-08T06:52:38Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 712,
-      "score": 73,
-      "social": [
-        {
-          "platform": "YouTube",
-          "label": "The Next New Thing · Archify entre os repos em alta · 111k views · publicado 04 SET",
-          "url": "https://www.youtube.com/watch?v=AWzzmrCPe-A",
-          "views": 111709,
-          "publishedAt": "2026-09-04",
-          "verifiedAt": "07 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 9153,
+      "forks": 1824,
+      "issues": 25,
+      "language": "Python",
+      "pushedAt": "2026-12-08T18:41:25Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 713,
+      "score": 69,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/tt-a1i/archify",
+          "url": "https://github.com/BitterSecurity/Decepticon",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 712 stars hoje",
+          "label": "GitHub Trending · 713 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
-          "label": "YouTube · The Next New Thing · Archify entre os repos em alta · 111k views · publicado 04 SET",
-          "url": "https://www.youtube.com/watch?v=AWzzmrCPe-A",
-          "kind": "social"
-        },
-        {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=tt-a1i%20archify%20AI",
+          "url": "https://www.youtube.com/results?search_query=BitterSecurity%20Decepticon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=archify%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Decepticon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=archify%20AI",
+          "url": "https://www.tiktok.com/search?q=Decepticon%20AI",
           "kind": "busca"
         }
       ],
       "rank": 3
     },
     {
-      "repo": "magnitudedev/magnitude",
-      "type": "Inferência local",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "chrome-devtools-mcp",
+      "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "A corrida da IA pode estar saindo da nuvem e voltando para o seu próprio hardware.",
-      "thesis": "Modelos locais + agente próprio diminuem a dependência de cloud.",
+      "hook": "Este repositório ganhou 400 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Chrome DevTools for coding agents",
       "broll": [
+        "GitHub Trending",
         "README",
-        "hardware",
-        "terminal",
-        "benchmark"
+        "demo oficial",
+        "histórico do projeto"
       ],
-      "title": "magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars": 12202,
-      "forks": 1004,
-      "issues": 72,
-      "language": "Rust",
-      "pushedAt": "2026-12-08T06:46:17Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 1026,
-      "score": 72,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 62197,
+      "forks": 5247,
+      "issues": 78,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T15:10:55Z",
+      "pushedLabel": "push há 7h",
+      "trendingStarsToday": 400,
+      "score": 68,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/magnitudedev/magnitude",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1 mil stars hoje",
+          "label": "GitHub Trending · 400 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=magnitudedev%20magnitude%20AI",
+          "url": "https://www.youtube.com/results?search_query=ChromeDevTools%20chrome-devtools-mcp%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=magnitude%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=chrome-devtools-mcp%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=magnitude%20AI",
+          "url": "https://www.tiktok.com/search?q=chrome-devtools-mcp%20AI",
           "kind": "busca"
         }
       ],
       "rank": 4
     },
     {
-      "repo": "Infisical/infisical",
-      "title": "infisical",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 582 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/Infisical/infisical",
-      "stars": 33218,
-      "forks": 2946,
-      "issues": 914,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-08T06:53:45Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 582,
-      "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Infisical/infisical",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 582 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Infisical%20infisical%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=infisical%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=infisical%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "title": "unsloth",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 483 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/unslothai/unsloth",
-      "stars": 82272,
-      "forks": 7905,
-      "issues": 762,
-      "language": "Python",
-      "pushedAt": "2026-12-08T07:32:23Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 483,
-      "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/unslothai/unsloth",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 483 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "RinDig/icm-architect",
       "title": "icm-architect",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,7 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "broll": [
         "GitHub Trending",
@@ -417,14 +297,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/RinDig/icm-architect",
-      "stars": 9343,
-      "forks": 877,
-      "issues": 24,
+      "stars": 9953,
+      "forks": 966,
+      "issues": 30,
       "language": "Python",
       "pushedAt": "2026-10-24T02:19:43Z",
-      "pushedLabel": "push há 45d",
-      "trendingStarsToday": 1293,
-      "score": 66,
+      "pushedLabel": "push há 46d",
+      "trendingStarsToday": 1704,
+      "score": 67,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -434,7 +314,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "label": "GitHub Trending · 1,7 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -454,60 +334,113 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 5
     },
     {
-      "repo": "jundot/omlx",
-      "title": "omlx",
-      "type": "Novo no GitHub Trending",
+      "repo": "ruvnet/ruflo",
+      "title": "Ruflo",
+      "type": "Orquestração multiagente",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 305 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "hook": "Este meta-harness coordena enxames de agentes, memória e fluxos autônomos no mesmo sistema.",
+      "thesis": "O mercado está saindo do agente isolado para equipes de agentes coordenados.",
       "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
+        "arquitetura",
+        "terminal",
+        "swarm demo",
+        "README"
       ],
-      "url": "https://github.com/jundot/omlx",
-      "stars": 25075,
-      "forks": 2580,
-      "issues": 537,
-      "language": "Python",
-      "pushedAt": "2026-12-08T07:23:17Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 305,
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 83360,
+      "forks": 9856,
+      "issues": 595,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T17:07:57Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 222,
       "score": 65,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/jundot/omlx",
+          "url": "https://github.com/ruvnet/ruflo",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 305 stars hoje",
+          "label": "GitHub Trending · 222 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=jundot%20omlx%20AI",
+          "url": "https://www.youtube.com/results?search_query=ruvnet%20ruflo%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=omlx%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Ruflo%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=omlx%20AI",
+          "url": "https://www.tiktok.com/search?q=Ruflo%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 6
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "title": "ai-engineering-from-scratch",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 219 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "stars": 82345,
+      "forks": 14890,
+      "issues": 76,
+      "language": "Python",
+      "pushedAt": "2026-12-08T10:31:44Z",
+      "pushedLabel": "push há 12h",
+      "trendingStarsToday": 219,
+      "score": 65,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 219 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=rohitg00%20ai-engineering-from-scratch%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=ai-engineering-from-scratch%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=ai-engineering-from-scratch%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 7
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -522,12 +455,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31397,
+      "stars": 31404,
       "forks": 3087,
-      "issues": 864,
+      "issues": 860,
       "language": "TypeScript",
-      "pushedAt": "2026-12-08T02:11:56Z",
-      "pushedLabel": "push há 6h",
+      "pushedAt": "2026-12-08T14:08:37Z",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -554,7 +487,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -569,8 +502,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118449,
-      "forks": 10717,
+      "stars": 118724,
+      "forks": 10751,
       "issues": 197,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
@@ -630,10 +563,46 @@
           "kind": "busca"
         }
       ],
-      "rank": 10
+      "rank": 9
     }
   ],
   "news": [
+    {
+      "title": "Asked coding agents to record the problems while working, they recorded nothing",
+      "url": "https://news.ycombinator.com/item?id=50805448",
+      "relatedUrl": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "points": 48,
+      "comments": 20,
+      "publishedAt": "2026-12-08T07:52:09Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://news.ycombinator.com/item?id=50807502",
+      "relatedUrl": "https://github.com/riseandignite/minimail",
+      "points": 27,
+      "comments": 4,
+      "publishedAt": "2026-12-08T12:47:36Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
+      "url": "https://news.ycombinator.com/item?id=50814817",
+      "relatedUrl": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "points": 5,
+      "comments": 5,
+      "publishedAt": "2026-12-08T21:25:42Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Deep Research Agents to Try in 2027",
+      "url": "https://news.ycombinator.com/item?id=50807101",
+      "relatedUrl": "https://extranous.com/blog/top-deep-research-ai-tools-2027/",
+      "points": 9,
+      "comments": 1,
+      "publishedAt": "2026-12-08T11:59:16Z",
+      "source": "Hacker News official API"
+    },
     {
       "title": "Apple could build an App Store for AI agents",
       "url": "https://news.ycombinator.com/item?id=50793031",
@@ -644,99 +613,63 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
-      "url": "https://news.ycombinator.com/item?id=50793347",
-      "relatedUrl": "https://github.com/ixchio/nakedeye",
-      "points": 2,
-      "comments": 4,
-      "publishedAt": "2026-12-07T10:06:14Z",
-      "source": "Hacker News official API"
-    },
-    {
       "title": "Show HN: Multiplayer AI: Agents that sits in channels and get operated by team",
       "url": "https://news.ycombinator.com/item?id=50798431",
       "relatedUrl": "https://theoma.ai",
-      "points": 5,
-      "comments": 2,
-      "publishedAt": "2026-12-07T18:15:39Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
-      "url": "https://news.ycombinator.com/item?id=50797795",
-      "relatedUrl": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
       "points": 6,
-      "comments": 1,
-      "publishedAt": "2026-12-07T17:21:52Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "I let an AI agent organise my life and it became weirdly protective of me",
-      "url": "https://news.ycombinator.com/item?id=50783949",
-      "relatedUrl": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
-      "points": 4,
       "comments": 3,
-      "publishedAt": "2026-12-06T14:12:39Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
-      "url": "https://news.ycombinator.com/item?id=50787527",
-      "relatedUrl": "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/",
-      "points": 8,
-      "comments": 0,
-      "publishedAt": "2026-12-06T20:44:44Z",
+      "publishedAt": "2026-12-07T18:15:39Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "starsToday": 400
+    },
+    {
+      "repo": "helm/helm",
+      "starsToday": 60
+    },
+    {
       "repo": "RinDig/icm-architect",
-      "starsToday": 1293
+      "starsToday": 1704
     },
     {
-      "repo": "Niko1221/Strata",
-      "starsToday": 2852
+      "repo": "ruvnet/ruflo",
+      "starsToday": 222
     },
     {
-      "repo": "bitcoin/bitcoin",
-      "starsToday": 573
+      "repo": "prettier/prettier",
+      "starsToday": 17
+    },
+    {
+      "repo": "fluxcd/flux2",
+      "starsToday": 58
+    },
+    {
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "starsToday": 219
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 1306
+      "starsToday": 1182
     },
     {
-      "repo": "Infisical/infisical",
-      "starsToday": 582
+      "repo": "elastic/elasticsearch",
+      "starsToday": 71
     },
     {
-      "repo": "jesdga95/basalt",
-      "starsToday": 523
+      "repo": "nodejs/node",
+      "starsToday": 79
     },
     {
       "repo": "magnitudedev/magnitude",
-      "starsToday": 1026
+      "starsToday": 1416
     },
     {
-      "repo": "unslothai/unsloth",
-      "starsToday": 483
-    },
-    {
-      "repo": "jundot/omlx",
-      "starsToday": 305
-    },
-    {
-      "repo": "lukasz-madon/awesome-remote-job",
-      "starsToday": 1780
-    },
-    {
-      "repo": "flectar/mail",
-      "starsToday": 270
-    },
-    {
-      "repo": "jackwener/OpenCLI",
-      "starsToday": 124
+      "repo": "BitterSecurity/Decepticon",
+      "starsToday": 713
     }
   ],
   "monitored": [
@@ -753,12 +686,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31397,
+      "stars": 31404,
       "forks": 3087,
-      "issues": 864,
+      "issues": 860,
       "language": "TypeScript",
-      "pushedAt": "2026-12-08T02:11:56Z",
-      "pushedLabel": "push há 6h",
+      "pushedAt": "2026-12-08T14:08:37Z",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -785,7 +718,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -800,8 +733,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118449,
-      "forks": 10717,
+      "stars": 118724,
+      "forks": 10751,
       "issues": 197,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
@@ -861,7 +794,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 10
+      "rank": 9
     }
   ]
 }
