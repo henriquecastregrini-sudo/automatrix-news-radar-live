@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:07:23.912Z",
-  "generatedLabel": "8 de dez. de 2026 · 19:07",
+  "generatedAt": "2026-12-09T02:16:18.560Z",
+  "generatedLabel": "8 de dez. de 2026 · 23:16",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
       ],
       "title": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "stars": 12960,
-      "forks": 1090,
-      "issues": 76,
+      "stars": 13201,
+      "forks": 1114,
+      "issues": 80,
       "language": "Rust",
-      "pushedAt": "2026-12-08T21:47:32Z",
+      "pushedAt": "2026-12-09T02:09:36Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1416,
+      "trendingStarsToday": 1409,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 21464,
-      "forks": 1681,
+      "stars": 21594,
+      "forks": 1694,
       "issues": 238,
       "language": "TypeScript",
       "pushedAt": "2026-12-08T21:43:00Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1182,
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1187,
       "score": 73,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -182,7 +182,7 @@
       "title": "Decepticon",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 713 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 714 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Autonomous Hacking Agent for Red Team",
       "broll": [
         "GitHub Trending",
@@ -191,13 +191,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 9153,
-      "forks": 1824,
+      "stars": 9246,
+      "forks": 1831,
       "issues": 25,
       "language": "Python",
       "pushedAt": "2026-12-08T18:41:25Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 713,
+      "pushedLabel": "push há 8h",
+      "trendingStarsToday": 714,
       "score": 69,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -208,7 +208,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 713 stars hoje",
+          "label": "GitHub Trending · 714 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -235,7 +235,7 @@
       "title": "chrome-devtools-mcp",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 400 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 398 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Chrome DevTools for coding agents",
       "broll": [
         "GitHub Trending",
@@ -244,13 +244,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 62197,
-      "forks": 5247,
+      "stars": 62290,
+      "forks": 5254,
       "issues": 78,
       "language": "TypeScript",
       "pushedAt": "2026-12-08T15:10:55Z",
-      "pushedLabel": "push há 7h",
-      "trendingStarsToday": 400,
+      "pushedLabel": "push há 11h",
+      "trendingStarsToday": 398,
       "score": 68,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -261,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 400 stars hoje",
+          "label": "GitHub Trending · 398 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -297,13 +297,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/RinDig/icm-architect",
-      "stars": 9953,
-      "forks": 966,
+      "stars": 10088,
+      "forks": 974,
       "issues": 30,
       "language": "Python",
       "pushedAt": "2026-10-24T02:19:43Z",
       "pushedLabel": "push há 46d",
-      "trendingStarsToday": 1704,
+      "trendingStarsToday": 1709,
       "score": 67,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -337,59 +337,6 @@
       "rank": 5
     },
     {
-      "repo": "ruvnet/ruflo",
-      "title": "Ruflo",
-      "type": "Orquestração multiagente",
-      "status": "Monitorar hoje",
-      "hook": "Este meta-harness coordena enxames de agentes, memória e fluxos autônomos no mesmo sistema.",
-      "thesis": "O mercado está saindo do agente isolado para equipes de agentes coordenados.",
-      "broll": [
-        "arquitetura",
-        "terminal",
-        "swarm demo",
-        "README"
-      ],
-      "url": "https://github.com/ruvnet/ruflo",
-      "stars": 83360,
-      "forks": 9856,
-      "issues": 595,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-08T17:07:57Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 222,
-      "score": 65,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ruvnet/ruflo",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 222 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ruvnet%20ruflo%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Ruflo%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Ruflo%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "rohitg00/ai-engineering-from-scratch",
       "title": "ai-engineering-from-scratch",
       "type": "Novo no GitHub Trending",
@@ -403,12 +350,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 82345,
-      "forks": 14890,
+      "stars": 82440,
+      "forks": 14896,
       "issues": 76,
       "language": "Python",
       "pushedAt": "2026-12-08T10:31:44Z",
-      "pushedLabel": "push há 12h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": 219,
       "score": 65,
       "social": [],
@@ -440,6 +387,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 6
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "title": "Ruflo",
+      "type": "Orquestração multiagente",
+      "status": "Monitorar hoje",
+      "hook": "Este meta-harness coordena enxames de agentes, memória e fluxos autônomos no mesmo sistema.",
+      "thesis": "O mercado está saindo do agente isolado para equipes de agentes coordenados.",
+      "broll": [
+        "arquitetura",
+        "terminal",
+        "swarm demo",
+        "README"
+      ],
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 83438,
+      "forks": 9862,
+      "issues": 596,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T17:07:57Z",
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": 129,
+      "score": 61,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ruvnet/ruflo",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 129 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=ruvnet%20ruflo%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Ruflo%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Ruflo%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 7
     },
     {
@@ -455,12 +455,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31404,
-      "forks": 3087,
+      "stars": 31408,
+      "forks": 3086,
       "issues": 860,
       "language": "TypeScript",
-      "pushedAt": "2026-12-08T14:08:37Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-09T02:13:06Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -502,12 +502,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118724,
-      "forks": 10751,
-      "issues": 197,
+      "stars": 118785,
+      "forks": 10757,
+      "issues": 198,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 4d",
+      "pushedLabel": "push há 5d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -571,8 +571,8 @@
       "title": "Asked coding agents to record the problems while working, they recorded nothing",
       "url": "https://news.ycombinator.com/item?id=50805448",
       "relatedUrl": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-      "points": 48,
-      "comments": 20,
+      "points": 49,
+      "comments": 21,
       "publishedAt": "2026-12-08T07:52:09Z",
       "source": "Hacker News official API"
     },
@@ -580,8 +580,8 @@
       "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
       "url": "https://news.ycombinator.com/item?id=50807502",
       "relatedUrl": "https://github.com/riseandignite/minimail",
-      "points": 27,
-      "comments": 4,
+      "points": 32,
+      "comments": 13,
       "publishedAt": "2026-12-08T12:47:36Z",
       "source": "Hacker News official API"
     },
@@ -589,8 +589,8 @@
       "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
       "url": "https://news.ycombinator.com/item?id=50814817",
       "relatedUrl": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
-      "points": 5,
-      "comments": 5,
+      "points": 8,
+      "comments": 6,
       "publishedAt": "2026-12-08T21:25:42Z",
       "source": "Hacker News official API"
     },
@@ -604,12 +604,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://news.ycombinator.com/item?id=50793031",
-      "relatedUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "points": 16,
-      "comments": 5,
-      "publishedAt": "2026-12-07T09:15:02Z",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://news.ycombinator.com/item?id=50803734",
+      "relatedUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "points": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-08T03:01:28Z",
       "source": "Hacker News official API"
     },
     {
@@ -625,27 +625,27 @@
   "trending": [
     {
       "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "starsToday": 400
+      "starsToday": 398
     },
     {
       "repo": "helm/helm",
-      "starsToday": 60
+      "starsToday": 23
     },
     {
       "repo": "RinDig/icm-architect",
-      "starsToday": 1704
+      "starsToday": 1709
     },
     {
       "repo": "ruvnet/ruflo",
-      "starsToday": 222
+      "starsToday": 129
     },
     {
       "repo": "prettier/prettier",
-      "starsToday": 17
+      "starsToday": 19
     },
     {
       "repo": "fluxcd/flux2",
-      "starsToday": 58
+      "starsToday": 13
     },
     {
       "repo": "rohitg00/ai-engineering-from-scratch",
@@ -653,23 +653,23 @@
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 1182
+      "starsToday": 1187
     },
     {
       "repo": "elastic/elasticsearch",
-      "starsToday": 71
+      "starsToday": 18
     },
     {
       "repo": "nodejs/node",
-      "starsToday": 79
+      "starsToday": 45
     },
     {
       "repo": "magnitudedev/magnitude",
-      "starsToday": 1416
+      "starsToday": 1409
     },
     {
       "repo": "BitterSecurity/Decepticon",
-      "starsToday": 713
+      "starsToday": 714
     }
   ],
   "monitored": [
@@ -686,12 +686,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31404,
-      "forks": 3087,
+      "stars": 31408,
+      "forks": 3086,
       "issues": 860,
       "language": "TypeScript",
-      "pushedAt": "2026-12-08T14:08:37Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-09T02:13:06Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -733,12 +733,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118724,
-      "forks": 10751,
-      "issues": 197,
+      "stars": 118785,
+      "forks": 10757,
+      "issues": 198,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 4d",
+      "pushedLabel": "push há 5d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
