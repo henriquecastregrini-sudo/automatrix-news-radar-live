@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T06:32:15.541Z",
-  "generatedLabel": "10 de dez. de 2026 · 03:32",
+  "generatedAt": "2026-12-10T11:11:09.547Z",
+  "generatedLabel": "10 de dez. de 2026 · 08:11",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/hindsightai/hindsight",
-      "stars": 68718,
-      "forks": 8250,
-      "issues": 211,
+      "stars": 68996,
+      "forks": 8295,
+      "issues": 207,
       "language": "Python",
-      "pushedAt": "2026-12-10T01:34:13Z",
-      "pushedLabel": "push há 5h",
+      "pushedAt": "2026-12-10T10:57:19Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 1573,
       "score": 77,
       "social": [],
@@ -138,12 +138,12 @@
       ],
       "title": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "stars": 15260,
-      "forks": 1275,
-      "issues": 118,
+      "stars": 15647,
+      "forks": 1294,
+      "issues": 125,
       "language": "Rust",
-      "pushedAt": "2026-12-10T06:22:57Z",
-      "pushedLabel": "push há 0h",
+      "pushedAt": "2026-12-10T08:00:23Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": 1598,
       "score": 75,
       "social": [],
@@ -178,212 +178,226 @@
       "rank": 2
     },
     {
-      "repo": "ruvnet/ruflo",
-      "title": "Ruflo",
-      "type": "Orquestração multiagente",
-      "status": "Monitorar hoje",
-      "hook": "Este meta-harness coordena enxames de agentes, memória e fluxos autônomos no mesmo sistema.",
-      "thesis": "O mercado está saindo do agente isolado para equipes de agentes coordenados.",
+      "repo": "NousResearch/hermes-agent",
+      "title": "Hermes Agent",
+      "type": "Agente open-source",
+      "status": "Gravar agora",
+      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
+      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
       "broll": [
-        "arquitetura",
+        "GitHub",
         "terminal",
-        "swarm demo",
-        "README"
+        "tutorial",
+        "exemplos de automação"
       ],
-      "url": "https://github.com/ruvnet/ruflo",
-      "stars": 83902,
-      "forks": 9891,
-      "issues": 605,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-10T06:19:14Z",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 269841,
+      "forks": 61618,
+      "issues": 55094,
+      "language": "Python",
+      "pushedAt": "2026-12-10T10:46:38Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 465,
+      "trendingStarsToday": 376,
       "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "social": [
+        {
+          "platform": "YouTube",
+          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "views": 225904,
+          "publishedAt": "2026-08-31",
+          "verifiedAt": "07 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/ruvnet/ruflo",
+          "url": "https://github.com/NousResearch/hermes-agent",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 465 stars hoje",
+          "label": "GitHub Trending · 376 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
+          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "kind": "social"
+        },
+        {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ruvnet%20ruflo%20AI",
+          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Ruflo%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Ruflo%20AI",
+          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
           "kind": "busca"
         }
       ],
       "rank": 3
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "title": "Decepticon",
+      "repo": "langbot-app/LangBot",
+      "title": "LangBot",
       "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 601 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Autonomous Hacking Agent for Red Team",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 265 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 10173,
-      "forks": 1913,
-      "issues": 25,
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 21070,
+      "forks": 1984,
+      "issues": 71,
       "language": "Python",
-      "pushedAt": "2026-12-09T07:36:23Z",
-      "pushedLabel": "push há 23h",
-      "trendingStarsToday": 601,
-      "score": 68,
+      "pushedAt": "2026-12-10T11:08:28Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 265,
+      "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/BitterSecurity/Decepticon",
+          "url": "https://github.com/langbot-app/LangBot",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 601 stars hoje",
+          "label": "GitHub Trending · 265 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=BitterSecurity%20Decepticon%20AI",
+          "url": "https://www.youtube.com/results?search_query=langbot-app%20LangBot%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Decepticon%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=LangBot%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Decepticon%20AI",
+          "url": "https://www.tiktok.com/search?q=LangBot%20AI",
           "kind": "busca"
         }
       ],
       "rank": 4
     },
     {
-      "repo": "unslothai/unsloth",
-      "title": "unsloth",
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "title": "ai-money-maker-handbook",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 344 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "hook": "Este repositório ganhou 232 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/unslothai/unsloth",
-      "stars": 82983,
-      "forks": 7982,
-      "issues": 752,
-      "language": "Python",
-      "pushedAt": "2026-12-10T06:29:01Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 344,
-      "score": 68,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars": 10457,
+      "forks": 953,
+      "issues": 18,
+      "language": "CSS",
+      "pushedAt": "2026-12-09T07:46:57Z",
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 232,
+      "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/unslothai/unsloth",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 344 stars hoje",
+          "label": "GitHub Trending · 232 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
+          "url": "https://www.youtube.com/results?search_query=XiaomingX%20ai-money-maker-handbook%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=ai-money-maker-handbook%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
+          "url": "https://www.tiktok.com/search?q=ai-money-maker-handbook%20AI",
           "kind": "busca"
         }
       ],
       "rank": 5
     },
     {
-      "repo": "PurpleDoubleD/locally-uncensored",
-      "title": "locally-uncensored",
+      "repo": "koala73/worldmonitor",
+      "title": "worldmonitor",
       "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 504 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 104 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stars": 6607,
-      "forks": 971,
-      "issues": 44,
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars": 91950,
+      "forks": 14407,
+      "issues": 352,
       "language": "TypeScript",
-      "pushedAt": "2026-12-09T01:36:09Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 504,
-      "score": 66,
+      "pushedAt": "2026-12-10T10:56:16Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 104,
+      "score": 60,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/koala73/worldmonitor",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 504 stars hoje",
+          "label": "GitHub Trending · 104 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=PurpleDoubleD%20locally-uncensored%20AI",
+          "url": "https://www.youtube.com/results?search_query=koala73%20worldmonitor%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=locally-uncensored%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=worldmonitor%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=locally-uncensored%20AI",
+          "url": "https://www.tiktok.com/search?q=worldmonitor%20AI",
           "kind": "busca"
         }
       ],
@@ -403,12 +417,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 35516,
-      "forks": 2446,
-      "issues": 14,
+      "stars": 35633,
+      "forks": 2448,
+      "issues": 15,
       "language": "JavaScript",
-      "pushedAt": "2026-12-10T03:32:53Z",
-      "pushedLabel": "push há 3h",
+      "pushedAt": "2026-12-10T10:42:27Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 114,
       "score": 59,
       "social": [
@@ -468,12 +482,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31432,
-      "forks": 3089,
-      "issues": 857,
+      "stars": 31437,
+      "forks": 3090,
+      "issues": 859,
       "language": "TypeScript",
       "pushedAt": "2026-12-10T02:15:01Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -515,9 +529,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119147,
-      "forks": 10786,
-      "issues": 206,
+      "stars": 119195,
+      "forks": 10793,
+      "issues": 207,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 6d",
@@ -577,6 +591,59 @@
         }
       ],
       "rank": 9
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "title": "sf-skills",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 4 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "stars": 1227,
+      "forks": 422,
+      "issues": 88,
+      "language": "Python",
+      "pushedAt": "2026-12-09T05:08:52Z",
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 4,
+      "score": 33,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 4 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=forcedotcom%20sf-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=sf-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=sf-skills%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 10
     }
   ],
   "news": [
@@ -584,8 +651,8 @@
       "title": "Google AI Ultra plan in eligible coding agents",
       "url": "https://news.ycombinator.com/item?id=50830140",
       "relatedUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "points": 80,
-      "comments": 88,
+      "points": 89,
+      "comments": 96,
       "publishedAt": "2026-12-09T22:38:06Z",
       "source": "Hacker News official API"
     },
@@ -637,52 +704,52 @@
   ],
   "trending": [
     {
+      "repo": "langbot-app/LangBot",
+      "starsToday": 265
+    },
+    {
       "repo": "magnitudedev/magnitude",
       "starsToday": 1598
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "starsToday": 601
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "starsToday": 344
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "starsToday": 1573
-    },
-    {
-      "repo": "ruvnet/ruflo",
-      "starsToday": 465
     },
     {
       "repo": "mksglu/context-mode",
       "starsToday": 114
     },
     {
-      "repo": "PurpleDoubleD/locally-uncensored",
-      "starsToday": 504
+      "repo": "forcedotcom/sf-skills",
+      "starsToday": 4
     },
     {
-      "repo": "langbot-app/LangBot",
-      "starsToday": 265
+      "repo": "NousResearch/hermes-agent",
+      "starsToday": 376
     },
     {
-      "repo": "ethanplusai/sellbird",
-      "starsToday": 264
-    },
-    {
-      "repo": "rancher/rancher",
-      "starsToday": 169
+      "repo": "hindsightai/hindsight",
+      "starsToday": 1573
     },
     {
       "repo": "XiaomingX/ai-money-maker-handbook",
       "starsToday": 232
     },
     {
+      "repo": "zed-industries/gpui",
+      "starsToday": 918
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "starsToday": 104
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "starsToday": 200
+    },
+    {
       "repo": "elastic/elasticsearch",
       "starsToday": 202
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "starsToday": 504
     }
   ],
   "monitored": [
@@ -699,12 +766,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31432,
-      "forks": 3089,
-      "issues": 857,
+      "stars": 31437,
+      "forks": 3090,
+      "issues": 859,
       "language": "TypeScript",
       "pushedAt": "2026-12-10T02:15:01Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -746,9 +813,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119147,
-      "forks": 10786,
-      "issues": 206,
+      "stars": 119195,
+      "forks": 10793,
+      "issues": 207,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 6d",
