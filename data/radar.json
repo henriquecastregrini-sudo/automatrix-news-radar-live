@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T01:09:50.506Z",
-  "generatedLabel": "9 de dez. de 2026 · 22:09",
+  "generatedAt": "2026-12-10T06:32:15.541Z",
+  "generatedLabel": "10 de dez. de 2026 · 03:32",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,6 +72,59 @@
   ],
   "repos": [
     {
+      "repo": "hindsightai/hindsight",
+      "title": "hindsight",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,6 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Hindsight: Agent Memory That Learns",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars": 68718,
+      "forks": 8250,
+      "issues": 211,
+      "language": "Python",
+      "pushedAt": "2026-12-10T01:34:13Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1573,
+      "score": 77,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hindsightai/hindsight",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,6 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=hindsightai%20hindsight%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=hindsight%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=hindsight%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "repo": "magnitudedev/magnitude",
       "type": "Inferência local",
       "status": "Monitorar hoje",
@@ -85,12 +138,12 @@
       ],
       "title": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "stars": 13699,
-      "forks": 1155,
-      "issues": 87,
+      "stars": 15260,
+      "forks": 1275,
+      "issues": 118,
       "language": "Rust",
-      "pushedAt": "2026-12-09T07:20:08Z",
-      "pushedLabel": "push há 18h",
+      "pushedAt": "2026-12-10T06:22:57Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 1598,
       "score": 75,
       "social": [],
@@ -122,7 +175,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "repo": "ruvnet/ruflo",
@@ -138,12 +191,12 @@
         "README"
       ],
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 83541,
-      "forks": 9871,
-      "issues": 601,
+      "stars": 83902,
+      "forks": 9891,
+      "issues": 605,
       "language": "TypeScript",
-      "pushedAt": "2026-12-09T07:28:43Z",
-      "pushedLabel": "push há 18h",
+      "pushedAt": "2026-12-10T06:19:14Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 465,
       "score": 70,
       "social": [],
@@ -175,7 +228,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "repo": "BitterSecurity/Decepticon",
@@ -191,12 +244,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 9370,
-      "forks": 1848,
-      "issues": 26,
+      "stars": 10173,
+      "forks": 1913,
+      "issues": 25,
       "language": "Python",
-      "pushedAt": "2026-12-09T07:31:01Z",
-      "pushedLabel": "push há 18h",
+      "pushedAt": "2026-12-09T07:36:23Z",
+      "pushedLabel": "push há 23h",
       "trendingStarsToday": 601,
       "score": 68,
       "social": [],
@@ -228,7 +281,60 @@
           "kind": "busca"
         }
       ],
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "title": "unsloth",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 344 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 82983,
+      "forks": 7982,
+      "issues": 752,
+      "language": "Python",
+      "pushedAt": "2026-12-10T06:29:01Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 344,
+      "score": 68,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unslothai/unsloth",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 344 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 5
     },
     {
       "repo": "PurpleDoubleD/locally-uncensored",
@@ -244,9 +350,9 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stars": 6343,
-      "forks": 950,
-      "issues": 42,
+      "stars": 6607,
+      "forks": 971,
+      "issues": 44,
       "language": "TypeScript",
       "pushedAt": "2026-12-09T01:36:09Z",
       "pushedLabel": "push há 1d",
@@ -281,60 +387,73 @@
           "kind": "busca"
         }
       ],
-      "rank": 4
+      "rank": 6
     },
     {
-      "repo": "ethanplusai/sellbird",
-      "title": "sellbird",
+      "repo": "mksglu/context-mode",
+      "title": "context-mode",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 264 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "hook": "Este repositório ganhou 114 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/ethanplusai/sellbird",
-      "stars": 9811,
-      "forks": 2009,
-      "issues": 150,
-      "language": "Python",
-      "pushedAt": "2026-12-09T20:56:03Z",
-      "pushedLabel": "push há 4h",
-      "trendingStarsToday": 264,
-      "score": 62,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 35516,
+      "forks": 2446,
+      "issues": 14,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-10T03:32:53Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 114,
+      "score": 59,
+      "social": [
+        {
+          "platform": "X · menções indexadas pelo Trendshift",
+          "label": "Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
+          "url": "https://trendshift.io/repositories/24012",
+          "publishedAt": "2026-10-13",
+          "verifiedAt": "14 OUT 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: última menção indexada em X é de 13 OUT; sem post atual atribuível verificado em YouTube/Shorts, Instagram/Reels, TikTok, Reddit ou LinkedIn. Alegação de redução de 98% segue sem reprodução independente nesta consulta.",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/ethanplusai/sellbird",
+          "url": "https://github.com/mksglu/context-mode",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 264 stars hoje",
+          "label": "GitHub Trending · 114 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
+          "label": "X · menções indexadas pelo Trendshift · Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
+          "url": "https://trendshift.io/repositories/24012",
+          "kind": "social"
+        },
+        {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ethanplusai%20sellbird%20AI",
+          "url": "https://www.youtube.com/results?search_query=mksglu%20context-mode%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=sellbird%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=context-mode%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=sellbird%20AI",
+          "url": "https://www.tiktok.com/search?q=context-mode%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -349,12 +468,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31418,
-      "forks": 3086,
+      "stars": 31432,
+      "forks": 3089,
       "issues": 857,
       "language": "TypeScript",
-      "pushedAt": "2026-12-09T03:51:19Z",
-      "pushedLabel": "push há 21h",
+      "pushedAt": "2026-12-10T02:15:01Z",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -381,7 +500,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -396,9 +515,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118857,
-      "forks": 10767,
-      "issues": 198,
+      "stars": 119147,
+      "forks": 10786,
+      "issues": 206,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 6d",
@@ -457,7 +576,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 9
     }
   ],
   "news": [
@@ -465,8 +584,8 @@
       "title": "Google AI Ultra plan in eligible coding agents",
       "url": "https://news.ycombinator.com/item?id=50830140",
       "relatedUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "points": 63,
-      "comments": 56,
+      "points": 80,
+      "comments": 88,
       "publishedAt": "2026-12-09T22:38:06Z",
       "source": "Hacker News official API"
     },
@@ -483,18 +602,18 @@
       "title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
       "url": "https://news.ycombinator.com/item?id=50826505",
       "relatedUrl": "https://github.com/second-moment-ai/shmem",
-      "points": 8,
+      "points": 9,
       "comments": 0,
       "publishedAt": "2026-12-09T18:28:11Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://news.ycombinator.com/item?id=50807502",
-      "relatedUrl": "https://github.com/riseandignite/minimail",
-      "points": 51,
-      "comments": 29,
-      "publishedAt": "2026-12-08T12:47:36Z",
+      "title": "Microsoft: AI agents communicating in a language we don't understand",
+      "url": "https://news.ycombinator.com/item?id=50819054",
+      "relatedUrl": "https://www.youtube.com/watch?v=Vt_CZ2Qus9I",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-09T06:13:51Z",
       "source": "Hacker News official API"
     },
     {
@@ -507,12 +626,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Deep Research Agents to Try in 2027",
-      "url": "https://news.ycombinator.com/item?id=50807101",
-      "relatedUrl": "https://extranous.com/blog/top-deep-research-ai-tools-2027/",
-      "points": 9,
-      "comments": 1,
-      "publishedAt": "2026-12-08T11:59:16Z",
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "url": "https://news.ycombinator.com/item?id=50809804",
+      "relatedUrl": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "points": 8,
+      "comments": 0,
+      "publishedAt": "2026-12-08T15:43:27Z",
       "source": "Hacker News official API"
     }
   ],
@@ -580,12 +699,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31418,
-      "forks": 3086,
+      "stars": 31432,
+      "forks": 3089,
       "issues": 857,
       "language": "TypeScript",
-      "pushedAt": "2026-12-09T03:51:19Z",
-      "pushedLabel": "push há 21h",
+      "pushedAt": "2026-12-10T02:15:01Z",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -612,7 +731,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -627,9 +746,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 118857,
-      "forks": 10767,
-      "issues": 198,
+      "stars": 119147,
+      "forks": 10786,
+      "issues": 206,
       "language": "Python",
       "pushedAt": "2026-12-04T13:06:06Z",
       "pushedLabel": "push há 6d",
@@ -688,7 +807,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 9
     }
   ]
 }
