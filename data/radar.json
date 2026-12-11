@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:57:51.464Z",
-  "generatedLabel": "11 de dez. de 2026 · 00:57",
+  "generatedAt": "2026-12-11T08:19:32.043Z",
+  "generatedLabel": "11 de dez. de 2026 · 05:19",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -90,7 +90,7 @@
       "issues": 204,
       "language": "Python",
       "pushedAt": "2026-12-11T00:56:00Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": 2235,
       "score": 77,
       "social": [],
@@ -143,7 +143,7 @@
       "issues": 137,
       "language": "Rust",
       "pushedAt": "2026-12-11T02:29:08Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 1741,
       "score": 75,
       "social": [],
@@ -196,7 +196,7 @@
       "issues": 18,
       "language": "CSS",
       "pushedAt": "2026-12-10T11:23:24Z",
-      "pushedLabel": "push há 17h",
+      "pushedLabel": "push há 21h",
       "trendingStarsToday": 1184,
       "score": 72,
       "social": [],
@@ -249,7 +249,7 @@
       "issues": 70,
       "language": "Python",
       "pushedAt": "2026-12-11T03:44:59Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 832,
       "score": 71,
       "social": [],
@@ -302,7 +302,7 @@
       "issues": 55319,
       "language": "Python",
       "pushedAt": "2026-12-11T03:56:40Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 384,
       "score": 71,
       "social": [
@@ -369,7 +369,7 @@
       "issues": 13,
       "language": "JavaScript",
       "pushedAt": "2026-12-11T03:32:43Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 438,
       "score": 68,
       "social": [
@@ -435,7 +435,7 @@
       "issues": 350,
       "language": "TypeScript",
       "pushedAt": "2026-12-11T03:53:17Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 239,
       "score": 66,
       "social": [],
@@ -487,7 +487,7 @@
       "issues": 839,
       "language": "TypeScript",
       "pushedAt": "2026-12-11T02:14:49Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -515,59 +515,6 @@
         }
       ],
       "rank": 8
-    },
-    {
-      "repo": "forcedotcom/sf-skills",
-      "title": "sf-skills",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 6 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "stars": 1385,
-      "forks": 469,
-      "issues": 93,
-      "language": "Python",
-      "pushedAt": "2026-12-09T05:08:52Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 6,
-      "score": 35,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/forcedotcom/sf-skills",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 6 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=forcedotcom%20sf-skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=sf-skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=sf-skills%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 9
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -643,6 +590,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 9
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "title": "sf-skills",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 6 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "stars": 1385,
+      "forks": 469,
+      "issues": 93,
+      "language": "Python",
+      "pushedAt": "2026-12-09T05:08:52Z",
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 6,
+      "score": 28,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 6 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=forcedotcom%20sf-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=sf-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=sf-skills%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 10
     }
   ],
@@ -651,8 +651,8 @@
       "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
       "url": "https://news.ycombinator.com/item?id=50847102",
       "relatedUrl": "https://github.com/Dicklesworthstone/pi_agent_rust",
-      "points": 5,
-      "comments": 9,
+      "points": 6,
+      "comments": 11,
       "publishedAt": "2026-12-11T00:55:09Z",
       "source": "Hacker News official API"
     },
@@ -660,7 +660,7 @@
       "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
       "url": "https://news.ycombinator.com/item?id=50842487",
       "relatedUrl": "https://merrai.co/",
-      "points": 9,
+      "points": 10,
       "comments": 10,
       "publishedAt": "2026-12-10T18:57:55Z",
       "source": "Hacker News official API"
@@ -679,7 +679,7 @@
       "url": "https://news.ycombinator.com/item?id=50830140",
       "relatedUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "points": 94,
-      "comments": 103,
+      "comments": 104,
       "publishedAt": "2026-12-09T22:38:06Z",
       "source": "Hacker News official API"
     },
@@ -771,7 +771,7 @@
       "issues": 839,
       "language": "TypeScript",
       "pushedAt": "2026-12-11T02:14:49Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -874,7 +874,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 10
+      "rank": 9
     }
   ]
 }
