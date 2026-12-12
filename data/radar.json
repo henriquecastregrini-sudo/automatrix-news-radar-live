@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:34:29.353Z",
-  "generatedLabel": "12 de dez. de 2026 · 05:34",
+  "generatedAt": "2026-12-12T12:15:17.479Z",
+  "generatedLabel": "12 de dez. de 2026 · 09:15",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,170 +72,64 @@
   ],
   "repos": [
     {
-      "repo": "hindsightai/hindsight",
-      "title": "hindsight",
+      "repo": "BaaRai/ARTEX",
+      "title": "ARTEX",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Hindsight: Agent Memory That Learns",
+      "hook": "Este repositório ganhou 1,5 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/hindsightai/hindsight",
-      "stars": 71063,
-      "forks": 8783,
-      "issues": 213,
-      "language": "Python",
-      "pushedAt": "2026-12-11T17:32:41Z",
-      "pushedLabel": "push há 15h",
-      "trendingStarsToday": 1279,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "stars": 38531,
+      "forks": 13934,
+      "issues": 173,
+      "language": "Go",
+      "pushedAt": "2026-12-12T07:49:11Z",
+      "pushedLabel": "push há 4h",
+      "trendingStarsToday": 1501,
       "score": 76,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/hindsightai/hindsight",
+          "url": "https://github.com/BaaRai/ARTEX",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "label": "GitHub Trending · 1,5 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=hindsightai%20hindsight%20AI",
+          "url": "https://www.youtube.com/results?search_query=BaaRai%20ARTEX%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=hindsight%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=ARTEX%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=hindsight%20AI",
+          "url": "https://www.tiktok.com/search?q=ARTEX%20AI",
           "kind": "busca"
         }
       ],
       "rank": 1
     },
     {
-      "repo": "langbot-app/LangBot",
-      "title": "LangBot",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,6 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars": 23360,
-      "forks": 2263,
-      "issues": 73,
-      "language": "Python",
-      "pushedAt": "2026-12-12T08:28:38Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1556,
-      "score": 75,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/langbot-app/LangBot",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,6 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=langbot-app%20LangBot%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=LangBot%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=LangBot%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "title": "worldmonitor",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 675 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/koala73/worldmonitor",
-      "stars": 93129,
-      "forks": 14631,
-      "issues": 360,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-12T08:29:56Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 675,
-      "score": 72,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/koala73/worldmonitor",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 675 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=koala73%20worldmonitor%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=worldmonitor%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=worldmonitor%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 3
-    },
-    {
       "repo": "mksglu/context-mode",
       "title": "context-mode",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 468 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "broll": [
         "GitHub Trending",
@@ -244,14 +138,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 37160,
-      "forks": 2506,
+      "stars": 37385,
+      "forks": 2513,
       "issues": 17,
       "language": "JavaScript",
       "pushedAt": "2026-12-12T03:31:22Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 468,
-      "score": 68,
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": 1273,
+      "score": 75,
       "social": [
         {
           "platform": "X · menções indexadas pelo Trendshift",
@@ -269,7 +163,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 468 stars hoje",
+          "label": "GitHub Trending · 1,3 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -294,6 +188,112 @@
           "kind": "busca"
         }
       ],
+      "rank": 2
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "title": "LangBot",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 926 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars": 23520,
+      "forks": 2298,
+      "issues": 80,
+      "language": "Python",
+      "pushedAt": "2026-12-12T12:05:41Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 926,
+      "score": 72,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langbot-app/LangBot",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 926 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=langbot-app%20LangBot%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=LangBot%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=LangBot%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "title": "worldmonitor",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 608 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars": 93211,
+      "forks": 14665,
+      "issues": 355,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-12T12:11:57Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 608,
+      "score": 72,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/koala73/worldmonitor",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 608 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=koala73%20worldmonitor%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=worldmonitor%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=worldmonitor%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 4
     },
     {
@@ -310,14 +310,14 @@
         "post técnico da Cloudflare"
       ],
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 85628,
-      "forks": 5930,
-      "issues": 164,
+      "stars": 85830,
+      "forks": 5965,
+      "issues": 165,
       "language": "JavaScript",
       "pushedAt": "2026-12-09T20:51:48Z",
       "pushedLabel": "push há 3d",
-      "trendingStarsToday": 462,
-      "score": 63,
+      "trendingStarsToday": 1418,
+      "score": 70,
       "social": [
         {
           "platform": "YouTube",
@@ -337,7 +337,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 462 stars hoje",
+          "label": "GitHub Trending · 1,4 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -365,57 +365,124 @@
       "rank": 5
     },
     {
-      "repo": "KKKKhazix/khazix-skills",
-      "title": "khazix-skills",
+      "repo": "NousResearch/hermes-agent",
+      "title": "Hermes Agent",
+      "type": "Agente open-source",
+      "status": "Gravar agora",
+      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
+      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
+      "broll": [
+        "GitHub",
+        "terminal",
+        "tutorial",
+        "exemplos de automação"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 270838,
+      "forks": 61908,
+      "issues": 55431,
+      "language": "Python",
+      "pushedAt": "2026-12-12T12:15:12Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 336,
+      "score": 70,
+      "social": [
+        {
+          "platform": "YouTube",
+          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "views": 225904,
+          "publishedAt": "2026-08-31",
+          "verifiedAt": "07 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 336 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "kind": "social"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "title": "OpenBot",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 178 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "hook": "Este repositório ganhou 223 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "stars": 23589,
-      "forks": 2505,
-      "issues": 9,
-      "language": "Python",
-      "pushedAt": "2026-12-09T21:52:01Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 178,
-      "score": 54,
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "stars": 15321,
+      "forks": 1968,
+      "issues": 414,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-12T12:14:25Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 223,
+      "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "url": "https://github.com/CopilotKit/OpenBot",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 178 stars hoje",
+          "label": "GitHub Trending · 223 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=KKKKhazix%20khazix-skills%20AI",
+          "url": "https://www.youtube.com/results?search_query=CopilotKit%20OpenBot%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=khazix-skills%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=OpenBot%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=khazix-skills%20AI",
+          "url": "https://www.tiktok.com/search?q=OpenBot%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -430,12 +497,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119704,
-      "forks": 10836,
+      "stars": 119748,
+      "forks": 10844,
       "issues": 217,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -491,7 +558,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -506,12 +573,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31465,
+      "stars": 31466,
       "forks": 3096,
       "issues": 836,
       "language": "TypeScript",
       "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -538,7 +605,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 9
     }
   ],
   "news": [
@@ -546,7 +613,7 @@
       "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
       "url": "https://news.ycombinator.com/item?id=50861626",
       "relatedUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-      "points": 11,
+      "points": 12,
       "comments": 1,
       "publishedAt": "2026-12-12T01:27:55Z",
       "source": "Hacker News official API"
@@ -600,51 +667,51 @@
   "trending": [
     {
       "repo": "mksglu/context-mode",
-      "starsToday": 468
+      "starsToday": 1273
     },
     {
-      "repo": "cloudflare/security-audit-skill",
-      "starsToday": 462
+      "repo": "zed-industries/gpui",
+      "starsToday": 648
     },
     {
       "repo": "langbot-app/LangBot",
-      "starsToday": 1556
+      "starsToday": 926
     },
     {
-      "repo": "koala73/worldmonitor",
-      "starsToday": 675
-    },
-    {
-      "repo": "KKKKhazix/khazix-skills",
-      "starsToday": 178
-    },
-    {
-      "repo": "hindsightai/hindsight",
-      "starsToday": 1279
-    },
-    {
-      "repo": "forcedotcom/sf-skills",
-      "starsToday": 213
-    },
-    {
-      "repo": "MiniMax-AI/minimax-code",
-      "starsToday": 413
-    },
-    {
-      "repo": "MervinPraison/PraisonAI",
-      "starsToday": 24
-    },
-    {
-      "repo": "DietrichGebert/ponytail",
-      "starsToday": 643
-    },
-    {
-      "repo": "weave-os/router",
-      "starsToday": 33
+      "repo": "BaaRai/ARTEX",
+      "starsToday": 1501
     },
     {
       "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "starsToday": 17
+      "starsToday": 108
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "starsToday": 1418
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "starsToday": 608
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "starsToday": 223
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "starsToday": 336
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "starsToday": 1110
+    },
+    {
+      "repo": "weave-os/router",
+      "starsToday": 293
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "starsToday": 1638
     }
   ],
   "monitored": [
@@ -661,12 +728,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119704,
-      "forks": 10836,
+      "stars": 119748,
+      "forks": 10844,
       "issues": 217,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -722,7 +789,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -737,12 +804,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31465,
+      "stars": 31466,
       "forks": 3096,
       "issues": 836,
       "language": "TypeScript",
       "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -769,7 +836,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 9
     }
   ]
 }
