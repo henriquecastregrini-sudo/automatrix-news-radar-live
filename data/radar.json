@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T03:48:24.068Z",
-  "generatedLabel": "12 de dez. de 2026 · 00:48",
+  "generatedAt": "2026-12-12T08:34:29.353Z",
+  "generatedLabel": "12 de dez. de 2026 · 05:34",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/hindsightai/hindsight",
-      "stars": 70902,
-      "forks": 8717,
-      "issues": 211,
+      "stars": 71063,
+      "forks": 8783,
+      "issues": 213,
       "language": "Python",
       "pushedAt": "2026-12-11T17:32:41Z",
-      "pushedLabel": "push há 10h",
+      "pushedLabel": "push há 15h",
       "trendingStarsToday": 1279,
       "score": 76,
       "social": [],
@@ -138,12 +138,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/langbot-app/LangBot",
-      "stars": 23166,
-      "forks": 2229,
-      "issues": 75,
+      "stars": 23360,
+      "forks": 2263,
+      "issues": 73,
       "language": "Python",
-      "pushedAt": "2026-12-11T19:59:16Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-12T08:28:38Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 1556,
       "score": 75,
       "social": [],
@@ -191,11 +191,11 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 93021,
-      "forks": 14600,
-      "issues": 354,
+      "stars": 93129,
+      "forks": 14631,
+      "issues": 360,
       "language": "TypeScript",
-      "pushedAt": "2026-12-12T03:20:51Z",
+      "pushedAt": "2026-12-12T08:29:56Z",
       "pushedLabel": "push há 0h",
       "trendingStarsToday": 675,
       "score": 72,
@@ -244,12 +244,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 36950,
-      "forks": 2498,
-      "issues": 15,
+      "stars": 37160,
+      "forks": 2506,
+      "issues": 17,
       "language": "JavaScript",
       "pushedAt": "2026-12-12T03:31:22Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 468,
       "score": 68,
       "social": [
@@ -310,12 +310,12 @@
         "post técnico da Cloudflare"
       ],
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 85377,
-      "forks": 5886,
-      "issues": 162,
+      "stars": 85628,
+      "forks": 5930,
+      "issues": 164,
       "language": "JavaScript",
       "pushedAt": "2026-12-09T20:51:48Z",
-      "pushedLabel": "push há 2d",
+      "pushedLabel": "push há 3d",
       "trendingStarsToday": 462,
       "score": 63,
       "social": [
@@ -378,8 +378,8 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/KKKKhazix/khazix-skills",
-      "stars": 23505,
-      "forks": 2481,
+      "stars": 23589,
+      "forks": 2505,
       "issues": 9,
       "language": "Python",
       "pushedAt": "2026-12-09T21:52:01Z",
@@ -418,53 +418,6 @@
       "rank": 6
     },
     {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31461,
-      "forks": 3094,
-      "issues": 835,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 7
-    },
-    {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
       "status": "Monitorar hoje",
@@ -477,14 +430,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119671,
-      "forks": 10848,
-      "issues": 214,
+      "stars": 119704,
+      "forks": 10836,
+      "issues": 217,
       "language": "Python",
-      "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 8d",
+      "pushedAt": "2026-12-12T07:17:28Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
-      "score": 35,
+      "score": 42,
       "social": [
         {
           "platform": "Reddit",
@@ -538,6 +491,53 @@
           "kind": "busca"
         }
       ],
+      "rank": 7
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31465,
+      "forks": 3096,
+      "issues": 836,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-12T02:13:16Z",
+      "pushedLabel": "push há 6h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 8
     }
   ],
@@ -546,8 +546,8 @@
       "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
       "url": "https://news.ycombinator.com/item?id=50861626",
       "relatedUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-      "points": 9,
-      "comments": 0,
+      "points": 11,
+      "comments": 1,
       "publishedAt": "2026-12-12T01:27:55Z",
       "source": "Hacker News official API"
     },
@@ -564,7 +564,7 @@
       "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
       "url": "https://news.ycombinator.com/item?id=50856791",
       "relatedUrl": "https://github.com/A79-ai/ampup-memory",
-      "points": 11,
+      "points": 12,
       "comments": 5,
       "publishedAt": "2026-12-11T18:12:12Z",
       "source": "Hacker News official API"
@@ -649,53 +649,6 @@
   ],
   "monitored": [
     {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31461,
-      "forks": 3094,
-      "issues": 835,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 7
-    },
-    {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
       "status": "Monitorar hoje",
@@ -708,14 +661,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119671,
-      "forks": 10848,
-      "issues": 214,
+      "stars": 119704,
+      "forks": 10836,
+      "issues": 217,
       "language": "Python",
-      "pushedAt": "2026-12-04T13:06:06Z",
-      "pushedLabel": "push há 8d",
+      "pushedAt": "2026-12-12T07:17:28Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
-      "score": 35,
+      "score": 42,
       "social": [
         {
           "platform": "Reddit",
@@ -766,6 +719,53 @@
         {
           "label": "Buscar TikTok",
           "url": "https://www.tiktok.com/search?q=Agent-Reach%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31465,
+      "forks": 3096,
+      "issues": 836,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-12T02:13:16Z",
+      "pushedLabel": "push há 6h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
           "kind": "busca"
         }
       ],
