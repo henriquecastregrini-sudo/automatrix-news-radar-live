@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T12:15:17.479Z",
-  "generatedLabel": "12 de dez. de 2026 · 09:15",
+  "generatedAt": "2026-12-13T02:25:51.547Z",
+  "generatedLabel": "12 de dez. de 2026 · 23:25",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,59 +72,6 @@
   ],
   "repos": [
     {
-      "repo": "BaaRai/ARTEX",
-      "title": "ARTEX",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,5 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/BaaRai/ARTEX",
-      "stars": 38531,
-      "forks": 13934,
-      "issues": 173,
-      "language": "Go",
-      "pushedAt": "2026-12-12T07:49:11Z",
-      "pushedLabel": "push há 4h",
-      "trendingStarsToday": 1501,
-      "score": 76,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,5 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=BaaRai%20ARTEX%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=ARTEX%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=ARTEX%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
       "repo": "mksglu/context-mode",
       "title": "context-mode",
       "type": "Novo no GitHub Trending",
@@ -138,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 37385,
-      "forks": 2513,
-      "issues": 17,
+      "stars": 37961,
+      "forks": 2761,
+      "issues": 22,
       "language": "JavaScript",
-      "pushedAt": "2026-12-12T03:31:22Z",
-      "pushedLabel": "push há 9h",
-      "trendingStarsToday": 1273,
+      "pushedAt": "2026-12-12T21:53:39Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1274,
       "score": 75,
       "social": [
         {
@@ -188,6 +135,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 1
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "title": "ARTEX",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/BaaRai/ARTEX",
+      "stars": 39307,
+      "forks": 14379,
+      "issues": 182,
+      "language": "Go",
+      "pushedAt": "2026-12-12T22:44:59Z",
+      "pushedLabel": "push há 4h",
+      "trendingStarsToday": 1090,
+      "score": 74,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,1 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=BaaRai%20ARTEX%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=ARTEX%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=ARTEX%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 2
     },
     {
@@ -195,7 +195,7 @@
       "title": "LangBot",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 926 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 927 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "broll": [
         "GitHub Trending",
@@ -204,13 +204,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/langbot-app/LangBot",
-      "stars": 23520,
-      "forks": 2298,
-      "issues": 80,
+      "stars": 23956,
+      "forks": 2552,
+      "issues": 77,
       "language": "Python",
-      "pushedAt": "2026-12-12T12:05:41Z",
+      "pushedAt": "2026-12-13T02:06:36Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 926,
+      "trendingStarsToday": 927,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -221,7 +221,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 926 stars hoje",
+          "label": "GitHub Trending · 927 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -248,7 +248,7 @@
       "title": "worldmonitor",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 608 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 607 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "broll": [
         "GitHub Trending",
@@ -257,13 +257,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 93211,
-      "forks": 14665,
-      "issues": 355,
+      "stars": 93571,
+      "forks": 14896,
+      "issues": 357,
       "language": "TypeScript",
-      "pushedAt": "2026-12-12T12:11:57Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 608,
+      "pushedAt": "2026-12-12T21:51:40Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 607,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -274,7 +274,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 608 stars hoje",
+          "label": "GitHub Trending · 607 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -310,13 +310,13 @@
         "post técnico da Cloudflare"
       ],
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 85830,
-      "forks": 5965,
-      "issues": 165,
+      "stars": 86329,
+      "forks": 6271,
+      "issues": 171,
       "language": "JavaScript",
       "pushedAt": "2026-12-09T20:51:48Z",
       "pushedLabel": "push há 3d",
-      "trendingStarsToday": 1418,
+      "trendingStarsToday": 1416,
       "score": 70,
       "social": [
         {
@@ -378,13 +378,13 @@
         "exemplos de automação"
       ],
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 270838,
-      "forks": 61908,
-      "issues": 55431,
+      "stars": 271155,
+      "forks": 62200,
+      "issues": 55570,
       "language": "Python",
-      "pushedAt": "2026-12-12T12:15:12Z",
+      "pushedAt": "2026-12-13T02:24:46Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 336,
+      "trendingStarsToday": 342,
       "score": 70,
       "social": [
         {
@@ -404,7 +404,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 336 stars hoje",
+          "label": "GitHub Trending · 342 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -436,7 +436,7 @@
       "title": "OpenBot",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 223 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 229 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "broll": [
         "GitHub Trending",
@@ -445,13 +445,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/CopilotKit/OpenBot",
-      "stars": 15321,
-      "forks": 1968,
-      "issues": 414,
+      "stars": 15547,
+      "forks": 2242,
+      "issues": 374,
       "language": "TypeScript",
-      "pushedAt": "2026-12-12T12:14:25Z",
+      "pushedAt": "2026-12-13T02:18:29Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 223,
+      "trendingStarsToday": 229,
       "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -462,7 +462,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 223 stars hoje",
+          "label": "GitHub Trending · 229 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -502,7 +502,7 @@
       "issues": 217,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 5h",
+      "pushedLabel": "push há 19h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -578,7 +578,7 @@
       "issues": 836,
       "language": "TypeScript",
       "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 10h",
+      "pushedLabel": "push há 1d",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -610,6 +610,15 @@
   ],
   "news": [
     {
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://news.ycombinator.com/item?id=50866957",
+      "relatedUrl": "https://cribbinsb.github.io/nanocodec/",
+      "points": 11,
+      "comments": 2,
+      "publishedAt": "2026-12-12T16:36:49Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
       "url": "https://news.ycombinator.com/item?id=50861626",
       "relatedUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
@@ -619,12 +628,21 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
-      "url": "https://news.ycombinator.com/item?id=50847102",
-      "relatedUrl": "https://github.com/Dicklesworthstone/pi_agent_rust",
-      "points": 8,
-      "comments": 13,
-      "publishedAt": "2026-12-11T00:55:09Z",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://news.ycombinator.com/item?id=50869724",
+      "relatedUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "points": 12,
+      "comments": 0,
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+      "url": "https://news.ycombinator.com/item?id=50871079",
+      "relatedUrl": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+      "points": 3,
+      "comments": 3,
+      "publishedAt": "2026-12-12T23:38:28Z",
       "source": "Hacker News official API"
     },
     {
@@ -632,7 +650,7 @@
       "url": "https://news.ycombinator.com/item?id=50856791",
       "relatedUrl": "https://github.com/A79-ai/ampup-memory",
       "points": 12,
-      "comments": 5,
+      "comments": 9,
       "publishedAt": "2026-12-11T18:12:12Z",
       "source": "Hacker News official API"
     },
@@ -644,42 +662,24 @@
       "comments": 2,
       "publishedAt": "2026-12-11T20:06:50Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
-      "url": "https://news.ycombinator.com/item?id=50842487",
-      "relatedUrl": "https://merrai.co/",
-      "points": 10,
-      "comments": 10,
-      "publishedAt": "2026-12-10T18:57:55Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Does your agent need RL?",
-      "url": "https://news.ycombinator.com/item?id=50841566",
-      "relatedUrl": "https://www.withbeaker.ai/blog/do-you-really-need-rl",
-      "points": 5,
-      "comments": 2,
-      "publishedAt": "2026-12-10T17:57:07Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "mksglu/context-mode",
-      "starsToday": 1273
+      "starsToday": 1274
     },
     {
       "repo": "zed-industries/gpui",
-      "starsToday": 648
+      "starsToday": 649
     },
     {
       "repo": "langbot-app/LangBot",
-      "starsToday": 926
+      "starsToday": 927
     },
     {
       "repo": "BaaRai/ARTEX",
-      "starsToday": 1501
+      "starsToday": 1090
     },
     {
       "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -687,23 +687,23 @@
     },
     {
       "repo": "cloudflare/security-audit-skill",
-      "starsToday": 1418
+      "starsToday": 1416
     },
     {
       "repo": "koala73/worldmonitor",
-      "starsToday": 608
+      "starsToday": 607
     },
     {
       "repo": "CopilotKit/OpenBot",
-      "starsToday": 223
+      "starsToday": 229
     },
     {
       "repo": "NousResearch/hermes-agent",
-      "starsToday": 336
+      "starsToday": 342
     },
     {
       "repo": "DietrichGebert/ponytail",
-      "starsToday": 1110
+      "starsToday": 1109
     },
     {
       "repo": "weave-os/router",
@@ -711,7 +711,7 @@
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
-      "starsToday": 1638
+      "starsToday": 1618
     }
   ],
   "monitored": [
@@ -733,7 +733,7 @@
       "issues": 217,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 5h",
+      "pushedLabel": "push há 19h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -809,7 +809,7 @@
       "issues": 836,
       "language": "TypeScript",
       "pushedAt": "2026-12-12T02:13:16Z",
-      "pushedLabel": "push há 10h",
+      "pushedLabel": "push há 1d",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
