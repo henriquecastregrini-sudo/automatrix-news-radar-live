@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:56:39.005Z",
-  "generatedLabel": "13 de dez. de 2026 · 06:56",
+  "generatedAt": "2026-12-14T02:13:23.615Z",
+  "generatedLabel": "13 de dez. de 2026 · 23:13",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,11 +72,103 @@
   ],
   "repos": [
     {
+      "repo": "DietrichGebert/ponytail",
+      "title": "Ponytail",
+      "type": "Skill para agentes",
+      "status": "Gravar agora",
+      "hook": "Um repo está ensinando agentes a pensar como o desenvolvedor sênior mais preguiçoso da equipe.",
+      "thesis": "A habilidade mais valiosa de um agente pode ser evitar código desnecessário.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "exemplos YAGNI",
+        "antes e depois do código"
+      ],
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 212081,
+      "forks": 12791,
+      "issues": 360,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-13T04:58:39Z",
+      "pushedLabel": "push há 21h",
+      "trendingStarsToday": 1316,
+      "score": 78,
+      "social": [
+        {
+          "platform": "Reddit",
+          "label": "r/AgentSkills · comparação de packs de skills que cita Ponytail e Matt Pocock · 105 votos públicos · publicado 05 SET",
+          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
+          "engagement": 105,
+          "publishedAt": "2026-09-05",
+          "verifiedAt": "01 OUT 2026"
+        },
+        {
+          "platform": "Reddit",
+          "label": "r/BestGitHubRepos · discussão nova sobre a ideia de simplificar código gerado por agentes · comentários recentes; votos não visíveis na checagem",
+          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wvvn3b/ponytail_makes_your_ai_agent_think_like_the/",
+          "publishedAt": "2026-10-02",
+          "verifiedAt": "03 OUT 2026"
+        },
+        {
+          "platform": "YouTube",
+          "label": "Better Stack · demonstração de Ponytail · 254k views · publicado 20 JUN · referência histórica",
+          "url": "https://www.youtube.com/watch?v=2xuFcmUAQUc",
+          "views": 254926,
+          "publishedAt": "2026-06-20",
+          "verifiedAt": "07 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Reddit · r/AgentSkills · comparação de packs de skills que cita Ponytail e Matt Pocock · 105 votos públicos · publicado 05 SET",
+          "url": "https://www.reddit.com/r/AgentSkills/comments/1w7zmqf/superpowers_vs_agent_skills_vs_matt_pocock_which/",
+          "kind": "social"
+        },
+        {
+          "label": "Reddit · r/BestGitHubRepos · discussão nova sobre a ideia de simplificar código gerado por agentes · comentários recentes; votos não visíveis na checagem",
+          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wvvn3b/ponytail_makes_your_ai_agent_think_like_the/",
+          "kind": "social"
+        },
+        {
+          "label": "YouTube · Better Stack · demonstração de Ponytail · 254k views · publicado 20 JUN · referência histórica",
+          "url": "https://www.youtube.com/watch?v=2xuFcmUAQUc",
+          "kind": "social"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=DietrichGebert%20ponytail%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Ponytail%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Ponytail%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "repo": "mksglu/context-mode",
       "title": "context-mode",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "broll": [
         "GitHub Trending",
@@ -85,14 +177,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mksglu/context-mode",
-      "stars": 38291,
-      "forks": 2742,
-      "issues": 23,
+      "stars": 39170,
+      "forks": 2785,
+      "issues": 22,
       "language": "JavaScript",
-      "pushedAt": "2026-12-13T03:33:21Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 1274,
-      "score": 75,
+      "pushedAt": "2026-12-13T21:39:25Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1059,
+      "score": 74,
       "social": [
         {
           "platform": "X · menções indexadas pelo Trendshift",
@@ -110,7 +202,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "label": "GitHub Trending · 1,1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -135,109 +227,70 @@
           "kind": "busca"
         }
       ],
-      "rank": 1
-    },
-    {
-      "repo": "BaaRai/ARTEX",
-      "title": "ARTEX",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/BaaRai/ARTEX",
-      "stars": 39666,
-      "forks": 14466,
-      "issues": 192,
-      "language": "Go",
-      "pushedAt": "2026-12-13T07:36:28Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 1090,
-      "score": 74,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,1 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=BaaRai%20ARTEX%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=ARTEX%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=ARTEX%20AI",
-          "kind": "busca"
-        }
-      ],
       "rank": 2
     },
     {
-      "repo": "langbot-app/LangBot",
-      "title": "LangBot",
-      "type": "Novo no GitHub Trending",
+      "repo": "NousResearch/hermes-agent",
+      "title": "Hermes Agent",
+      "type": "Agente open-source",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 927 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
+      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
       "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
+        "GitHub",
+        "terminal",
+        "tutorial",
+        "exemplos de automação"
       ],
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars": 24222,
-      "forks": 2534,
-      "issues": 80,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 271701,
+      "forks": 62450,
+      "issues": 55950,
       "language": "Python",
-      "pushedAt": "2026-12-13T09:53:48Z",
+      "pushedAt": "2026-12-14T02:10:41Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 927,
-      "score": 72,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "trendingStarsToday": 576,
+      "score": 73,
+      "social": [
+        {
+          "platform": "YouTube",
+          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "views": 225904,
+          "publishedAt": "2026-08-31",
+          "verifiedAt": "07 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/langbot-app/LangBot",
+          "url": "https://github.com/NousResearch/hermes-agent",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 927 stars hoje",
+          "label": "GitHub Trending · 576 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
+          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
+          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "kind": "social"
+        },
+        {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=langbot-app%20LangBot%20AI",
+          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=LangBot%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=LangBot%20AI",
+          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
           "kind": "busca"
         }
       ],
@@ -248,7 +301,7 @@
       "title": "worldmonitor",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 607 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 604 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "broll": [
         "GitHub Trending",
@@ -257,13 +310,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 93745,
-      "forks": 14827,
-      "issues": 357,
+      "stars": 94231,
+      "forks": 14964,
+      "issues": 361,
       "language": "TypeScript",
-      "pushedAt": "2026-12-13T08:46:30Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 607,
+      "pushedAt": "2026-12-13T23:42:47Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 604,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -274,7 +327,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 607 stars hoje",
+          "label": "GitHub Trending · 604 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -310,14 +363,14 @@
         "post técnico da Cloudflare"
       ],
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 86537,
-      "forks": 6240,
-      "issues": 171,
+      "stars": 87081,
+      "forks": 6392,
+      "issues": 174,
       "language": "JavaScript",
       "pushedAt": "2026-12-09T20:51:48Z",
       "pushedLabel": "push há 4d",
-      "trendingStarsToday": 1416,
-      "score": 70,
+      "trendingStarsToday": 820,
+      "score": 66,
       "social": [
         {
           "platform": "YouTube",
@@ -337,7 +390,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,4 mil stars hoje",
+          "label": "GitHub Trending · 820 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -365,120 +418,122 @@
       "rank": 5
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "title": "Hermes Agent",
-      "type": "Agente open-source",
+      "repo": "AlexsJones/llmfit",
+      "title": "LLMfit",
+      "type": "IA local + hardware",
       "status": "Gravar agora",
-      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
-      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
+      "hook": "Este repo descobre qual modelo de IA realmente cabe e roda bem no seu computador antes de você baixar dezenas de gigabytes.",
+      "thesis": "IA local fica muito mais acessível quando hardware, quantização, contexto e velocidade viram uma recomendação automática.",
       "broll": [
-        "GitHub",
-        "terminal",
-        "tutorial",
-        "exemplos de automação"
+        "TUI detectando GPU e RAM",
+        "ranking de modelos",
+        "benchmark de tokens por segundo",
+        "vídeo do Better Stack"
       ],
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 271321,
-      "forks": 62210,
-      "issues": 55643,
-      "language": "Python",
-      "pushedAt": "2026-12-13T09:56:21Z",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "stars": 40239,
+      "forks": 2776,
+      "issues": 84,
+      "language": "Rust",
+      "pushedAt": "2026-12-14T02:07:21Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 342,
-      "score": 70,
+      "trendingStarsToday": 202,
+      "score": 63,
       "social": [
         {
           "platform": "YouTube",
-          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
-          "views": 225904,
-          "publishedAt": "2026-08-31",
-          "verifiedAt": "07 SET 2026"
+          "label": "Better Stack · modelo ideal para seu hardware · 26,2k views · 588 likes · publicado 26 AGO",
+          "url": "https://www.youtube.com/watch?v=zf8jpD77sKY",
+          "views": 26240,
+          "likes": 588,
+          "comments": 29,
+          "publishedAt": "2026-08-26",
+          "verifiedAt": "10 SET 2026"
         }
       ],
       "socialStatus": "somente referência histórica — sem prova social recente",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/NousResearch/hermes-agent",
+          "url": "https://github.com/AlexsJones/llmfit",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 342 stars hoje",
+          "label": "GitHub Trending · 202 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
-          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
+          "label": "YouTube · Better Stack · modelo ideal para seu hardware · 26,2k views · 588 likes · publicado 26 AGO",
+          "url": "https://www.youtube.com/watch?v=zf8jpD77sKY",
           "kind": "social"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
+          "url": "https://www.youtube.com/results?search_query=AlexsJones%20llmfit%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=LLMfit%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
+          "url": "https://www.tiktok.com/search?q=LLMfit%20AI",
           "kind": "busca"
         }
       ],
       "rank": 6
     },
     {
-      "repo": "CopilotKit/OpenBot",
-      "title": "OpenBot",
+      "repo": "KeygraphHQ/shannon",
+      "title": "shannon",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 229 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "hook": "Este repositório ganhou 83 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "stars": 15647,
-      "forks": 2234,
-      "issues": 371,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars": 53457,
+      "forks": 6450,
+      "issues": 28,
       "language": "TypeScript",
-      "pushedAt": "2026-12-13T09:54:15Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 229,
-      "score": 62,
+      "pushedAt": "2026-12-02T09:11:25Z",
+      "pushedLabel": "push há 12d",
+      "trendingStarsToday": 83,
+      "score": 51,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/CopilotKit/OpenBot",
+          "url": "https://github.com/KeygraphHQ/shannon",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 229 stars hoje",
+          "label": "GitHub Trending · 83 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=CopilotKit%20OpenBot%20AI",
+          "url": "https://www.youtube.com/results?search_query=KeygraphHQ%20shannon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=OpenBot%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=shannon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=OpenBot%20AI",
+          "url": "https://www.tiktok.com/search?q=shannon%20AI",
           "kind": "busca"
         }
       ],
@@ -497,12 +552,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119924,
-      "forks": 10869,
-      "issues": 222,
+      "stars": 120085,
+      "forks": 10888,
+      "issues": 224,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 1d",
+      "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -573,12 +628,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31482,
-      "forks": 3099,
-      "issues": 845,
+      "stars": 31497,
+      "forks": 3101,
+      "issues": 856,
       "language": "TypeScript",
-      "pushedAt": "2026-12-13T02:13:55Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-13T14:08:50Z",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -610,11 +665,20 @@
   ],
   "news": [
     {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "relatedUrl": "https://www.air.security/blog-posts/ai-hulud",
+      "points": 90,
+      "comments": 55,
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
       "url": "https://news.ycombinator.com/item?id=50873599",
       "relatedUrl": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "points": 8,
-      "comments": 1,
+      "points": 11,
+      "comments": 2,
       "publishedAt": "2026-12-13T07:24:56Z",
       "source": "Hacker News official API"
     },
@@ -622,96 +686,87 @@
       "title": "The Superpowers plugin is probably making your AI coding agent worse",
       "url": "https://news.ycombinator.com/item?id=50871497",
       "relatedUrl": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-      "points": 8,
+      "points": 9,
       "comments": 1,
       "publishedAt": "2026-12-13T00:33:44Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
-      "url": "https://news.ycombinator.com/item?id=50866957",
-      "relatedUrl": "https://cribbinsb.github.io/nanocodec/",
-      "points": 20,
-      "comments": 2,
-      "publishedAt": "2026-12-12T16:36:49Z",
       "source": "Hacker News official API"
     },
     {
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://news.ycombinator.com/item?id=50869724",
       "relatedUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "points": 17,
-      "comments": 0,
+      "points": 433,
+      "comments": 148,
       "publishedAt": "2026-12-12T21:18:38Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-      "url": "https://news.ycombinator.com/item?id=50861626",
-      "relatedUrl": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-      "points": 12,
-      "comments": 1,
-      "publishedAt": "2026-12-12T01:27:55Z",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://news.ycombinator.com/item?id=50866957",
+      "relatedUrl": "https://cribbinsb.github.io/nanocodec/",
+      "points": 22,
+      "comments": 3,
+      "publishedAt": "2026-12-12T16:36:49Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
-      "url": "https://news.ycombinator.com/item?id=50856791",
-      "relatedUrl": "https://github.com/A79-ai/ampup-memory",
-      "points": 12,
-      "comments": 9,
-      "publishedAt": "2026-12-11T18:12:12Z",
+      "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+      "url": "https://news.ycombinator.com/item?id=50871079",
+      "relatedUrl": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+      "points": 5,
+      "comments": 3,
+      "publishedAt": "2026-12-12T23:38:28Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "mksglu/context-mode",
-      "starsToday": 1274
-    },
-    {
-      "repo": "zed-industries/gpui",
-      "starsToday": 649
-    },
-    {
-      "repo": "langbot-app/LangBot",
-      "starsToday": 927
-    },
-    {
-      "repo": "BaaRai/ARTEX",
-      "starsToday": 1090
-    },
-    {
-      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "starsToday": 108
-    },
-    {
-      "repo": "cloudflare/security-audit-skill",
-      "starsToday": 1416
-    },
-    {
-      "repo": "koala73/worldmonitor",
-      "starsToday": 607
-    },
-    {
-      "repo": "CopilotKit/OpenBot",
-      "starsToday": 229
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "starsToday": 342
+      "starsToday": 1059
     },
     {
       "repo": "DietrichGebert/ponytail",
-      "starsToday": 1109
+      "starsToday": 1316
     },
     {
-      "repo": "weave-os/router",
-      "starsToday": 293
+      "repo": "cloudflare/security-audit-skill",
+      "starsToday": 820
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
-      "starsToday": 1618
+      "starsToday": 1646
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "starsToday": 604
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "starsToday": 83
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "starsToday": 202
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "starsToday": 576
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "starsToday": 67
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "starsToday": 31
+    },
+    {
+      "repo": "antoniaci/blackbird",
+      "starsToday": 67
+    },
+    {
+      "repo": "abhinavxd/libredesk",
+      "starsToday": 134
     }
   ],
   "monitored": [
@@ -728,12 +783,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 119924,
-      "forks": 10869,
-      "issues": 222,
+      "stars": 120085,
+      "forks": 10888,
+      "issues": 224,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 1d",
+      "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -804,12 +859,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31482,
-      "forks": 3099,
-      "issues": 845,
+      "stars": 31497,
+      "forks": 3101,
+      "issues": 856,
       "language": "TypeScript",
-      "pushedAt": "2026-12-13T02:13:55Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-13T14:08:50Z",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
