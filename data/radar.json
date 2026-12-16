@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:36:35.573Z",
-  "generatedLabel": "15 de dez. de 2026 · 13:36",
+  "generatedAt": "2026-12-16T04:52:50.735Z",
+  "generatedLabel": "16 de dez. de 2026 · 01:52",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "GitHub Trending"
       ],
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 106196,
-      "forks": 10047,
-      "issues": 305,
+      "stars": 107104,
+      "forks": 10104,
+      "issues": 322,
       "language": "TypeScript",
-      "pushedAt": "2026-12-15T16:34:50Z",
+      "pushedAt": "2026-12-16T04:52:31Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 3188,
+      "trendingStarsToday": 3193,
       "score": 78,
       "social": [
         {
@@ -152,14 +152,14 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 347968,
-      "forks": 29558,
+      "stars": 348521,
+      "forks": 29604,
       "issues": 228,
       "language": "Shell",
       "pushedAt": "2026-12-15T13:20:28Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 904,
-      "score": 76,
+      "pushedLabel": "push há 16h",
+      "trendingStarsToday": 953,
+      "score": 77,
       "social": [
         {
           "platform": "YouTube · métrica via espelho",
@@ -211,7 +211,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 904 stars hoje",
+          "label": "GitHub Trending · 953 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -272,13 +272,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 15266,
-      "forks": 2758,
-      "issues": 37,
+      "stars": 16476,
+      "forks": 2923,
+      "issues": 58,
       "language": "Python",
-      "pushedAt": "2026-12-15T16:36:22Z",
+      "pushedAt": "2026-12-16T04:52:35Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1689,
+      "trendingStarsToday": 1685,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -325,13 +325,13 @@
         "exemplos de automação"
       ],
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 272779,
-      "forks": 62525,
-      "issues": 56386,
+      "stars": 273130,
+      "forks": 62587,
+      "issues": 56523,
       "language": "Python",
-      "pushedAt": "2026-12-15T16:34:02Z",
+      "pushedAt": "2026-12-16T04:52:29Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 671,
+      "trendingStarsToday": 672,
       "score": 74,
       "social": [
         {
@@ -351,7 +351,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 671 stars hoje",
+          "label": "GitHub Trending · 672 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -379,72 +379,6 @@
       "rank": 4
     },
     {
-      "repo": "mksglu/context-mode",
-      "title": "context-mode",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 970 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/mksglu/context-mode",
-      "stars": 40962,
-      "forks": 2713,
-      "issues": 47,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-15T13:37:01Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 970,
-      "score": 73,
-      "social": [
-        {
-          "platform": "X · menções indexadas pelo Trendshift",
-          "label": "Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
-          "url": "https://trendshift.io/repositories/24012",
-          "publishedAt": "2026-10-13",
-          "verifiedAt": "14 OUT 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: última menção indexada em X é de 13 OUT; sem post atual atribuível verificado em YouTube/Shorts, Instagram/Reels, TikTok, Reddit ou LinkedIn. Alegação de redução de 98% segue sem reprodução independente nesta consulta.",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/mksglu/context-mode",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 970 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "X · menções indexadas pelo Trendshift · Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
-          "url": "https://trendshift.io/repositories/24012",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=mksglu%20context-mode%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=context-mode%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=context-mode%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
       "repo": "obra/superpowers",
       "title": "Superpowers",
       "type": "Metodologia para agentes",
@@ -458,14 +392,14 @@
         "vídeo demonstrativo"
       ],
       "url": "https://github.com/obra/superpowers",
-      "stars": 338299,
-      "forks": 30201,
+      "stars": 338661,
+      "forks": 30212,
       "issues": 242,
       "language": "Shell",
-      "pushedAt": "2026-12-12T00:33:23Z",
-      "pushedLabel": "push há 4d",
-      "trendingStarsToday": 589,
-      "score": 67,
+      "pushedAt": "2026-12-15T23:21:03Z",
+      "pushedLabel": "push há 6h",
+      "trendingStarsToday": 588,
+      "score": 74,
       "social": [
         {
           "platform": "Reddit",
@@ -492,7 +426,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 589 stars hoje",
+          "label": "GitHub Trending · 588 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -522,6 +456,72 @@
           "kind": "busca"
         }
       ],
+      "rank": 5
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "title": "context-mode",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 968 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/mksglu/context-mode",
+      "stars": 41330,
+      "forks": 2731,
+      "issues": 53,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T03:25:41Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 968,
+      "score": 73,
+      "social": [
+        {
+          "platform": "X · menções indexadas pelo Trendshift",
+          "label": "Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
+          "url": "https://trendshift.io/repositories/24012",
+          "publishedAt": "2026-10-13",
+          "verifiedAt": "14 OUT 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: última menção indexada em X é de 13 OUT; sem post atual atribuível verificado em YouTube/Shorts, Instagram/Reels, TikTok, Reddit ou LinkedIn. Alegação de redução de 98% segue sem reprodução independente nesta consulta.",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mksglu/context-mode",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 968 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "X · menções indexadas pelo Trendshift · Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
+          "url": "https://trendshift.io/repositories/24012",
+          "kind": "social"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=mksglu%20context-mode%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=context-mode%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=context-mode%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 6
     },
     {
@@ -537,12 +537,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31508,
-      "forks": 3104,
-      "issues": 871,
+      "stars": 31512,
+      "forks": 3105,
+      "issues": 872,
       "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:10:54Z",
-      "pushedLabel": "push há 2h",
+      "pushedAt": "2026-12-16T02:09:35Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -584,12 +584,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 120553,
-      "forks": 10941,
-      "issues": 234,
+      "stars": 120789,
+      "forks": 10965,
+      "issues": 237,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 3d",
+      "pushedLabel": "push há 4d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -653,17 +653,17 @@
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://news.ycombinator.com/item?id=50899739",
       "relatedUrl": "https://nu-mcp.nubank.com.br/?lang=en",
-      "points": 108,
-      "comments": 53,
+      "points": 126,
+      "comments": 61,
       "publishedAt": "2026-12-15T01:24:02Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Perplexity: The Browser in the Agent API",
+      "title": "Browser in the Agent API",
       "url": "https://news.ycombinator.com/item?id=50905922",
       "relatedUrl": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "points": 38,
-      "comments": 15,
+      "points": 91,
+      "comments": 57,
       "publishedAt": "2026-12-15T15:13:59Z",
       "source": "Hacker News official API"
     },
@@ -695,59 +695,59 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "relatedUrl": "https://www.air.security/blog-posts/ai-hulud",
-      "points": 108,
-      "comments": 75,
-      "publishedAt": "2026-12-13T18:47:49Z",
+      "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
+      "url": "https://news.ycombinator.com/item?id=50896342",
+      "relatedUrl": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+      "points": 6,
+      "comments": 1,
+      "publishedAt": "2026-12-14T20:13:20Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "BitterSecurity/Decepticon",
-      "starsToday": 1689
+      "starsToday": 1685
     },
     {
       "repo": "heygen-com/hyperframes",
-      "starsToday": 3188
+      "starsToday": 3193
     },
     {
       "repo": "NousResearch/hermes-agent",
-      "starsToday": 671
+      "starsToday": 672
     },
     {
       "repo": "horizon-rust/horizon",
-      "starsToday": 1215
+      "starsToday": 1216
     },
     {
       "repo": "twobirdsfly/Hentai-Park",
-      "starsToday": 2655
+      "starsToday": 2654
     },
     {
       "repo": "obra/superpowers",
-      "starsToday": 589
+      "starsToday": 588
     },
     {
       "repo": "mksglu/context-mode",
-      "starsToday": 970
+      "starsToday": 968
     },
     {
       "repo": "shiyu-coder/Kronos",
-      "starsToday": 109
+      "starsToday": 76
     },
     {
       "repo": "mattpocock/skills",
-      "starsToday": 904
+      "starsToday": 953
     },
     {
       "repo": "danieldaeschle/rusty-teams",
-      "starsToday": 616
+      "starsToday": 621
     },
     {
       "repo": "openai/plugins",
-      "starsToday": 232
+      "starsToday": 106
     }
   ],
   "monitored": [
@@ -764,12 +764,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31508,
-      "forks": 3104,
-      "issues": 871,
+      "stars": 31512,
+      "forks": 3105,
+      "issues": 872,
       "language": "TypeScript",
-      "pushedAt": "2026-12-15T14:10:54Z",
-      "pushedLabel": "push há 2h",
+      "pushedAt": "2026-12-16T02:09:35Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -811,12 +811,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 120553,
-      "forks": 10941,
-      "issues": 234,
+      "stars": 120789,
+      "forks": 10965,
+      "issues": 237,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 3d",
+      "pushedLabel": "push há 4d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
