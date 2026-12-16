@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T10:08:26.564Z",
-  "generatedLabel": "16 de dez. de 2026 · 07:08",
+  "generatedAt": "2026-12-16T20:05:24.262Z",
+  "generatedLabel": "16 de dez. de 2026 · 17:05",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,73 +72,6 @@
   ],
   "repos": [
     {
-      "repo": "heygen-com/hyperframes",
-      "title": "Hyperframes",
-      "type": "Vídeo programável para agentes",
-      "status": "Gravar agora",
-      "hook": "Agora um agente pode escrever HTML e transformar esse código em um vídeo renderizado.",
-      "thesis": "A edição de vídeo está virando uma tarefa programável e operável por agentes.",
-      "broll": [
-        "demo oficial",
-        "HTML virando vídeo",
-        "timeline programática",
-        "GitHub Trending"
-      ],
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 107669,
-      "forks": 10148,
-      "issues": 329,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-16T10:04:13Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 3193,
-      "score": 78,
-      "social": [
-        {
-          "platform": "YouTube",
-          "label": "HeyGen · fluxo de agentes com Hyperframes · 10,9k views · publicado 22 MAI",
-          "url": "https://www.youtube.com/watch?v=9yx8Ja1gztI",
-          "views": 10956,
-          "publishedAt": "2026-05-22",
-          "verifiedAt": "08 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 3,2 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "YouTube · HeyGen · fluxo de agentes com Hyperframes · 10,9k views · publicado 22 MAI",
-          "url": "https://www.youtube.com/watch?v=9yx8Ja1gztI",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=heygen-com%20hyperframes%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Hyperframes%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Hyperframes%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
       "repo": "mattpocock/skills",
       "title": "Skills para agentes",
       "type": "Skills para agentes",
@@ -157,9 +90,9 @@
       "issues": 228,
       "language": "Shell",
       "pushedAt": "2026-12-16T08:07:36Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 953,
-      "score": 77,
+      "pushedLabel": "push há 12h",
+      "trendingStarsToday": 1313,
+      "score": 79,
       "social": [
         {
           "platform": "YouTube · métrica via espelho",
@@ -211,7 +144,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 953 stars hoje",
+          "label": "GitHub Trending · 1,3 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -256,6 +189,73 @@
           "kind": "busca"
         }
       ],
+      "rank": 1
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "title": "Hyperframes",
+      "type": "Vídeo programável para agentes",
+      "status": "Gravar agora",
+      "hook": "Agora um agente pode escrever HTML e transformar esse código em um vídeo renderizado.",
+      "thesis": "A edição de vídeo está virando uma tarefa programável e operável por agentes.",
+      "broll": [
+        "demo oficial",
+        "HTML virando vídeo",
+        "timeline programática",
+        "GitHub Trending"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars": 107669,
+      "forks": 10148,
+      "issues": 329,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T10:04:13Z",
+      "pushedLabel": "push há 10h",
+      "trendingStarsToday": 2126,
+      "score": 78,
+      "social": [
+        {
+          "platform": "YouTube",
+          "label": "HeyGen · fluxo de agentes com Hyperframes · 10,9k views · publicado 22 MAI",
+          "url": "https://www.youtube.com/watch?v=9yx8Ja1gztI",
+          "views": 10956,
+          "publishedAt": "2026-05-22",
+          "verifiedAt": "08 SET 2026"
+        }
+      ],
+      "socialStatus": "somente referência histórica — sem prova social recente",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 2,1 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "YouTube · HeyGen · fluxo de agentes com Hyperframes · 10,9k views · publicado 22 MAI",
+          "url": "https://www.youtube.com/watch?v=9yx8Ja1gztI",
+          "kind": "social"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=heygen-com%20hyperframes%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Hyperframes%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Hyperframes%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 2
     },
     {
@@ -263,7 +263,7 @@
       "title": "Decepticon",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,7 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 2,6 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Autonomous Hacking Agent for Red Team",
       "broll": [
         "GitHub Trending",
@@ -277,8 +277,8 @@
       "issues": 87,
       "language": "Python",
       "pushedAt": "2026-12-16T09:45:53Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1685,
+      "pushedLabel": "push há 10h",
+      "trendingStarsToday": 2615,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -289,7 +289,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,7 mil stars hoje",
+          "label": "GitHub Trending · 2,6 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -312,219 +312,6 @@
       "rank": 3
     },
     {
-      "repo": "NousResearch/hermes-agent",
-      "title": "Hermes Agent",
-      "type": "Agente open-source",
-      "status": "Gravar agora",
-      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
-      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
-      "broll": [
-        "GitHub",
-        "terminal",
-        "tutorial",
-        "exemplos de automação"
-      ],
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 273312,
-      "forks": 62638,
-      "issues": 56555,
-      "language": "Python",
-      "pushedAt": "2026-12-16T10:04:41Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 672,
-      "score": 74,
-      "social": [
-        {
-          "platform": "YouTube",
-          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
-          "views": 225904,
-          "publishedAt": "2026-08-31",
-          "verifiedAt": "07 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 672 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "repo": "obra/superpowers",
-      "title": "Superpowers",
-      "type": "Metodologia para agentes",
-      "status": "Gravar agora",
-      "hook": "Este projeto tenta acabar com o vibe coding: o agente precisa planejar, testar e revisar antes de dizer que terminou.",
-      "thesis": "Skills em Markdown estão virando uma camada de engenharia reutilizável entre Claude, Codex, Cursor e outros agentes.",
-      "broll": [
-        "fluxo brainstorming → plano → TDD",
-        "lista de skills",
-        "README",
-        "vídeo demonstrativo"
-      ],
-      "url": "https://github.com/obra/superpowers",
-      "stars": 338867,
-      "forks": 30235,
-      "issues": 243,
-      "language": "Shell",
-      "pushedAt": "2026-12-15T23:21:03Z",
-      "pushedLabel": "push há 11h",
-      "trendingStarsToday": 588,
-      "score": 74,
-      "social": [
-        {
-          "platform": "Reddit",
-          "label": "r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
-          "engagement": 324,
-          "publishedAt": "2026-09-26",
-          "verifiedAt": "01 OUT 2026"
-        },
-        {
-          "platform": "Bilibili",
-          "label": "Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
-          "views": 17000,
-          "publishedAt": "2026-03-04",
-          "verifiedAt": "09 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/obra/superpowers",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 588 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Reddit · r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
-          "kind": "social"
-        },
-        {
-          "label": "Bilibili · Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=obra%20superpowers%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Superpowers%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Superpowers%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "title": "context-mode",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 968 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/mksglu/context-mode",
-      "stars": 41518,
-      "forks": 2762,
-      "issues": 52,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-16T07:06:36Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 968,
-      "score": 73,
-      "social": [
-        {
-          "platform": "X · menções indexadas pelo Trendshift",
-          "label": "Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
-          "url": "https://trendshift.io/repositories/24012",
-          "publishedAt": "2026-10-13",
-          "verifiedAt": "14 OUT 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente; Varredura de 14 OUT: última menção indexada em X é de 13 OUT; sem post atual atribuível verificado em YouTube/Shorts, Instagram/Reels, TikTok, Reddit ou LinkedIn. Alegação de redução de 98% segue sem reprodução independente nesta consulta.",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/mksglu/context-mode",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 968 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "X · menções indexadas pelo Trendshift · Últimas 5 menções indexadas em 13 OUT; busca de 14 OUT não encontrou post atribuível mais novo. Discussão sobre sandbox de saídas, MCP e memória de sessão; redução de 98% é alegação do projeto, sem métricas nativas das menções",
-          "url": "https://trendshift.io/repositories/24012",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=mksglu%20context-mode%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=context-mode%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=context-mode%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
       "type": "Memória de agentes",
       "status": "Usar como comparação",
@@ -542,7 +329,7 @@
       "issues": 876,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T02:09:35Z",
-      "pushedLabel": "push há 8h",
+      "pushedLabel": "push há 18h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -569,7 +356,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 4
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -589,7 +376,7 @@
       "issues": 237,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 4d",
+      "pushedLabel": "push há 5d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -645,15 +432,24 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 5
     }
   ],
   "news": [
     {
+      "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+      "url": "https://news.ycombinator.com/item?id=50920299",
+      "relatedUrl": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "points": 10,
+      "comments": 7,
+      "publishedAt": "2026-12-16T14:39:17Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://news.ycombinator.com/item?id=50899739",
       "relatedUrl": "https://nu-mcp.nubank.com.br/?lang=en",
-      "points": 128,
+      "points": 131,
       "comments": 64,
       "publishedAt": "2026-12-15T01:24:02Z",
       "source": "Hacker News official API"
@@ -662,8 +458,8 @@
       "title": "Browser in the Agent API",
       "url": "https://news.ycombinator.com/item?id=50905922",
       "relatedUrl": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "points": 91,
-      "comments": 57,
+      "points": 97,
+      "comments": 58,
       "publishedAt": "2026-12-15T15:13:59Z",
       "source": "Hacker News official API"
     },
@@ -677,77 +473,72 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Gemini Agent",
-      "url": "https://news.ycombinator.com/item?id=50892974",
-      "relatedUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "points": 9,
-      "comments": 2,
-      "publishedAt": "2026-12-14T17:01:34Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-      "url": "https://news.ycombinator.com/item?id=50891117",
-      "relatedUrl": "https://www.mjanssen.nl/devbeacon/",
-      "points": 10,
-      "comments": 0,
-      "publishedAt": "2026-12-14T15:15:28Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-      "url": "https://news.ycombinator.com/item?id=50896342",
-      "relatedUrl": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
-      "points": 6,
+      "title": "AI Agents Enable Mass Profiling",
+      "url": "https://news.ycombinator.com/item?id=50907637",
+      "relatedUrl": "https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling",
+      "points": 5,
       "comments": 1,
-      "publishedAt": "2026-12-14T20:13:20Z",
+      "publishedAt": "2026-12-15T17:16:42Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
+      "url": "https://news.ycombinator.com/item?id=50903628",
+      "relatedUrl": "https://github.com/flatlogic/cadground",
+      "points": 7,
+      "comments": 0,
+      "publishedAt": "2026-12-15T11:42:08Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "starsToday": 1685
-    },
-    {
-      "repo": "heygen-com/hyperframes",
-      "starsToday": 3193
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "starsToday": 672
-    },
-    {
-      "repo": "horizon-rust/horizon",
-      "starsToday": 1216
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "starsToday": 2654
-    },
-    {
-      "repo": "obra/superpowers",
-      "starsToday": 588
-    },
-    {
-      "repo": "mksglu/context-mode",
-      "starsToday": 968
-    },
-    {
-      "repo": "shiyu-coder/Kronos",
-      "starsToday": 76
-    },
-    {
-      "repo": "mattpocock/skills",
-      "starsToday": 953
-    },
-    {
-      "repo": "danieldaeschle/rusty-teams",
+      "repo": "openai/plugins",
       "starsToday": 621
     },
     {
-      "repo": "openai/plugins",
-      "starsToday": 106
+      "repo": "danieldaeschle/rusty-teams",
+      "starsToday": 830
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "starsToday": 2126
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "starsToday": 899
+    },
+    {
+      "repo": "mattpocock/skills",
+      "starsToday": 1313
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "starsToday": 2615
+    },
+    {
+      "repo": "Zaneris/passenger",
+      "starsToday": 521
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "starsToday": 1040
+    },
+    {
+      "repo": "jamwithai/production-agentic-rag-course",
+      "starsToday": 170
+    },
+    {
+      "repo": "vllm-project/vllm-ascend",
+      "starsToday": 6
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "starsToday": 77
+    },
+    {
+      "repo": "gofiber/fiber",
+      "starsToday": 124
     }
   ],
   "monitored": [
@@ -769,7 +560,7 @@
       "issues": 876,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T02:09:35Z",
-      "pushedLabel": "push há 8h",
+      "pushedLabel": "push há 18h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -796,7 +587,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 4
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -816,7 +607,7 @@
       "issues": 237,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 4d",
+      "pushedLabel": "push há 5d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -872,7 +663,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 5
     }
   ]
 }
