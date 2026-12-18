@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:31:19.151Z",
-  "generatedLabel": "18 de dez. de 2026 · 13:31",
+  "generatedAt": "2026-12-18T20:55:40.506Z",
+  "generatedLabel": "18 de dez. de 2026 · 17:55",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 351764,
-      "forks": 29822,
+      "stars": 351931,
+      "forks": 29844,
       "issues": 229,
       "language": "Shell",
       "pushedAt": "2026-12-18T14:01:40Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": 1242,
       "score": 78,
       "social": [
@@ -205,12 +205,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 73245,
-      "forks": 7132,
+      "stars": 73411,
+      "forks": 7137,
       "issues": 74,
       "language": "HTML",
       "pushedAt": "2026-12-18T06:33:30Z",
-      "pushedLabel": "push há 10h",
+      "pushedLabel": "push há 14h",
       "trendingStarsToday": 1179,
       "score": 76,
       "social": [],
@@ -258,12 +258,12 @@
         "vídeo demonstrativo"
       ],
       "url": "https://github.com/obra/superpowers",
-      "stars": 340253,
-      "forks": 30290,
-      "issues": 240,
+      "stars": 340378,
+      "forks": 30299,
+      "issues": 241,
       "language": "Shell",
-      "pushedAt": "2026-12-18T01:26:20Z",
-      "pushedLabel": "push há 15h",
+      "pushedAt": "2026-12-18T17:52:18Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": 715,
       "score": 75,
       "social": [
@@ -325,59 +325,6 @@
       "rank": 3
     },
     {
-      "repo": "Leonxlnx/cinetic",
-      "title": "cinetic",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 768 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 3608,
-      "forks": 254,
-      "issues": 10,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-16T16:54:37Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 768,
-      "score": 68,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 768 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "repo": "google-gemini/gemini-skills",
       "title": "gemini-skills",
       "type": "Novo no GitHub Trending",
@@ -391,12 +338,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 6441,
-      "forks": 669,
-      "issues": 24,
+      "stars": 6526,
+      "forks": 675,
+      "issues": 23,
       "language": "Python",
-      "pushedAt": "2026-12-18T15:35:32Z",
-      "pushedLabel": "push há 1h",
+      "pushedAt": "2026-12-18T16:38:38Z",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 711,
       "score": 68,
       "social": [],
@@ -428,6 +375,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 4
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "title": "cinetic",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 768 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 3858,
+      "forks": 265,
+      "issues": 10,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T16:54:37Z",
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 768,
+      "score": 61,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 768 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 5
     },
     {
@@ -435,7 +435,7 @@
       "title": "unitycatalog",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 137 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 112 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Open, Multi-modal Catalog for Data & AI",
       "broll": [
         "GitHub Trending",
@@ -444,14 +444,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/unitycatalog/unitycatalog",
-      "stars": 3856,
-      "forks": 747,
-      "issues": 556,
+      "stars": 3931,
+      "forks": 752,
+      "issues": 560,
       "language": "Java",
-      "pushedAt": "2026-12-18T08:39:51Z",
-      "pushedLabel": "push há 8h",
-      "trendingStarsToday": 137,
-      "score": 56,
+      "pushedAt": "2026-12-18T19:16:59Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 112,
+      "score": 55,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -461,7 +461,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 137 stars hoje",
+          "label": "GitHub Trending · 112 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -497,12 +497,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/fastrepl/anarlog",
-      "stars": 10377,
-      "forks": 879,
-      "issues": 24,
+      "stars": 10487,
+      "forks": 882,
+      "issues": 22,
       "language": "Rust",
-      "pushedAt": "2026-12-18T16:21:18Z",
-      "pushedLabel": "push há 0h",
+      "pushedAt": "2026-12-18T19:41:46Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": 16,
       "score": 45,
       "social": [],
@@ -549,12 +549,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31550,
+      "stars": 31549,
       "forks": 3108,
       "issues": 664,
       "language": "TypeScript",
       "pushedAt": "2026-12-18T14:07:28Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -596,12 +596,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121900,
-      "forks": 11070,
-      "issues": 252,
+      "stars": 121927,
+      "forks": 11073,
+      "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 6d",
+      "pushedLabel": "push há 7d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -665,8 +665,8 @@
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://news.ycombinator.com/item?id=50941287",
       "relatedUrl": "https://whiteboard.build/",
-      "points": 58,
-      "comments": 22,
+      "points": 59,
+      "comments": 27,
       "publishedAt": "2026-12-17T19:35:30Z",
       "source": "Hacker News official API"
     },
@@ -698,21 +698,21 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "relatedUrl": "https://wisdomtable.ai/",
-      "points": 497,
-      "comments": 150,
-      "publishedAt": "2026-12-16T23:02:25Z",
+      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+      "url": "https://news.ycombinator.com/item?id=50936318",
+      "relatedUrl": "https://github.com/openspans/openspans",
+      "points": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-17T14:33:08Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://news.ycombinator.com/item?id=50925475",
-      "relatedUrl": "https://arxiv.org/abs/2612.21142",
-      "points": 26,
-      "comments": 3,
-      "publishedAt": "2026-12-16T20:19:19Z",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "relatedUrl": "https://wisdomtable.ai/",
+      "points": 501,
+      "comments": 151,
+      "publishedAt": "2026-12-16T23:02:25Z",
       "source": "Hacker News official API"
     }
   ],
@@ -731,7 +731,7 @@
     },
     {
       "repo": "php/php-src",
-      "starsToday": 17
+      "starsToday": 41
     },
     {
       "repo": "google-gemini/gemini-skills",
@@ -751,7 +751,7 @@
     },
     {
       "repo": "unitycatalog/unitycatalog",
-      "starsToday": 137
+      "starsToday": 112
     },
     {
       "repo": "fastrepl/anarlog",
@@ -780,12 +780,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31550,
+      "stars": 31549,
       "forks": 3108,
       "issues": 664,
       "language": "TypeScript",
       "pushedAt": "2026-12-18T14:07:28Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -827,12 +827,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121900,
-      "forks": 11070,
-      "issues": 252,
+      "stars": 121927,
+      "forks": 11073,
+      "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 6d",
+      "pushedLabel": "push há 7d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
