@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:56:25.650Z",
-  "generatedLabel": "17 de dez. de 2026 · 17:56",
+  "generatedAt": "2026-12-18T02:01:22.872Z",
+  "generatedLabel": "17 de dez. de 2026 · 23:01",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 350721,
-      "forks": 29737,
+      "stars": 350908,
+      "forks": 29750,
       "issues": 229,
       "language": "Shell",
       "pushedAt": "2026-12-17T12:00:34Z",
-      "pushedLabel": "push há 9h",
-      "trendingStarsToday": 1341,
+      "pushedLabel": "push há 14h",
+      "trendingStarsToday": 1347,
       "score": 79,
       "social": [
         {
@@ -205,13 +205,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 72366,
-      "forks": 7094,
-      "issues": 65,
+      "stars": 72573,
+      "forks": 7104,
+      "issues": 69,
       "language": "HTML",
       "pushedAt": "2026-12-17T03:37:48Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": 1270,
+      "pushedLabel": "push há 22h",
+      "trendingStarsToday": 1265,
       "score": 76,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -258,13 +258,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 19032,
-      "forks": 3231,
-      "issues": 85,
+      "stars": 19227,
+      "forks": 3254,
+      "issues": 87,
       "language": "Python",
       "pushedAt": "2026-12-17T20:45:53Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1432,
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1419,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -311,13 +311,13 @@
         "vídeo demonstrativo"
       ],
       "url": "https://github.com/obra/superpowers",
-      "stars": 339724,
-      "forks": 30253,
-      "issues": 239,
+      "stars": 339820,
+      "forks": 30258,
+      "issues": 238,
       "language": "Shell",
-      "pushedAt": "2026-12-16T18:56:55Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 576,
+      "pushedAt": "2026-12-18T01:26:20Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 571,
       "score": 73,
       "social": [
         {
@@ -345,7 +345,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 576 stars hoje",
+          "label": "GitHub Trending · 571 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -382,7 +382,7 @@
       "title": "passenger",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 388 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 386 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "broll": [
         "GitHub Trending",
@@ -391,13 +391,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Zaneris/passenger",
-      "stars": 2137,
-      "forks": 150,
-      "issues": 187,
+      "stars": 2164,
+      "forks": 151,
+      "issues": 180,
       "language": "C#",
-      "pushedAt": "2026-12-17T20:05:00Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 388,
+      "pushedAt": "2026-12-18T01:49:14Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 386,
       "score": 62,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -408,7 +408,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 388 stars hoje",
+          "label": "GitHub Trending · 386 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -435,7 +435,7 @@
       "title": "gemini-skills",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 242 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 265 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Skills for the Gemini API, SDK and model/agent interactions",
       "broll": [
         "GitHub Trending",
@@ -444,13 +444,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 5882,
-      "forks": 637,
+      "stars": 6002,
+      "forks": 644,
       "issues": 21,
       "language": "Python",
       "pushedAt": "2026-12-17T10:10:29Z",
-      "pushedLabel": "push há 11h",
-      "trendingStarsToday": 242,
+      "pushedLabel": "push há 16h",
+      "trendingStarsToday": 265,
       "score": 61,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -461,7 +461,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 242 stars hoje",
+          "label": "GitHub Trending · 265 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -496,12 +496,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31535,
+      "stars": 31537,
       "forks": 3107,
-      "issues": 843,
+      "issues": 845,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T14:08:16Z",
-      "pushedLabel": "push há 7h",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -543,8 +543,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121697,
-      "forks": 11045,
+      "stars": 121737,
+      "forks": 11051,
       "issues": 242,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
@@ -609,21 +609,21 @@
   ],
   "news": [
     {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://news.ycombinator.com/item?id=50936869",
-      "relatedUrl": "https://www.impulselabs.ai/",
-      "points": 14,
-      "comments": 0,
-      "publishedAt": "2026-12-17T15:08:05Z",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://news.ycombinator.com/item?id=50941287",
+      "relatedUrl": "https://whiteboard.build/",
+      "points": 30,
+      "comments": 13,
+      "publishedAt": "2026-12-17T19:35:30Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Where's the Moat in Decision Models?",
-      "url": "https://news.ycombinator.com/item?id=50937932",
-      "relatedUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "points": 2,
-      "comments": 5,
-      "publishedAt": "2026-12-17T16:06:17Z",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://news.ycombinator.com/item?id=50936869",
+      "relatedUrl": "https://www.impulselabs.ai/",
+      "points": 22,
+      "comments": 3,
+      "publishedAt": "2026-12-17T15:08:05Z",
       "source": "Hacker News official API"
     },
     {
@@ -631,7 +631,7 @@
       "url": "https://news.ycombinator.com/item?id=50937887",
       "relatedUrl": "https://github.com/Bicycle-HQ/bicycle-app",
       "points": 5,
-      "comments": 3,
+      "comments": 4,
       "publishedAt": "2026-12-17T16:03:12Z",
       "source": "Hacker News official API"
     },
@@ -639,8 +639,8 @@
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://news.ycombinator.com/item?id=50927560",
       "relatedUrl": "https://wisdomtable.ai/",
-      "points": 468,
-      "comments": 136,
+      "points": 477,
+      "comments": 141,
       "publishedAt": "2026-12-16T23:02:25Z",
       "source": "Hacker News official API"
     },
@@ -666,47 +666,47 @@
   "trending": [
     {
       "repo": "openai/plugins",
-      "starsToday": 1238
+      "starsToday": 1248
     },
     {
       "repo": "mattpocock/skills",
-      "starsToday": 1341
+      "starsToday": 1347
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
-      "starsToday": 1270
+      "starsToday": 1265
     },
     {
       "repo": "google-gemini/gemini-skills",
-      "starsToday": 242
+      "starsToday": 265
     },
     {
       "repo": "danieldaeschle/rusty-teams",
-      "starsToday": 669
+      "starsToday": 670
     },
     {
       "repo": "gofiber/fiber",
-      "starsToday": 388
+      "starsToday": 385
     },
     {
       "repo": "commaai/openpilot",
-      "starsToday": 264
+      "starsToday": 218
     },
     {
       "repo": "aquasecurity/trivy",
-      "starsToday": 366
+      "starsToday": 369
     },
     {
       "repo": "Zaneris/passenger",
-      "starsToday": 388
+      "starsToday": 386
     },
     {
       "repo": "BitterSecurity/Decepticon",
-      "starsToday": 1432
+      "starsToday": 1419
     },
     {
       "repo": "obra/superpowers",
-      "starsToday": 576
+      "starsToday": 571
     }
   ],
   "monitored": [
@@ -723,12 +723,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31535,
+      "stars": 31537,
       "forks": 3107,
-      "issues": 843,
+      "issues": 845,
       "language": "TypeScript",
       "pushedAt": "2026-12-17T14:08:16Z",
-      "pushedLabel": "push há 7h",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -770,8 +770,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121697,
-      "forks": 11045,
+      "stars": 121737,
+      "forks": 11051,
       "issues": 242,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
