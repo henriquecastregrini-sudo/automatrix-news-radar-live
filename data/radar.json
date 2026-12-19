@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:37:47.842Z",
-  "generatedLabel": "19 de dez. de 2026 · 12:37",
+  "generatedAt": "2026-12-19T20:01:18.671Z",
+  "generatedLabel": "19 de dez. de 2026 · 17:01",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 352745,
-      "forks": 29918,
-      "issues": 227,
+      "stars": 352916,
+      "forks": 29923,
+      "issues": 230,
       "language": "Shell",
       "pushedAt": "2026-12-19T13:36:11Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 1170,
       "score": 78,
       "social": [
@@ -205,11 +205,11 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/fastrepl/anarlog",
-      "stars": 10903,
-      "forks": 894,
-      "issues": 22,
+      "stars": 11002,
+      "forks": 900,
+      "issues": 21,
       "language": "Rust",
-      "pushedAt": "2026-12-19T15:29:03Z",
+      "pushedAt": "2026-12-19T19:37:57Z",
       "pushedLabel": "push há 0h",
       "trendingStarsToday": 598,
       "score": 68,
@@ -258,9 +258,9 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 4847,
-      "forks": 314,
-      "issues": 13,
+      "stars": 5102,
+      "forks": 326,
+      "issues": 14,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T16:54:37Z",
       "pushedLabel": "push há 3d",
@@ -298,59 +298,6 @@
       "rank": 3
     },
     {
-      "repo": "0x4m4/hexstrike-ai",
-      "title": "hexstrike-ai",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 654 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "stars": 15529,
-      "forks": 3247,
-      "issues": 138,
-      "language": "Python",
-      "pushedAt": "2026-08-03T14:33:09Z",
-      "pushedLabel": "push há 138d",
-      "trendingStarsToday": 654,
-      "score": 62,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 654 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=0x4m4%20hexstrike-ai%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=hexstrike-ai%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=hexstrike-ai%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "repo": "NVIDIA/physicsnemo",
       "title": "physicsnemo",
       "type": "Novo no GitHub Trending",
@@ -364,12 +311,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/NVIDIA/physicsnemo",
-      "stars": 4002,
-      "forks": 904,
-      "issues": 156,
+      "stars": 4074,
+      "forks": 906,
+      "issues": 157,
       "language": "Python",
-      "pushedAt": "2026-12-19T01:01:53Z",
-      "pushedLabel": "push há 15h",
+      "pushedAt": "2026-12-19T18:06:23Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": 305,
       "score": 62,
       "social": [],
@@ -401,6 +348,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 4
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "title": "hexstrike-ai",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 334 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "stars": 15637,
+      "forks": 3255,
+      "issues": 138,
+      "language": "Python",
+      "pushedAt": "2026-08-03T14:33:09Z",
+      "pushedLabel": "push há 138d",
+      "trendingStarsToday": 334,
+      "score": 58,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 334 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=0x4m4%20hexstrike-ai%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=hexstrike-ai%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=hexstrike-ai%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 5
     },
     {
@@ -417,11 +417,11 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 51931,
-      "forks": 7582,
-      "issues": 20,
+      "stars": 52056,
+      "forks": 7587,
+      "issues": 6,
       "language": "Python",
-      "pushedAt": "2026-12-19T13:46:13Z",
+      "pushedAt": "2026-12-19T17:40:11Z",
       "pushedLabel": "push há 2h",
       "trendingStarsToday": 83,
       "score": 58,
@@ -469,12 +469,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31549,
+      "stars": 31551,
       "forks": 3111,
       "issues": 671,
       "language": "TypeScript",
       "pushedAt": "2026-12-19T14:06:07Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -517,12 +517,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "stars": 344,
-      "forks": 259,
-      "issues": 1049,
+      "stars": 400,
+      "forks": 267,
+      "issues": 1079,
       "language": "JavaScript",
-      "pushedAt": "2026-12-19T13:02:47Z",
-      "pushedLabel": "push há 3h",
+      "pushedAt": "2026-12-19T19:53:41Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 12,
       "score": 37,
       "social": [],
@@ -569,12 +569,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122135,
-      "forks": 11098,
+      "stars": 122187,
+      "forks": 11101,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 7d",
+      "pushedLabel": "push há 8d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -635,12 +635,39 @@
   ],
   "news": [
     {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://news.ycombinator.com/item?id=50967147",
+      "relatedUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "points": 71,
+      "comments": 18,
+      "publishedAt": "2026-12-19T16:58:16Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
       "url": "https://news.ycombinator.com/item?id=50963749",
       "relatedUrl": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
-      "points": 11,
-      "comments": 4,
+      "points": 13,
+      "comments": 5,
       "publishedAt": "2026-12-19T10:41:46Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+      "url": "https://news.ycombinator.com/item?id=50964253",
+      "relatedUrl": "https://narioinc.github.io/sentinel-v2/",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-19T12:10:23Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
+      "url": "https://news.ycombinator.com/item?id=50959690",
+      "relatedUrl": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
+      "points": 3,
+      "comments": 1,
+      "publishedAt": "2026-12-19T00:31:15Z",
       "source": "Hacker News official API"
     },
     {
@@ -653,39 +680,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://news.ycombinator.com/item?id=50941287",
-      "relatedUrl": "https://whiteboard.build/",
-      "points": 62,
-      "comments": 34,
-      "publishedAt": "2026-12-17T19:35:30Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
-      "url": "https://news.ycombinator.com/item?id=50937887",
-      "relatedUrl": "https://github.com/Bicycle-HQ/bicycle-app",
+      "title": "Agent Arena Paper and Data Release",
+      "url": "https://news.ycombinator.com/item?id=50956218",
+      "relatedUrl": "https://arena.ai/blog/agent-arena-paper",
       "points": 5,
-      "comments": 4,
-      "publishedAt": "2026-12-17T16:03:12Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Where's the Moat in Decision Models?",
-      "url": "https://news.ycombinator.com/item?id=50937932",
-      "relatedUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "points": 2,
-      "comments": 5,
-      "publishedAt": "2026-12-17T16:06:17Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
-      "url": "https://news.ycombinator.com/item?id=50937849",
-      "relatedUrl": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
-      "points": 5,
-      "comments": 2,
-      "publishedAt": "2026-12-17T16:00:55Z",
+      "comments": 1,
+      "publishedAt": "2026-12-18T19:29:15Z",
       "source": "Hacker News official API"
     }
   ],
@@ -724,15 +724,15 @@
     },
     {
       "repo": "antirez/ds4",
-      "starsToday": 75
+      "starsToday": 95
     },
     {
       "repo": "0x4m4/hexstrike-ai",
-      "starsToday": 654
+      "starsToday": 334
     },
     {
       "repo": "seemoo-lab/openhaystack",
-      "starsToday": 245
+      "starsToday": 189
     },
     {
       "repo": "immich-app/immich",
@@ -753,12 +753,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31549,
+      "stars": 31551,
       "forks": 3111,
       "issues": 671,
       "language": "TypeScript",
       "pushedAt": "2026-12-19T14:06:07Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -800,12 +800,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122135,
-      "forks": 11098,
+      "stars": 122187,
+      "forks": 11101,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
-      "pushedLabel": "push há 7d",
+      "pushedLabel": "push há 8d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
