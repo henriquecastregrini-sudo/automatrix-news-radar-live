@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:57:49.075Z",
-  "generatedLabel": "18 de dez. de 2026 · 22:57",
+  "generatedAt": "2026-12-19T15:37:47.842Z",
+  "generatedLabel": "19 de dez. de 2026 · 12:37",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 352088,
-      "forks": 29851,
-      "issues": 229,
+      "stars": 352745,
+      "forks": 29918,
+      "issues": 227,
       "language": "Shell",
-      "pushedAt": "2026-12-18T14:01:40Z",
-      "pushedLabel": "push há 12h",
-      "trendingStarsToday": 1243,
+      "pushedAt": "2026-12-19T13:36:11Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 1170,
       "score": 78,
       "social": [
         {
@@ -192,303 +192,11 @@
       "rank": 1
     },
     {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "title": "claude-code-best-practice",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,2 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 73617,
-      "forks": 7146,
-      "issues": 74,
-      "language": "HTML",
-      "pushedAt": "2026-12-18T06:33:30Z",
-      "pushedLabel": "push há 19h",
-      "trendingStarsToday": 1184,
-      "score": 76,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,2 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=shanraisshan%20claude-code-best-practice%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=claude-code-best-practice%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=claude-code-best-practice%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "repo": "obra/superpowers",
-      "title": "Superpowers",
-      "type": "Metodologia para agentes",
-      "status": "Gravar agora",
-      "hook": "Este projeto tenta acabar com o vibe coding: o agente precisa planejar, testar e revisar antes de dizer que terminou.",
-      "thesis": "Skills em Markdown estão virando uma camada de engenharia reutilizável entre Claude, Codex, Cursor e outros agentes.",
-      "broll": [
-        "fluxo brainstorming → plano → TDD",
-        "lista de skills",
-        "README",
-        "vídeo demonstrativo"
-      ],
-      "url": "https://github.com/obra/superpowers",
-      "stars": 340470,
-      "forks": 30300,
-      "issues": 241,
-      "language": "Shell",
-      "pushedAt": "2026-12-18T17:52:18Z",
-      "pushedLabel": "push há 8h",
-      "trendingStarsToday": 712,
-      "score": 75,
-      "social": [
-        {
-          "platform": "Reddit",
-          "label": "r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
-          "engagement": 324,
-          "publishedAt": "2026-09-26",
-          "verifiedAt": "01 OUT 2026"
-        },
-        {
-          "platform": "Bilibili",
-          "label": "Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
-          "views": 17000,
-          "publishedAt": "2026-03-04",
-          "verifiedAt": "09 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/obra/superpowers",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 712 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Reddit · r/ClaudeSkills · discussão recente sobre skills subestimadas cita Superpowers · 324 votos públicos · publicado 26 SET",
-          "url": "https://www.reddit.com/r/claudeskills/comments/1wqz9se/in_this_big_2026_what_are_the_most_underrated/",
-          "kind": "social"
-        },
-        {
-          "label": "Bilibili · Guia completo do workflow Superpowers · 17k views · publicado 04 MAR · referência histórica",
-          "url": "https://www.bilibili.com/video/BV1w2PPzGENp/",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=obra%20superpowers%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Superpowers%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Superpowers%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "repo": "google-gemini/gemini-skills",
-      "title": "gemini-skills",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 718 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Skills for the Gemini API, SDK and model/agent interactions",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "stars": 6599,
-      "forks": 679,
-      "issues": 23,
-      "language": "Python",
-      "pushedAt": "2026-12-18T16:38:38Z",
-      "pushedLabel": "push há 9h",
-      "trendingStarsToday": 718,
-      "score": 68,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/google-gemini/gemini-skills",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 718 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=google-gemini%20gemini-skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=gemini-skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=gemini-skills%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "title": "cinetic",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 677 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 4082,
-      "forks": 277,
-      "issues": 10,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-16T16:54:37Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 677,
-      "score": 60,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 677 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "repo": "unitycatalog/unitycatalog",
-      "title": "unitycatalog",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 68 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Open, Multi-modal Catalog for Data & AI",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "stars": 4038,
-      "forks": 758,
-      "issues": 556,
-      "language": "Java",
-      "pushedAt": "2026-12-19T01:20:34Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 68,
-      "score": 52,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/unitycatalog/unitycatalog",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 68 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=unitycatalog%20unitycatalog%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=unitycatalog%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=unitycatalog%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
       "repo": "fastrepl/anarlog",
       "title": "anarlog",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 24 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 598 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "broll": [
         "GitHub Trending",
@@ -497,14 +205,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/fastrepl/anarlog",
-      "stars": 10589,
-      "forks": 886,
-      "issues": 17,
+      "stars": 10903,
+      "forks": 894,
+      "issues": 22,
       "language": "Rust",
-      "pushedAt": "2026-12-19T01:56:26Z",
+      "pushedAt": "2026-12-19T15:29:03Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 24,
-      "score": 47,
+      "trendingStarsToday": 598,
+      "score": 68,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -514,7 +222,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 24 stars hoje",
+          "label": "GitHub Trending · 598 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -534,7 +242,219 @@
           "kind": "busca"
         }
       ],
-      "rank": 7
+      "rank": 2
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "title": "cinetic",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 4847,
+      "forks": 314,
+      "issues": 13,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T16:54:37Z",
+      "pushedLabel": "push há 3d",
+      "trendingStarsToday": 1319,
+      "score": 65,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,3 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "title": "hexstrike-ai",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 654 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "stars": 15529,
+      "forks": 3247,
+      "issues": 138,
+      "language": "Python",
+      "pushedAt": "2026-08-03T14:33:09Z",
+      "pushedLabel": "push há 138d",
+      "trendingStarsToday": 654,
+      "score": 62,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 654 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=0x4m4%20hexstrike-ai%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=hexstrike-ai%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=hexstrike-ai%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "title": "physicsnemo",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 305 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "stars": 4002,
+      "forks": 904,
+      "issues": 156,
+      "language": "Python",
+      "pushedAt": "2026-12-19T01:01:53Z",
+      "pushedLabel": "push há 15h",
+      "trendingStarsToday": 305,
+      "score": 62,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 305 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=NVIDIA%20physicsnemo%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=physicsnemo%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=physicsnemo%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "title": "agentic-awesome-skills",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 83 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 51931,
+      "forks": 7582,
+      "issues": 20,
+      "language": "Python",
+      "pushedAt": "2026-12-19T13:46:13Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 83,
+      "score": 58,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 83 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=sickn33%20agentic-awesome-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=agentic-awesome-skills%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=agentic-awesome-skills%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -549,12 +469,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31546,
-      "forks": 3109,
-      "issues": 667,
+      "stars": 31549,
+      "forks": 3111,
+      "issues": 671,
       "language": "TypeScript",
-      "pushedAt": "2026-12-18T14:07:28Z",
-      "pushedLabel": "push há 12h",
+      "pushedAt": "2026-12-19T14:06:07Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -581,6 +501,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 7
+    },
+    {
+      "repo": "HiveForensics-AI/knolo-core",
+      "title": "knolo-core",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 12 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "stars": 344,
+      "forks": 259,
+      "issues": 1049,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-19T13:02:47Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 12,
+      "score": 37,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 12 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=HiveForensics-AI%20knolo-core%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=knolo-core%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=knolo-core%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 8
     },
     {
@@ -596,8 +569,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121967,
-      "forks": 11082,
+      "stars": 122135,
+      "forks": 11098,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
@@ -662,6 +635,15 @@
   ],
   "news": [
     {
+      "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+      "url": "https://news.ycombinator.com/item?id=50963749",
+      "relatedUrl": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "points": 11,
+      "comments": 4,
+      "publishedAt": "2026-12-19T10:41:46Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Who's responsible for what an AI agent does with your money? No one's sure",
       "url": "https://news.ycombinator.com/item?id=50950876",
       "relatedUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
@@ -674,18 +656,9 @@
       "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
       "url": "https://news.ycombinator.com/item?id=50941287",
       "relatedUrl": "https://whiteboard.build/",
-      "points": 61,
-      "comments": 30,
+      "points": 62,
+      "comments": 34,
       "publishedAt": "2026-12-17T19:35:30Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://news.ycombinator.com/item?id=50936869",
-      "relatedUrl": "https://www.impulselabs.ai/",
-      "points": 31,
-      "comments": 3,
-      "publishedAt": "2026-12-17T15:08:05Z",
       "source": "Hacker News official API"
     },
     {
@@ -707,63 +680,63 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-      "url": "https://news.ycombinator.com/item?id=50936318",
-      "relatedUrl": "https://github.com/openspans/openspans",
-      "points": 6,
+      "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
+      "url": "https://news.ycombinator.com/item?id=50937849",
+      "relatedUrl": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+      "points": 5,
       "comments": 2,
-      "publishedAt": "2026-12-17T14:33:08Z",
+      "publishedAt": "2026-12-17T16:00:55Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
-      "repo": "mattpocock/skills",
-      "starsToday": 1243
+      "repo": "google/GNM",
+      "starsToday": 329
     },
     {
       "repo": "Leonxlnx/cinetic",
-      "starsToday": 677
+      "starsToday": 1319
     },
     {
-      "repo": "openai/plugins",
-      "starsToday": 1136
+      "repo": "sickn33/agentic-awesome-skills",
+      "starsToday": 83
     },
     {
-      "repo": "php/php-src",
-      "starsToday": 24
+      "repo": "HiveForensics-AI/knolo-core",
+      "starsToday": 12
     },
     {
-      "repo": "google-gemini/gemini-skills",
-      "starsToday": 718
+      "repo": "mattpocock/skills",
+      "starsToday": 1170
     },
     {
       "repo": "commaai/openpilot",
-      "starsToday": 719
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "starsToday": 1184
-    },
-    {
-      "repo": "obra/superpowers",
-      "starsToday": 712
-    },
-    {
-      "repo": "unitycatalog/unitycatalog",
-      "starsToday": 68
+      "starsToday": 383
     },
     {
       "repo": "fastrepl/anarlog",
-      "starsToday": 24
+      "starsToday": 598
     },
     {
-      "repo": "aquasecurity/trivy",
-      "starsToday": 323
+      "repo": "NVIDIA/physicsnemo",
+      "starsToday": 305
     },
     {
-      "repo": "vllm-project/vllm-ascend",
-      "starsToday": 22
+      "repo": "antirez/ds4",
+      "starsToday": 75
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "starsToday": 654
+    },
+    {
+      "repo": "seemoo-lab/openhaystack",
+      "starsToday": 245
+    },
+    {
+      "repo": "immich-app/immich",
+      "starsToday": 197
     }
   ],
   "monitored": [
@@ -780,12 +753,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31546,
-      "forks": 3109,
-      "issues": 667,
+      "stars": 31549,
+      "forks": 3111,
+      "issues": 671,
       "language": "TypeScript",
-      "pushedAt": "2026-12-18T14:07:28Z",
-      "pushedLabel": "push há 12h",
+      "pushedAt": "2026-12-19T14:06:07Z",
+      "pushedLabel": "push há 2h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -812,7 +785,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -827,8 +800,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 121967,
-      "forks": 11082,
+      "stars": 122135,
+      "forks": 11098,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
