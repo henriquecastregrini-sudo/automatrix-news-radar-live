@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:27:08.081Z",
-  "generatedLabel": "20 de dez. de 2026 · 17:27",
+  "generatedAt": "2026-12-21T01:56:54.628Z",
+  "generatedLabel": "20 de dez. de 2026 · 22:56",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 6633,
-      "forks": 442,
-      "issues": 21,
+      "stars": 6979,
+      "forks": 458,
+      "issues": 22,
       "language": "TypeScript",
       "pushedAt": "2026-12-19T21:40:49Z",
-      "pushedLabel": "push há 23h",
-      "trendingStarsToday": 1368,
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 1369,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,12 +138,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 52674,
-      "forks": 7642,
-      "issues": 10,
+      "stars": 52820,
+      "forks": 7647,
+      "issues": 13,
       "language": "Python",
-      "pushedAt": "2026-12-20T19:05:14Z",
-      "pushedLabel": "push há 1h",
+      "pushedAt": "2026-12-20T21:30:14Z",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 613,
       "score": 71,
       "social": [],
@@ -191,11 +191,11 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/1jehuang/jcode",
-      "stars": 22992,
-      "forks": 2723,
+      "stars": 23091,
+      "forks": 2729,
       "issues": 1176,
       "language": "Rust",
-      "pushedAt": "2026-12-20T19:34:52Z",
+      "pushedAt": "2026-12-21T01:00:23Z",
       "pushedLabel": "push há 1h",
       "trendingStarsToday": 180,
       "score": 61,
@@ -235,7 +235,7 @@
       "title": "knolo-core",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 326 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 327 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "broll": [
         "GitHub Trending",
@@ -244,13 +244,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "stars": 727,
-      "forks": 309,
-      "issues": 1130,
+      "stars": 852,
+      "forks": 329,
+      "issues": 1145,
       "language": "JavaScript",
-      "pushedAt": "2026-12-20T17:09:16Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 326,
+      "pushedAt": "2026-12-20T22:06:20Z",
+      "pushedLabel": "push há 4h",
+      "trendingStarsToday": 327,
       "score": 59,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -261,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 326 stars hoje",
+          "label": "GitHub Trending · 327 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -284,64 +284,11 @@
       "rank": 4
     },
     {
-      "repo": "ag-ui-protocol/ag-ui",
-      "title": "ag-ui",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 91 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "stars": 23269,
-      "forks": 2061,
-      "issues": 750,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-20T07:29:59Z",
-      "pushedLabel": "push há 13h",
-      "trendingStarsToday": 91,
-      "score": 57,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ag-ui-protocol/ag-ui",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 91 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ag-ui-protocol%20ag-ui%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=ag-ui%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=ag-ui%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
       "repo": "SnailSploit/Claude-Red",
       "title": "Claude-Red",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 191 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 188 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "broll": [
         "GitHub Trending",
@@ -350,13 +297,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/SnailSploit/Claude-Red",
-      "stars": 12869,
-      "forks": 1838,
+      "stars": 13001,
+      "forks": 1842,
       "issues": 50,
       "language": "Python",
       "pushedAt": "2026-11-17T14:13:12Z",
-      "pushedLabel": "push há 33d",
-      "trendingStarsToday": 191,
+      "pushedLabel": "push há 34d",
+      "trendingStarsToday": 188,
       "score": 54,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -367,7 +314,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 191 stars hoje",
+          "label": "GitHub Trending · 188 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -384,6 +331,59 @@
         {
           "label": "Buscar TikTok",
           "url": "https://www.tiktok.com/search?q=Claude-Red%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "repo": "ag-ui-protocol/ag-ui",
+      "title": "ag-ui",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 57 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "stars": 23375,
+      "forks": 2065,
+      "issues": 749,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-20T23:47:20Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 57,
+      "score": 54,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 57 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=ag-ui-protocol%20ag-ui%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=ag-ui%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=ag-ui%20AI",
           "kind": "busca"
         }
       ],
@@ -404,10 +404,10 @@
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31565,
       "forks": 3111,
-      "issues": 678,
+      "issues": 683,
       "language": "TypeScript",
       "pushedAt": "2026-12-20T14:10:19Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -449,8 +449,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122458,
-      "forks": 11124,
+      "stars": 122499,
+      "forks": 11127,
       "issues": 261,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
@@ -518,25 +518,34 @@
       "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
       "url": "https://news.ycombinator.com/item?id=50980645",
       "relatedUrl": "https://motionscript.dev",
-      "points": 5,
+      "points": 6,
       "comments": 5,
       "publishedAt": "2026-12-20T19:30:58Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
-      "url": "https://news.ycombinator.com/item?id=50973935",
-      "relatedUrl": "https://github.com/xibe-ai/xibe",
-      "points": 5,
-      "comments": 0,
-      "publishedAt": "2026-12-20T06:11:45Z",
+      "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+      "url": "https://news.ycombinator.com/item?id=50981977",
+      "relatedUrl": "https://aiunderstanding.org/agents",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-20T21:28:40Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Using AI agents to test a bank's security",
+      "url": "https://news.ycombinator.com/item?id=50982962",
+      "relatedUrl": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "points": 4,
+      "comments": 1,
+      "publishedAt": "2026-12-20T23:12:52Z",
       "source": "Hacker News official API"
     },
     {
       "title": "Google releases an open-source tool that reduces coding agent token usage",
       "url": "https://news.ycombinator.com/item?id=50967147",
       "relatedUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "points": 110,
+      "points": 113,
       "comments": 31,
       "publishedAt": "2026-12-19T16:58:16Z",
       "source": "Hacker News official API"
@@ -558,33 +567,24 @@
       "comments": 2,
       "publishedAt": "2026-12-19T12:10:23Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
-      "url": "https://news.ycombinator.com/item?id=50959690",
-      "relatedUrl": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
-      "points": 3,
-      "comments": 1,
-      "publishedAt": "2026-12-19T00:31:15Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "google/GNM",
-      "starsToday": 1241
+      "starsToday": 1240
     },
     {
       "repo": "HiveForensics-AI/knolo-core",
-      "starsToday": 326
+      "starsToday": 327
     },
     {
       "repo": "Leonxlnx/cinetic",
-      "starsToday": 1368
+      "starsToday": 1369
     },
     {
       "repo": "ag-ui-protocol/ag-ui",
-      "starsToday": 91
+      "starsToday": 57
     },
     {
       "repo": "1jehuang/jcode",
@@ -600,23 +600,23 @@
     },
     {
       "repo": "google-research/harness2",
-      "starsToday": 357
+      "starsToday": 352
     },
     {
       "repo": "SnailSploit/Claude-Red",
-      "starsToday": 191
+      "starsToday": 188
     },
     {
       "repo": "fastrepl/anarlog",
-      "starsToday": 532
+      "starsToday": 533
     },
     {
       "repo": "immich-app/immich",
-      "starsToday": 684
+      "starsToday": 682
     },
     {
       "repo": "openhackai/OpenHack",
-      "starsToday": 512
+      "starsToday": 511
     }
   ],
   "monitored": [
@@ -635,10 +635,10 @@
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31565,
       "forks": 3111,
-      "issues": 678,
+      "issues": 683,
       "language": "TypeScript",
       "pushedAt": "2026-12-20T14:10:19Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -680,8 +680,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122458,
-      "forks": 11124,
+      "stars": 122499,
+      "forks": 11127,
       "issues": 261,
       "language": "Python",
       "pushedAt": "2026-12-12T07:17:28Z",
