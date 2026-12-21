@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:58:31.658Z",
-  "generatedLabel": "21 de dez. de 2026 · 16:58",
+  "generatedAt": "2026-12-21T23:27:03.114Z",
+  "generatedLabel": "21 de dez. de 2026 · 20:27",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -90,7 +90,7 @@
       "issues": 76,
       "language": "Python",
       "pushedAt": "2026-12-21T15:51:50Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": 1738,
       "score": 78,
       "social": [
@@ -166,59 +166,6 @@
       "rank": 1
     },
     {
-      "repo": "Leonxlnx/cinetic",
-      "title": "cinetic",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,9 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "stars": 8571,
-      "forks": 557,
-      "issues": 39,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-19T21:40:49Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 1919,
-      "score": 74,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,9 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
       "repo": "openhackai/OpenHack",
       "title": "OpenHack",
       "type": "Novo no GitHub Trending",
@@ -237,7 +184,7 @@
       "issues": 66,
       "language": "TypeScript",
       "pushedAt": "2026-12-21T13:11:00Z",
-      "pushedLabel": "push há 7h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": 1189,
       "score": 70,
       "social": [],
@@ -269,7 +216,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "repo": "fastrepl/anarlog",
@@ -290,7 +237,7 @@
       "issues": 20,
       "language": "Rust",
       "pushedAt": "2026-12-21T18:54:47Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 791,
       "score": 70,
       "social": [],
@@ -322,6 +269,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 3
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "title": "cinetic",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,9 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars": 8571,
+      "forks": 557,
+      "issues": 39,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-19T21:40:49Z",
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 1919,
+      "score": 67,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,9 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=Leonxlnx%20cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=cinetic%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=cinetic%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 4
     },
     {
@@ -343,7 +343,7 @@
       "issues": 72,
       "language": "Python",
       "pushedAt": "2026-12-21T18:10:03Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 302,
       "score": 66,
       "social": [],
@@ -448,7 +448,7 @@
       "issues": 266,
       "language": "Python",
       "pushedAt": "2026-12-21T18:44:31Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -524,7 +524,7 @@
       "issues": 695,
       "language": "TypeScript",
       "pushedAt": "2026-12-21T14:08:15Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -559,8 +559,8 @@
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://news.ycombinator.com/item?id=50984133",
       "relatedUrl": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "points": 189,
-      "comments": 134,
+      "points": 190,
+      "comments": 135,
       "publishedAt": "2026-12-21T01:45:19Z",
       "source": "Hacker News official API"
     },
@@ -568,8 +568,8 @@
       "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
       "url": "https://news.ycombinator.com/item?id=50991407",
       "relatedUrl": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
-      "points": 11,
-      "comments": 17,
+      "points": 12,
+      "comments": 20,
       "publishedAt": "2026-12-21T14:51:10Z",
       "source": "Hacker News official API"
     },
@@ -679,7 +679,7 @@
       "issues": 266,
       "language": "Python",
       "pushedAt": "2026-12-21T18:44:31Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -755,7 +755,7 @@
       "issues": 695,
       "language": "TypeScript",
       "pushedAt": "2026-12-21T14:08:15Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 9h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
