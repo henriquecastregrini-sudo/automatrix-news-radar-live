@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:44:53.988Z",
-  "generatedLabel": "22 de dez. de 2026 · 14:44",
+  "generatedAt": "2026-12-22T21:48:28.028Z",
+  "generatedLabel": "22 de dez. de 2026 · 18:48",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 8028,
-      "forks": 733,
-      "issues": 44,
+      "stars": 8449,
+      "forks": 761,
+      "issues": 55,
       "language": "Python",
-      "pushedAt": "2026-12-22T17:42:51Z",
-      "pushedLabel": "push há 0h",
+      "pushedAt": "2026-12-22T21:01:49Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": 2494,
       "score": 74,
       "social": [],
@@ -125,53 +125,53 @@
       "rank": 1
     },
     {
-      "repo": "sickn33/agentic-awesome-skills",
-      "title": "agentic-awesome-skills",
+      "repo": "NVIDIA/garak",
+      "title": "garak",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 826 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "hook": "Este repositório ganhou 1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "the LLM vulnerability scanner",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 54146,
-      "forks": 7770,
-      "issues": 21,
+      "url": "https://github.com/NVIDIA/garak",
+      "stars": 12481,
+      "forks": 1874,
+      "issues": 724,
       "language": "Python",
-      "pushedAt": "2026-12-22T13:29:22Z",
-      "pushedLabel": "push há 4h",
-      "trendingStarsToday": 826,
-      "score": 73,
+      "pushedAt": "2026-12-22T20:49:28Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 1024,
+      "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "url": "https://github.com/NVIDIA/garak",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 826 stars hoje",
+          "label": "GitHub Trending · 1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=sickn33%20agentic-awesome-skills%20AI",
+          "url": "https://www.youtube.com/results?search_query=NVIDIA%20garak%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=agentic-awesome-skills%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=garak%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=agentic-awesome-skills%20AI",
+          "url": "https://www.tiktok.com/search?q=garak%20AI",
           "kind": "busca"
         }
       ],
@@ -191,12 +191,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 42272,
-      "forks": 6743,
+      "stars": 42353,
+      "forks": 6744,
       "issues": 79,
       "language": "Python",
       "pushedAt": "2026-12-22T03:34:56Z",
-      "pushedLabel": "push há 14h",
+      "pushedLabel": "push há 18h",
       "trendingStarsToday": 829,
       "score": 72,
       "social": [],
@@ -244,12 +244,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/deepseek-ai/3FS",
-      "stars": 12029,
-      "forks": 1288,
-      "issues": 234,
+      "stars": 12084,
+      "forks": 1291,
+      "issues": 235,
       "language": "C++",
       "pushedAt": "2026-12-21T10:01:44Z",
-      "pushedLabel": "push há 1d",
+      "pushedLabel": "push há 2d",
       "trendingStarsToday": 568,
       "score": 68,
       "social": [],
@@ -297,12 +297,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 7379,
-      "forks": 755,
-      "issues": 12,
+      "stars": 7641,
+      "forks": 776,
+      "issues": 7,
       "language": "Python",
-      "pushedAt": "2026-12-22T15:10:03Z",
-      "pushedLabel": "push há 3h",
+      "pushedAt": "2026-12-22T21:22:53Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": 457,
       "score": 65,
       "social": [],
@@ -350,12 +350,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google/skills",
-      "stars": 26624,
+      "stars": 26681,
       "forks": 2229,
       "issues": 57,
       "language": "Python",
       "pushedAt": "2026-12-22T15:50:31Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 109,
       "score": 58,
       "social": [],
@@ -404,12 +404,12 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 59898,
-      "forks": 4647,
+      "stars": 59944,
+      "forks": 4651,
       "issues": 315,
       "language": "Go",
       "pushedAt": "2026-12-22T12:09:08Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": 55,
       "score": 55,
       "social": [
@@ -486,12 +486,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122936,
-      "forks": 11172,
-      "issues": 243,
+      "stars": 122971,
+      "forks": 11177,
+      "issues": 244,
       "language": "Python",
       "pushedAt": "2026-12-22T17:05:30Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -563,11 +563,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31621,
-      "forks": 3115,
-      "issues": 687,
+      "forks": 3117,
+      "issues": 688,
       "language": "TypeScript",
       "pushedAt": "2026-12-22T14:08:33Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -608,21 +608,39 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://news.ycombinator.com/item?id=50984133",
-      "relatedUrl": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "points": 191,
-      "comments": 137,
-      "publishedAt": "2026-12-21T01:45:19Z",
+      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "url": "https://news.ycombinator.com/item?id=51011021",
+      "relatedUrl": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "points": 4,
+      "comments": 3,
+      "publishedAt": "2026-12-22T18:31:39Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "River Pilot – Pilot your team of agents",
+      "url": "https://news.ycombinator.com/item?id=51010729",
+      "relatedUrl": "https://river.ai/pilot",
+      "points": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-22T18:12:34Z",
       "source": "Hacker News official API"
     },
     {
       "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
       "url": "https://news.ycombinator.com/item?id=50991407",
       "relatedUrl": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
-      "points": 14,
+      "points": 15,
       "comments": 20,
       "publishedAt": "2026-12-21T14:51:10Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://news.ycombinator.com/item?id=50985192",
+      "relatedUrl": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "points": 24,
+      "comments": 7,
+      "publishedAt": "2026-12-21T03:37:25Z",
       "source": "Hacker News official API"
     },
     {
@@ -632,24 +650,6 @@
       "points": 10,
       "comments": 7,
       "publishedAt": "2026-12-21T04:46:38Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: We built a multiplayer party game in one week using AI agents",
-      "url": "https://news.ycombinator.com/item?id=50991117",
-      "relatedUrl": "https://playwinterpost.com/",
-      "points": 2,
-      "comments": 4,
-      "publishedAt": "2026-12-21T14:31:41Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-      "url": "https://news.ycombinator.com/item?id=50980645",
-      "relatedUrl": "https://motionscript.dev",
-      "points": 6,
-      "comments": 5,
-      "publishedAt": "2026-12-20T19:30:58Z",
       "source": "Hacker News official API"
     }
   ],
@@ -675,10 +675,6 @@
       "starsToday": 109
     },
     {
-      "repo": "sickn33/agentic-awesome-skills",
-      "starsToday": 826
-    },
-    {
       "repo": "HKUDS/Vibe-Trading",
       "starsToday": 829
     },
@@ -701,6 +697,10 @@
     {
       "repo": "MengTo/Skills",
       "starsToday": 918
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "starsToday": 336
     }
   ],
   "monitored": [
@@ -717,12 +717,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 122936,
-      "forks": 11172,
-      "issues": 243,
+      "stars": 122971,
+      "forks": 11177,
+      "issues": 244,
       "language": "Python",
       "pushedAt": "2026-12-22T17:05:30Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -794,11 +794,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31621,
-      "forks": 3115,
-      "issues": 687,
+      "forks": 3117,
+      "issues": 688,
       "language": "TypeScript",
       "pushedAt": "2026-12-22T14:08:33Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 8h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
