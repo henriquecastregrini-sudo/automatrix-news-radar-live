@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T21:48:49.431Z",
-  "generatedLabel": "23 de dez. de 2026 · 18:48",
+  "generatedAt": "2026-12-24T03:06:02.080Z",
+  "generatedLabel": "24 de dez. de 2026 · 00:05",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,163 +72,57 @@
   ],
   "repos": [
     {
-      "repo": "NVIDIA/NOCA",
-      "title": "NOCA",
+      "repo": "ruvnet/RuView",
+      "title": "RuView",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "hook": "Este repositório ganhou 649 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 11013,
-      "forks": 912,
-      "issues": 97,
-      "language": "Python",
-      "pushedAt": "2026-12-23T04:48:08Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": 2976,
-      "score": 74,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/NVIDIA/NOCA",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 3 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=NVIDIA%20NOCA%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=NOCA%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=NOCA%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "repo": "HKUDS/Vibe-Trading",
-      "title": "Vibe-Trading",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 744 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 43099,
-      "forks": 6794,
-      "issues": 95,
-      "language": "Python",
-      "pushedAt": "2026-12-23T16:32:58Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 744,
+      "url": "https://github.com/ruvnet/RuView",
+      "stars": 110112,
+      "forks": 14185,
+      "issues": 456,
+      "language": "Rust",
+      "pushedAt": "2026-12-24T00:21:57Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 649,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "url": "https://github.com/ruvnet/RuView",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 744 stars hoje",
+          "label": "GitHub Trending · 649 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=HKUDS%20Vibe-Trading%20AI",
+          "url": "https://www.youtube.com/results?search_query=ruvnet%20RuView%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Vibe-Trading%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=RuView%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Vibe-Trading%20AI",
+          "url": "https://www.tiktok.com/search?q=RuView%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 2
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "title": "reverse-api-engineer",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 851 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 8472,
-      "forks": 843,
-      "issues": 5,
-      "language": "Python",
-      "pushedAt": "2026-12-23T04:26:08Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": 851,
-      "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 851 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=kalil0321%20reverse-api-engineer%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=reverse-api-engineer%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=reverse-api-engineer%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 3
+      "rank": 1
     },
     {
       "repo": "alibaba/open-code-review",
@@ -245,13 +139,13 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 60323,
-      "forks": 4676,
+      "stars": 60440,
+      "forks": 4682,
       "issues": 310,
       "language": "Go",
       "pushedAt": "2026-12-23T12:09:16Z",
-      "pushedLabel": "push há 10h",
-      "trendingStarsToday": 419,
+      "pushedLabel": "push há 15h",
+      "trendingStarsToday": 414,
       "score": 68,
       "social": [
         {
@@ -282,7 +176,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 419 stars hoje",
+          "label": "GitHub Trending · 414 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -312,166 +206,166 @@
           "kind": "busca"
         }
       ],
-      "rank": 4
+      "rank": 2
     },
     {
-      "repo": "NVIDIA/garak",
-      "title": "garak",
+      "repo": "n8n-io/n8n",
+      "title": "n8n",
       "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 508 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "the LLM vulnerability scanner",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 139 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/NVIDIA/garak",
-      "stars": 12890,
-      "forks": 1899,
-      "issues": 736,
-      "language": "Python",
-      "pushedAt": "2026-12-22T20:49:28Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 508,
-      "score": 67,
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 215176,
+      "forks": 61969,
+      "issues": 1162,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24T02:50:49Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 139,
+      "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/NVIDIA/garak",
+          "url": "https://github.com/n8n-io/n8n",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 508 stars hoje",
+          "label": "GitHub Trending · 139 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=NVIDIA%20garak%20AI",
+          "url": "https://www.youtube.com/results?search_query=n8n-io%20n8n%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=garak%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=n8n%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=garak%20AI",
+          "url": "https://www.tiktok.com/search?q=n8n%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "title": "vllm",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 55 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 99443,
+      "forks": 26724,
+      "issues": 13952,
+      "language": "Python",
+      "pushedAt": "2026-12-24T02:30:40Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 55,
+      "score": 56,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vllm-project/vllm",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 55 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=vllm-project%20vllm%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=vllm%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=vllm%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "title": "mlflow",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 14 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/mlflow/mlflow",
+      "stars": 29575,
+      "forks": 6805,
+      "issues": 1294,
+      "language": "Python",
+      "pushedAt": "2026-12-24T03:05:00Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 14,
+      "score": 46,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mlflow/mlflow",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 14 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=mlflow%20mlflow%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=mlflow%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=mlflow%20AI",
           "kind": "busca"
         }
       ],
       "rank": 5
-    },
-    {
-      "repo": "deepseek-ai/3FS",
-      "title": "3FS",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 494 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/deepseek-ai/3FS",
-      "stars": 12520,
-      "forks": 1313,
-      "issues": 239,
-      "language": "C++",
-      "pushedAt": "2026-12-23T07:09:17Z",
-      "pushedLabel": "push há 15h",
-      "trendingStarsToday": 494,
-      "score": 67,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/deepseek-ai/3FS",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 494 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=deepseek-ai%203FS%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=3FS%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=3FS%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
-      "repo": "google/skills",
-      "title": "skills",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 430 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Agent Skills for Google products and technologies",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/google/skills",
-      "stars": 27130,
-      "forks": 2257,
-      "issues": 56,
-      "language": "Python",
-      "pushedAt": "2026-12-23T16:03:45Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 430,
-      "score": 67,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/google/skills",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 430 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=google%20skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=skills%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=skills%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 7
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -486,8 +380,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123195,
-      "forks": 11204,
+      "stars": 123236,
+      "forks": 11201,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-22T17:05:30Z",
@@ -547,7 +441,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 6
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -562,12 +456,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31638,
-      "forks": 3119,
-      "issues": 692,
+      "stars": 31641,
+      "forks": 3120,
+      "issues": 694,
       "language": "TypeScript",
-      "pushedAt": "2026-12-23T14:07:40Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-24T02:09:54Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -594,7 +488,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 7
     }
   ],
   "news": [
@@ -602,8 +496,8 @@
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://news.ycombinator.com/item?id=51028083",
       "relatedUrl": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "points": 58,
-      "comments": 29,
+      "points": 125,
+      "comments": 65,
       "publishedAt": "2026-12-23T19:56:25Z",
       "source": "Hacker News official API"
     },
@@ -611,8 +505,8 @@
       "title": "Anthropic's \"shadow company\" of AI agents",
       "url": "https://news.ycombinator.com/item?id=51028795",
       "relatedUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "points": 24,
-      "comments": 5,
+      "points": 92,
+      "comments": 78,
       "publishedAt": "2026-12-23T20:58:30Z",
       "source": "Hacker News official API"
     },
@@ -621,8 +515,17 @@
       "url": "https://news.ycombinator.com/item?id=51022099",
       "relatedUrl": "https://github.com/ianchitdas/Jade",
       "points": 16,
-      "comments": 6,
+      "comments": 7,
       "publishedAt": "2026-12-23T12:25:59Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+      "url": "https://news.ycombinator.com/item?id=51028863",
+      "relatedUrl": "https://twitter.com/sama/status/2135841878721589325",
+      "points": 18,
+      "comments": 3,
+      "publishedAt": "2026-12-23T21:03:47Z",
       "source": "Hacker News official API"
     },
     {
@@ -642,65 +545,56 @@
       "comments": 6,
       "publishedAt": "2026-12-23T06:35:07Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
-      "url": "https://news.ycombinator.com/item?id=51028863",
-      "relatedUrl": "https://twitter.com/sama/status/2135841878721589325",
-      "points": 11,
-      "comments": 2,
-      "publishedAt": "2026-12-23T21:03:47Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
-      "repo": "NVIDIA/NOCA",
-      "starsToday": 2976
+      "repo": "mlflow/mlflow",
+      "starsToday": 14
     },
     {
-      "repo": "google/GNM",
-      "starsToday": 1059
+      "repo": "pydantic/pydantic",
+      "starsToday": 34
     },
     {
-      "repo": "deepseek-ai/3FS",
-      "starsToday": 494
+      "repo": "apache/kafka",
+      "starsToday": 17
     },
     {
-      "repo": "kalil0321/reverse-api-engineer",
-      "starsToday": 851
+      "repo": "solidjs/solid",
+      "starsToday": 0
     },
     {
-      "repo": "google/skills",
-      "starsToday": 430
+      "repo": "sveltejs/svelte",
+      "starsToday": 24
     },
     {
-      "repo": "HKUDS/Vibe-Trading",
-      "starsToday": 744
+      "repo": "golang/go",
+      "starsToday": 45
     },
     {
-      "repo": "NVIDIA/garak",
-      "starsToday": 508
+      "repo": "dmlc/xgboost",
+      "starsToday": 5
     },
     {
-      "repo": "google-research/harness2",
-      "starsToday": 839
+      "repo": "vllm-project/vllm",
+      "starsToday": 55
     },
     {
-      "repo": "alibaba/open-code-review",
-      "starsToday": 419
+      "repo": "n8n-io/n8n",
+      "starsToday": 139
     },
     {
-      "repo": "openhackai/OpenHack",
-      "starsToday": 821
+      "repo": "electron/electron",
+      "starsToday": 17
     },
     {
-      "repo": "MengTo/Skills",
-      "starsToday": 571
+      "repo": "eslint/eslint",
+      "starsToday": 4
     },
     {
-      "repo": "1jehuang/jcode",
-      "starsToday": 269
+      "repo": "ruvnet/RuView",
+      "starsToday": 649
     }
   ],
   "monitored": [
@@ -717,8 +611,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123195,
-      "forks": 11204,
+      "stars": 123236,
+      "forks": 11201,
       "issues": 253,
       "language": "Python",
       "pushedAt": "2026-12-22T17:05:30Z",
@@ -778,7 +672,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 6
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -793,12 +687,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31638,
-      "forks": 3119,
-      "issues": 692,
+      "stars": 31641,
+      "forks": 3120,
+      "issues": 694,
       "language": "TypeScript",
-      "pushedAt": "2026-12-23T14:07:40Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-24T02:09:54Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -825,7 +719,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 7
     }
   ]
 }
