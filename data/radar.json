@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:49:45.184Z",
-  "generatedLabel": "24 de dez. de 2026 · 18:49",
+  "generatedAt": "2026-12-25T02:57:20.915Z",
+  "generatedLabel": "24 de dez. de 2026 · 23:57",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/stablyai/orca",
-      "stars": 210600,
-      "forks": 13669,
-      "issues": 14427,
+      "stars": 211158,
+      "forks": 13707,
+      "issues": 14485,
       "language": "TypeScript",
-      "pushedAt": "2026-12-24T21:49:26Z",
+      "pushedAt": "2026-12-25T02:55:00Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 3015,
+      "trendingStarsToday": 3035,
       "score": 79,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 169861,
-      "forks": 17702,
-      "issues": 139,
+      "stars": 170240,
+      "forks": 17738,
+      "issues": 140,
       "language": "Python",
-      "pushedAt": "2026-12-24T10:05:52Z",
-      "pushedLabel": "push há 12h",
-      "trendingStarsToday": 1267,
+      "pushedAt": "2026-12-25T01:04:52Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 1251,
       "score": 77,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -191,13 +191,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 12190,
-      "forks": 1027,
+      "stars": 12399,
+      "forks": 1052,
       "issues": 103,
       "language": "Python",
       "pushedAt": "2026-12-23T04:48:08Z",
       "pushedLabel": "push há 2d",
-      "trendingStarsToday": 1654,
+      "trendingStarsToday": 1669,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -235,7 +235,7 @@
       "title": "pi",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 424 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 422 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "broll": [
         "GitHub Trending",
@@ -244,13 +244,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/earendil-works/pi",
-      "stars": 129367,
-      "forks": 16806,
-      "issues": 343,
+      "stars": 129449,
+      "forks": 16819,
+      "issues": 344,
       "language": "TypeScript",
-      "pushedAt": "2026-12-24T21:21:45Z",
+      "pushedAt": "2026-12-25T02:31:29Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 424,
+      "trendingStarsToday": 422,
       "score": 70,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -261,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 424 stars hoje",
+          "label": "GitHub Trending · 422 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -298,13 +298,13 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 60814,
-      "forks": 4703,
+      "stars": 60895,
+      "forks": 4708,
       "issues": 319,
       "language": "Go",
       "pushedAt": "2026-12-24T13:13:27Z",
-      "pushedLabel": "push há 9h",
-      "trendingStarsToday": 440,
+      "pushedLabel": "push há 14h",
+      "trendingStarsToday": 444,
       "score": 69,
       "social": [
         {
@@ -335,7 +335,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 440 stars hoje",
+          "label": "GitHub Trending · 444 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -372,7 +372,7 @@
       "title": "demolab",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 550 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 560 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "broll": [
         "GitHub Trending",
@@ -381,13 +381,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/demolab",
-      "stars": 9317,
-      "forks": 587,
+      "stars": 9484,
+      "forks": 596,
       "issues": 7,
       "language": "JavaScript",
       "pushedAt": "2026-12-24T15:00:21Z",
-      "pushedLabel": "push há 7h",
-      "trendingStarsToday": 550,
+      "pushedLabel": "push há 12h",
+      "trendingStarsToday": 560,
       "score": 67,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -398,7 +398,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 550 stars hoje",
+          "label": "GitHub Trending · 560 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -425,7 +425,7 @@
       "title": "skills",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 265 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 267 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Agent Skills for Google products and technologies",
       "broll": [
         "GitHub Trending",
@@ -434,13 +434,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google/skills",
-      "stars": 27399,
-      "forks": 2271,
+      "stars": 27487,
+      "forks": 2275,
       "issues": 56,
       "language": "Python",
       "pushedAt": "2026-12-24T13:30:15Z",
-      "pushedLabel": "push há 8h",
-      "trendingStarsToday": 265,
+      "pushedLabel": "push há 13h",
+      "trendingStarsToday": 267,
       "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -451,7 +451,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 265 stars hoje",
+          "label": "GitHub Trending · 267 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -486,12 +486,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123417,
-      "forks": 11226,
-      "issues": 261,
+      "stars": 123456,
+      "forks": 11236,
+      "issues": 263,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 8h",
+      "pushedLabel": "push há 13h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -562,12 +562,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31653,
+      "stars": 31657,
       "forks": 3123,
       "issues": 668,
       "language": "TypeScript",
-      "pushedAt": "2026-12-24T14:07:56Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-25T02:10:38Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -611,8 +611,8 @@
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://news.ycombinator.com/item?id=51028083",
       "relatedUrl": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "points": 208,
-      "comments": 98,
+      "points": 212,
+      "comments": 103,
       "publishedAt": "2026-12-23T19:56:25Z",
       "source": "Hacker News official API"
     },
@@ -656,51 +656,51 @@
   "trending": [
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "starsToday": 1267
+      "starsToday": 1251
     },
     {
       "repo": "google-gemini/demolab",
-      "starsToday": 550
+      "starsToday": 560
     },
     {
       "repo": "google/skills",
-      "starsToday": 265
+      "starsToday": 267
     },
     {
       "repo": "NVIDIA/NOCA",
-      "starsToday": 1654
+      "starsToday": 1669
     },
     {
       "repo": "earendil-works/pi",
-      "starsToday": 424
+      "starsToday": 422
     },
     {
       "repo": "stablyai/orca",
-      "starsToday": 3015
+      "starsToday": 3035
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
-      "starsToday": 1391
+      "starsToday": 986
     },
     {
       "repo": "f/prompts.chat",
-      "starsToday": 146
+      "starsToday": 127
     },
     {
       "repo": "hacksider/Deep-Live-Cam",
-      "starsToday": 447
+      "starsToday": 450
     },
     {
       "repo": "alibaba/open-code-review",
-      "starsToday": 440
+      "starsToday": 444
     },
     {
       "repo": "BerriAI/litellm",
-      "starsToday": 80
+      "starsToday": 75
     },
     {
       "repo": "fastrepl/anarlog",
-      "starsToday": 378
+      "starsToday": 373
     }
   ],
   "monitored": [
@@ -717,12 +717,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123417,
-      "forks": 11226,
-      "issues": 261,
+      "stars": 123456,
+      "forks": 11236,
+      "issues": 263,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 8h",
+      "pushedLabel": "push há 13h",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -793,12 +793,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31653,
+      "stars": 31657,
       "forks": 3123,
       "issues": 668,
       "language": "TypeScript",
-      "pushedAt": "2026-12-24T14:07:56Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-25T02:10:38Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
