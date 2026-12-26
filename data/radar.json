@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:48:57.064Z",
-  "generatedLabel": "25 de dez. de 2026 · 18:48",
+  "generatedAt": "2026-12-26T02:51:15.911Z",
+  "generatedLabel": "25 de dez. de 2026 · 23:51",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 171637,
-      "forks": 17856,
-      "issues": 184,
+      "stars": 171876,
+      "forks": 17876,
+      "issues": 182,
       "language": "Python",
-      "pushedAt": "2026-12-25T19:09:32Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 1963,
+      "pushedAt": "2026-12-26T01:07:16Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 1962,
       "score": 79,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": 77503,
-      "forks": 3219,
-      "issues": 2148,
+      "stars": 77862,
+      "forks": 3232,
+      "issues": 2150,
       "language": "Dart",
       "pushedAt": "2026-12-24T19:10:15Z",
       "pushedLabel": "push há 1d",
-      "trendingStarsToday": 2386,
+      "trendingStarsToday": 2375,
       "score": 78,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -191,13 +191,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 11385,
-      "forks": 1060,
+      "stars": 11647,
+      "forks": 1073,
       "issues": 13,
       "language": "Python",
-      "pushedAt": "2026-12-25T21:46:50Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1522,
+      "pushedAt": "2026-12-25T23:09:28Z",
+      "pushedLabel": "push há 4h",
+      "trendingStarsToday": 1504,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -235,7 +235,7 @@
       "title": "Horizon",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 950 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "broll": [
         "GitHub Trending",
@@ -244,13 +244,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 17910,
-      "forks": 2546,
-      "issues": 7,
+      "stars": 18234,
+      "forks": 2575,
+      "issues": 13,
       "language": "Python",
-      "pushedAt": "2026-12-25T15:35:14Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 1026,
+      "pushedAt": "2026-12-25T23:24:58Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 950,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -261,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1 mil stars hoje",
+          "label": "GitHub Trending · 950 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -288,7 +288,7 @@
       "title": "demolab",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 882 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 870 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "broll": [
         "GitHub Trending",
@@ -297,13 +297,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/demolab",
-      "stars": 10116,
-      "forks": 632,
+      "stars": 10244,
+      "forks": 637,
       "issues": 11,
       "language": "JavaScript",
       "pushedAt": "2026-12-24T15:00:21Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 882,
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 870,
       "score": 70,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -314,7 +314,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 882 stars hoje",
+          "label": "GitHub Trending · 870 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -351,13 +351,13 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 61236,
-      "forks": 4737,
-      "issues": 327,
+      "stars": 61304,
+      "forks": 4740,
+      "issues": 330,
       "language": "Go",
       "pushedAt": "2026-12-25T15:47:01Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 455,
+      "pushedLabel": "push há 11h",
+      "trendingStarsToday": 469,
       "score": 69,
       "social": [
         {
@@ -388,7 +388,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 455 stars hoje",
+          "label": "GitHub Trending · 469 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -425,7 +425,7 @@
       "title": "mlflow",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 95 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 69 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "broll": [
         "GitHub Trending",
@@ -434,14 +434,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30278,
-      "forks": 6844,
-      "issues": 1309,
+      "stars": 30336,
+      "forks": 6846,
+      "issues": 1300,
       "language": "Python",
-      "pushedAt": "2026-12-25T20:57:01Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 95,
-      "score": 58,
+      "pushedAt": "2026-12-26T02:26:07Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 69,
+      "score": 56,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -451,7 +451,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 95 stars hoje",
+          "label": "GitHub Trending · 69 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -486,12 +486,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123628,
-      "forks": 11258,
-      "issues": 265,
+      "stars": 123663,
+      "forks": 11265,
+      "issues": 266,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 1d",
+      "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -563,11 +563,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31685,
-      "forks": 3131,
-      "issues": 684,
+      "forks": 3133,
+      "issues": 687,
       "language": "TypeScript",
-      "pushedAt": "2026-12-25T14:07:31Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-26T02:09:44Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -602,7 +602,7 @@
       "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
       "url": "https://news.ycombinator.com/item?id=51048980",
       "relatedUrl": "https://github.com/kalaksi/lightkeeper/",
-      "points": 5,
+      "points": 6,
       "comments": 2,
       "publishedAt": "2026-12-25T12:50:20Z",
       "source": "Hacker News official API"
@@ -611,9 +611,18 @@
       "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
       "url": "https://news.ycombinator.com/item?id=51048403",
       "relatedUrl": "https://pydantic.dev/articles/trustworthy-agent-primitives",
-      "points": 8,
+      "points": 10,
       "comments": 0,
       "publishedAt": "2026-12-25T11:26:48Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://news.ycombinator.com/item?id=51054102",
+      "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "points": 6,
+      "comments": 1,
+      "publishedAt": "2026-12-25T21:23:34Z",
       "source": "Hacker News official API"
     },
     {
@@ -623,15 +632,6 @@
       "points": 2,
       "comments": 3,
       "publishedAt": "2026-12-25T01:07:37Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://news.ycombinator.com/item?id=51051770",
-      "relatedUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "points": 4,
-      "comments": 1,
-      "publishedAt": "2026-12-25T17:38:08Z",
       "source": "Hacker News official API"
     },
     {
@@ -656,51 +656,51 @@
   "trending": [
     {
       "repo": "Thysrael/Horizon",
-      "starsToday": 1026
+      "starsToday": 950
     },
     {
       "repo": "ccch1mneyyy/dsh-Go",
-      "starsToday": 2386
+      "starsToday": 2375
     },
     {
       "repo": "google-gemini/demolab",
-      "starsToday": 882
+      "starsToday": 870
     },
     {
       "repo": "alibaba/open-code-review",
-      "starsToday": 455
+      "starsToday": 469
     },
     {
       "repo": "mlflow/mlflow",
-      "starsToday": 95
+      "starsToday": 69
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "starsToday": 1963
+      "starsToday": 1962
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
-      "starsToday": 1522
+      "starsToday": 1504
     },
     {
       "repo": "Gamer92000/echo-dot-assist",
-      "starsToday": 293
-    },
-    {
-      "repo": "ccch1mneyyy/dsh-TUI",
-      "starsToday": 55
-    },
-    {
-      "repo": "pydantic/monty",
       "starsToday": 281
     },
     {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "starsToday": 83
+    },
+    {
+      "repo": "pydantic/monty",
+      "starsToday": 294
+    },
+    {
       "repo": "armanlife/arman-vpn-client",
-      "starsToday": 396
+      "starsToday": 340
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 301
+      "starsToday": 354
     }
   ],
   "monitored": [
@@ -717,12 +717,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123628,
-      "forks": 11258,
-      "issues": 265,
+      "stars": 123663,
+      "forks": 11265,
+      "issues": 266,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 1d",
+      "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
       "score": 42,
       "social": [
@@ -794,11 +794,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31685,
-      "forks": 3131,
-      "issues": 684,
+      "forks": 3133,
+      "issues": 687,
       "language": "TypeScript",
-      "pushedAt": "2026-12-25T14:07:31Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2026-12-26T02:09:44Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
