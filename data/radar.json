@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:51:15.911Z",
-  "generatedLabel": "25 de dez. de 2026 · 23:51",
+  "generatedAt": "2026-12-26T16:41:31.716Z",
+  "generatedLabel": "26 de dez. de 2026 · 13:41",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -76,7 +76,7 @@
       "title": "ui-ux-pro-max-skill",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "broll": [
         "GitHub Trending",
@@ -85,14 +85,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 171876,
-      "forks": 17876,
-      "issues": 182,
+      "stars": 172620,
+      "forks": 17926,
+      "issues": 204,
       "language": "Python",
-      "pushedAt": "2026-12-26T01:07:16Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 1962,
-      "score": 79,
+      "pushedAt": "2026-12-26T16:07:47Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 1280,
+      "score": 78,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -102,7 +102,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 2 mil stars hoje",
+          "label": "GitHub Trending · 1,3 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -125,53 +125,53 @@
       "rank": 1
     },
     {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "title": "dsh-Go",
+      "repo": "Thysrael/Horizon",
+      "title": "Horizon",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2,4 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": 77862,
-      "forks": 3232,
-      "issues": 2150,
-      "language": "Dart",
-      "pushedAt": "2026-12-24T19:10:15Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 2375,
-      "score": 78,
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars": 19178,
+      "forks": 2677,
+      "issues": 8,
+      "language": "Python",
+      "pushedAt": "2026-12-26T14:56:52Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 1295,
+      "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/Thysrael/Horizon",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 2,4 mil stars hoje",
+          "label": "GitHub Trending · 1,3 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=ccch1mneyyy%20dsh-Go%20AI",
+          "url": "https://www.youtube.com/results?search_query=Thysrael%20Horizon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=dsh-Go%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Horizon%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=dsh-Go%20AI",
+          "url": "https://www.tiktok.com/search?q=Horizon%20AI",
           "kind": "busca"
         }
       ],
@@ -182,7 +182,7 @@
       "title": "reverse-api-engineer",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,5 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1,4 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "broll": [
         "GitHub Trending",
@@ -191,14 +191,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 11647,
-      "forks": 1073,
-      "issues": 13,
+      "stars": 12456,
+      "forks": 1148,
+      "issues": 11,
       "language": "Python",
-      "pushedAt": "2026-12-25T23:09:28Z",
-      "pushedLabel": "push há 4h",
-      "trendingStarsToday": 1504,
-      "score": 74,
+      "pushedAt": "2026-12-26T16:30:38Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 1377,
+      "score": 73,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -208,7 +208,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,5 mil stars hoje",
+          "label": "GitHub Trending · 1,4 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -231,110 +231,57 @@
       "rank": 3
     },
     {
-      "repo": "Thysrael/Horizon",
-      "title": "Horizon",
+      "repo": "thesysdev/openui",
+      "title": "openui",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 950 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "hook": "Este repositório ganhou 910 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "The Open Standard for Generative UI",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/Thysrael/Horizon",
-      "stars": 18234,
-      "forks": 2575,
-      "issues": 13,
-      "language": "Python",
-      "pushedAt": "2026-12-25T23:24:58Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 950,
+      "url": "https://github.com/thesysdev/openui",
+      "stars": 26555,
+      "forks": 1742,
+      "issues": 319,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-25T11:21:53Z",
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 910,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/Thysrael/Horizon",
+          "url": "https://github.com/thesysdev/openui",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 950 stars hoje",
+          "label": "GitHub Trending · 910 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=Thysrael%20Horizon%20AI",
+          "url": "https://www.youtube.com/results?search_query=thesysdev%20openui%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Horizon%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=openui%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Horizon%20AI",
+          "url": "https://www.tiktok.com/search?q=openui%20AI",
           "kind": "busca"
         }
       ],
       "rank": 4
-    },
-    {
-      "repo": "google-gemini/demolab",
-      "title": "demolab",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 870 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/google-gemini/demolab",
-      "stars": 10244,
-      "forks": 637,
-      "issues": 11,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-24T15:00:21Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 870,
-      "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/google-gemini/demolab",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 870 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=google-gemini%20demolab%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=demolab%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=demolab%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
     },
     {
       "repo": "alibaba/open-code-review",
@@ -351,13 +298,13 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 61304,
-      "forks": 4740,
-      "issues": 330,
+      "stars": 61698,
+      "forks": 4779,
+      "issues": 350,
       "language": "Go",
       "pushedAt": "2026-12-25T15:47:01Z",
-      "pushedLabel": "push há 11h",
-      "trendingStarsToday": 469,
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 437,
       "score": 69,
       "social": [
         {
@@ -388,7 +335,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 469 stars hoje",
+          "label": "GitHub Trending · 437 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -418,60 +365,160 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 5
     },
     {
-      "repo": "mlflow/mlflow",
-      "title": "mlflow",
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "agent-sprite-forge",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 69 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 519 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/mlflow/mlflow",
-      "stars": 30336,
-      "forks": 6846,
-      "issues": 1300,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 7846,
+      "forks": 754,
+      "issues": 18,
       "language": "Python",
-      "pushedAt": "2026-12-26T02:26:07Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 69,
-      "score": 56,
+      "pushedAt": "2026-12-26T01:12:57Z",
+      "pushedLabel": "push há 15h",
+      "trendingStarsToday": 519,
+      "score": 66,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/mlflow/mlflow",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 69 stars hoje",
+          "label": "GitHub Trending · 519 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=mlflow%20mlflow%20AI",
+          "url": "https://www.youtube.com/results?search_query=0x0funky%20agent-sprite-forge%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=mlflow%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=agent-sprite-forge%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=mlflow%20AI",
+          "url": "https://www.tiktok.com/search?q=agent-sprite-forge%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "repo": "anthropics/claude-code-action",
+      "title": "claude-code-action",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 251 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Tendência técnica recente que precisa de validação editorial.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/anthropics/claude-code-action",
+      "stars": 10920,
+      "forks": 2414,
+      "issues": 1031,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-24T04:04:43Z",
+      "pushedLabel": "push há 3d",
+      "trendingStarsToday": 251,
+      "score": 55,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 251 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=anthropics%20claude-code-action%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=claude-code-action%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=claude-code-action%20AI",
           "kind": "busca"
         }
       ],
       "rank": 7
+    },
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31692,
+      "forks": 3139,
+      "issues": 673,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-26T14:06:22Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 8
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -486,14 +533,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123663,
-      "forks": 11265,
-      "issues": 266,
+      "stars": 124707,
+      "forks": 11336,
+      "issues": 271,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
-      "score": 42,
+      "score": 35,
       "social": [
         {
           "platform": "Reddit",
@@ -547,63 +594,34 @@
           "kind": "busca"
         }
       ],
-      "rank": 8
-    },
-    {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31685,
-      "forks": 3133,
-      "issues": 687,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-26T02:09:44Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        }
-      ],
       "rank": 9
     }
   ],
   "news": [
     {
+      "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+      "url": "https://news.ycombinator.com/item?id=51058737",
+      "relatedUrl": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+      "points": 3,
+      "comments": 5,
+      "publishedAt": "2026-12-26T08:13:05Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "url": "https://news.ycombinator.com/item?id=51059630",
+      "relatedUrl": "https://gigbot.work",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-26T10:43:34Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
       "url": "https://news.ycombinator.com/item?id=51048980",
       "relatedUrl": "https://github.com/kalaksi/lightkeeper/",
-      "points": 6,
-      "comments": 2,
+      "points": 7,
+      "comments": 4,
       "publishedAt": "2026-12-25T12:50:20Z",
       "source": "Hacker News official API"
     },
@@ -611,8 +629,8 @@
       "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
       "url": "https://news.ycombinator.com/item?id=51048403",
       "relatedUrl": "https://pydantic.dev/articles/trustworthy-agent-primitives",
-      "points": 10,
-      "comments": 0,
+      "points": 11,
+      "comments": 1,
       "publishedAt": "2026-12-25T11:26:48Z",
       "source": "Hacker News official API"
     },
@@ -620,7 +638,7 @@
       "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
       "url": "https://news.ycombinator.com/item?id=51054102",
       "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "points": 6,
+      "points": 8,
       "comments": 1,
       "publishedAt": "2026-12-25T21:23:34Z",
       "source": "Hacker News official API"
@@ -633,77 +651,106 @@
       "comments": 3,
       "publishedAt": "2026-12-25T01:07:37Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
-      "url": "https://news.ycombinator.com/item?id=51034492",
-      "relatedUrl": "https://twitter.com/sama/status/2135841878721589325",
-      "points": 9,
-      "comments": 4,
-      "publishedAt": "2026-12-24T07:28:50Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "AI agents paid wrong invoices, then told us the prices matched",
-      "url": "https://news.ycombinator.com/item?id=51032534",
-      "relatedUrl": "https://github.com/duelpointai/duelpoint-bench",
-      "points": 4,
-      "comments": 4,
-      "publishedAt": "2026-12-24T03:02:57Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "Thysrael/Horizon",
-      "starsToday": 950
+      "starsToday": 1295
     },
     {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "starsToday": 2375
-    },
-    {
-      "repo": "google-gemini/demolab",
-      "starsToday": 870
-    },
-    {
-      "repo": "alibaba/open-code-review",
-      "starsToday": 469
-    },
-    {
-      "repo": "mlflow/mlflow",
-      "starsToday": 69
+      "repo": "0x0funky/agent-sprite-forge",
+      "starsToday": 519
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "starsToday": 1962
+      "starsToday": 1280
+    },
+    {
+      "repo": "google/or-tools",
+      "starsToday": 247
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
-      "starsToday": 1504
+      "starsToday": 1377
     },
     {
-      "repo": "Gamer92000/echo-dot-assist",
-      "starsToday": 281
-    },
-    {
-      "repo": "ccch1mneyyy/dsh-TUI",
-      "starsToday": 83
-    },
-    {
-      "repo": "pydantic/monty",
-      "starsToday": 294
-    },
-    {
-      "repo": "armanlife/arman-vpn-client",
-      "starsToday": 340
+      "repo": "anthropics/claude-code-action",
+      "starsToday": 251
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 354
+      "starsToday": 910
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "starsToday": 437
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "starsToday": 736
+    },
+    {
+      "repo": "future-agi/future-agi",
+      "starsToday": 698
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "starsToday": 214
+    },
+    {
+      "repo": "meta/astryx",
+      "starsToday": 230
     }
   ],
   "monitored": [
+    {
+      "repo": "TencentCloud/TencentDB-Agent-Memory",
+      "type": "Memória de agentes",
+      "status": "Usar como comparação",
+      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
+      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
+      "broll": [
+        "README",
+        "arquitetura de memória",
+        "code graph"
+      ],
+      "title": "TencentDB-Agent-Memory",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31692,
+      "forks": 3139,
+      "issues": 673,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-26T14:06:22Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": null,
+      "score": 40,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+          "kind": "oficial"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 8
+    },
     {
       "repo": "Panniantong/Agent-Reach",
       "type": "Repo monitorado",
@@ -717,14 +764,14 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 123663,
-      "forks": 11265,
-      "issues": 266,
+      "stars": 124707,
+      "forks": 11336,
+      "issues": 271,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 2d",
       "trendingStarsToday": null,
-      "score": 42,
+      "score": 35,
       "social": [
         {
           "platform": "Reddit",
@@ -775,53 +822,6 @@
         {
           "label": "Buscar TikTok",
           "url": "https://www.tiktok.com/search?q=Agent-Reach%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 8
-    },
-    {
-      "repo": "TencentCloud/TencentDB-Agent-Memory",
-      "type": "Memória de agentes",
-      "status": "Usar como comparação",
-      "hook": "O próximo salto dos agentes não é pensar mais. É lembrar melhor.",
-      "thesis": "Memória compartilhada é a camada que torna agentes úteis por mais tempo.",
-      "broll": [
-        "README",
-        "arquitetura de memória",
-        "code graph"
-      ],
-      "title": "TencentDB-Agent-Memory",
-      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31685,
-      "forks": 3133,
-      "issues": 687,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-26T02:09:44Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": null,
-      "score": 40,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-          "kind": "oficial"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=TencentCloud%20TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=TencentDB-Agent-Memory%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=TencentDB-Agent-Memory%20AI",
           "kind": "busca"
         }
       ],
