@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:41:31.716Z",
-  "generatedLabel": "26 de dez. de 2026 · 13:41",
+  "generatedAt": "2026-12-26T20:38:00.679Z",
+  "generatedLabel": "26 de dez. de 2026 · 17:37",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 172620,
-      "forks": 17926,
-      "issues": 204,
+      "stars": 172831,
+      "forks": 17939,
+      "issues": 205,
       "language": "Python",
       "pushedAt": "2026-12-26T16:07:47Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 1280,
       "score": 78,
       "social": [],
@@ -125,6 +125,59 @@
       "rank": 1
     },
     {
+      "repo": "kalil0321/reverse-api-engineer",
+      "title": "reverse-api-engineer",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,4 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 12689,
+      "forks": 1168,
+      "issues": 13,
+      "language": "Python",
+      "pushedAt": "2026-12-26T18:40:32Z",
+      "pushedLabel": "push há 2h",
+      "trendingStarsToday": 1377,
+      "score": 74,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 1,4 mil stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=kalil0321%20reverse-api-engineer%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=reverse-api-engineer%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=reverse-api-engineer%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 2
+    },
+    {
       "repo": "Thysrael/Horizon",
       "title": "Horizon",
       "type": "Novo no GitHub Trending",
@@ -138,12 +191,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 19178,
-      "forks": 2677,
-      "issues": 8,
+      "stars": 19431,
+      "forks": 2695,
+      "issues": 30,
       "language": "Python",
       "pushedAt": "2026-12-26T14:56:52Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 1295,
       "score": 74,
       "social": [],
@@ -175,59 +228,6 @@
           "kind": "busca"
         }
       ],
-      "rank": 2
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "title": "reverse-api-engineer",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,4 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 12456,
-      "forks": 1148,
-      "issues": 11,
-      "language": "Python",
-      "pushedAt": "2026-12-26T16:30:38Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 1377,
-      "score": 73,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,4 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=kalil0321%20reverse-api-engineer%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=reverse-api-engineer%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=reverse-api-engineer%20AI",
-          "kind": "busca"
-        }
-      ],
       "rank": 3
     },
     {
@@ -244,12 +244,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 26555,
-      "forks": 1742,
-      "issues": 319,
+      "stars": 26691,
+      "forks": 1743,
+      "issues": 322,
       "language": "TypeScript",
-      "pushedAt": "2026-12-25T11:21:53Z",
-      "pushedLabel": "push há 1d",
+      "pushedAt": "2026-12-26T17:32:56Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": 910,
       "score": 72,
       "social": [],
@@ -298,8 +298,8 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 61698,
-      "forks": 4779,
+      "stars": 61826,
+      "forks": 4791,
       "issues": 350,
       "language": "Go",
       "pushedAt": "2026-12-25T15:47:01Z",
@@ -381,12 +381,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 7846,
-      "forks": 754,
+      "stars": 7949,
+      "forks": 760,
       "issues": 18,
       "language": "Python",
       "pushedAt": "2026-12-26T01:12:57Z",
-      "pushedLabel": "push há 15h",
+      "pushedLabel": "push há 19h",
       "trendingStarsToday": 519,
       "score": 66,
       "social": [],
@@ -434,8 +434,8 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/anthropics/claude-code-action",
-      "stars": 10920,
-      "forks": 2414,
+      "stars": 10968,
+      "forks": 2418,
       "issues": 1031,
       "language": "TypeScript",
       "pushedAt": "2026-12-24T04:04:43Z",
@@ -486,12 +486,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31692,
+      "stars": 31694,
       "forks": 3139,
-      "issues": 673,
+      "issues": 672,
       "language": "TypeScript",
       "pushedAt": "2026-12-26T14:06:22Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -533,9 +533,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 124707,
-      "forks": 11336,
-      "issues": 271,
+      "stars": 124991,
+      "forks": 11350,
+      "issues": 272,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 2d",
@@ -638,7 +638,7 @@
       "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
       "url": "https://news.ycombinator.com/item?id=51054102",
       "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "points": 8,
+      "points": 9,
       "comments": 1,
       "publishedAt": "2026-12-25T21:23:34Z",
       "source": "Hacker News official API"
@@ -717,12 +717,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31692,
+      "stars": 31694,
       "forks": 3139,
-      "issues": 673,
+      "issues": 672,
       "language": "TypeScript",
       "pushedAt": "2026-12-26T14:06:22Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -764,9 +764,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 124707,
-      "forks": 11336,
-      "issues": 271,
+      "stars": 124991,
+      "forks": 11350,
+      "issues": 272,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 2d",
