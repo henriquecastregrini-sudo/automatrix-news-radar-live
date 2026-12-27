@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T17:08:35.700Z",
-  "generatedLabel": "27 de dez. de 2026 · 14:08",
+  "generatedAt": "2026-12-27T21:14:18.966Z",
+  "generatedLabel": "27 de dez. de 2026 · 18:14",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,12 +85,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 20693,
-      "forks": 2809,
-      "issues": 15,
+      "stars": 20900,
+      "forks": 2823,
+      "issues": 17,
       "language": "Python",
       "pushedAt": "2026-12-27T16:09:11Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 1578,
       "score": 75,
       "social": [],
@@ -138,12 +138,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 86959,
-      "forks": 7096,
-      "issues": 12,
+      "stars": 87065,
+      "forks": 7100,
+      "issues": 15,
       "language": "Python",
-      "pushedAt": "2026-12-27T15:19:14Z",
-      "pushedLabel": "push há 2h",
+      "pushedAt": "2026-12-27T18:19:39Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": 962,
       "score": 75,
       "social": [],
@@ -190,9 +190,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 126272,
-      "forks": 11435,
-      "issues": 291,
+      "stars": 126490,
+      "forks": 11455,
+      "issues": 293,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 3d",
@@ -272,12 +272,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 8747,
-      "forks": 815,
+      "stars": 8853,
+      "forks": 816,
       "issues": 25,
       "language": "Python",
       "pushedAt": "2026-12-27T16:57:19Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 770,
       "score": 69,
       "social": [],
@@ -312,59 +312,6 @@
       "rank": 4
     },
     {
-      "repo": "HeyPuter/everything",
-      "title": "everything",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,5 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/HeyPuter/everything",
-      "stars": 13763,
-      "forks": 1434,
-      "issues": 90,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-18T00:54:12Z",
-      "pushedLabel": "push há 10d",
-      "trendingStarsToday": 1465,
-      "score": 67,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/HeyPuter/everything",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,5 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=HeyPuter%20everything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=everything%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=everything%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 5
-    },
-    {
       "repo": "sergebulaev/linkedin-skills",
       "title": "linkedin-skills",
       "type": "Novo no GitHub Trending",
@@ -378,8 +325,8 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": 7805,
-      "forks": 1139,
+      "stars": 7935,
+      "forks": 1149,
       "issues": 26,
       "language": "Python",
       "pushedAt": "2026-12-23T18:12:59Z",
@@ -415,7 +362,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "repo": "google-gemini/demolab",
@@ -431,8 +378,8 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/demolab",
-      "stars": 11152,
-      "forks": 688,
+      "stars": 11235,
+      "forks": 692,
       "issues": 13,
       "language": "JavaScript",
       "pushedAt": "2026-12-24T15:00:21Z",
@@ -468,6 +415,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 6
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "title": "Moltskin-Browser",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 227 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "stars": 1083,
+      "forks": 222,
+      "issues": 21,
+      "language": "Python",
+      "pushedAt": "2026-12-27T14:59:04Z",
+      "pushedLabel": "push há 6h",
+      "trendingStarsToday": 227,
+      "score": 58,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 227 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=yushui2022%20Moltskin-Browser%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=Moltskin-Browser%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=Moltskin-Browser%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 7
     },
     {
@@ -483,12 +483,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31701,
+      "stars": 31702,
       "forks": 3143,
       "issues": 685,
       "language": "TypeScript",
       "pushedAt": "2026-12-27T14:06:15Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -520,6 +520,24 @@
   ],
   "news": [
     {
+      "title": "Show HN: Free your agent out of its sandbox CTF",
+      "url": "https://news.ycombinator.com/item?id=51075714",
+      "relatedUrl": "https://escape.tenetsecurity.ai/",
+      "points": 1,
+      "comments": 3,
+      "publishedAt": "2026-12-27T16:51:07Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
+      "url": "https://news.ycombinator.com/item?id=51073855",
+      "relatedUrl": "https://open-3d-london.maxharrison.me",
+      "points": 6,
+      "comments": 0,
+      "publishedAt": "2026-12-27T13:57:07Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "AI Coding Agent for Building Ambitious Software with No Limits",
       "url": "https://news.ycombinator.com/item?id=51072020",
       "relatedUrl": "https://joinandika.com",
@@ -547,30 +565,12 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
-      "url": "https://news.ycombinator.com/item?id=51067065",
-      "relatedUrl": "https://github.com/addisonhuddy/kite",
-      "points": 5,
-      "comments": 0,
-      "publishedAt": "2026-12-26T21:42:43Z",
-      "source": "Hacker News official API"
-    },
-    {
       "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
       "url": "https://news.ycombinator.com/item?id=51054102",
       "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
       "points": 11,
       "comments": 1,
       "publishedAt": "2026-12-25T21:23:34Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://news.ycombinator.com/item?id=51051770",
-      "relatedUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "points": 4,
-      "comments": 1,
-      "publishedAt": "2026-12-25T17:38:08Z",
       "source": "Hacker News official API"
     }
   ],
@@ -608,16 +608,20 @@
       "starsToday": 249
     },
     {
+      "repo": "yushui2022/Moltskin-Browser",
+      "starsToday": 227
+    },
+    {
       "repo": "HeyPuter/everything",
       "starsToday": 1465
     },
     {
-      "repo": "lusor-ai/lusor",
-      "starsToday": 46
+      "repo": "agegr/pi-web",
+      "starsToday": 196
     },
     {
-      "repo": "NVIDIA/warp",
-      "starsToday": 208
+      "repo": "lusor-ai/lusor",
+      "starsToday": 46
     }
   ],
   "monitored": [
@@ -634,9 +638,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 126272,
-      "forks": 11435,
-      "issues": 291,
+      "stars": 126490,
+      "forks": 11455,
+      "issues": 293,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
       "pushedLabel": "push há 3d",
@@ -715,12 +719,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31701,
+      "stars": 31702,
       "forks": 3143,
       "issues": 685,
       "language": "TypeScript",
       "pushedAt": "2026-12-27T14:06:15Z",
-      "pushedLabel": "push há 3h",
+      "pushedLabel": "push há 7h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
