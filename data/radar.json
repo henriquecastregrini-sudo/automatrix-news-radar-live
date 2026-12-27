@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:38:00.679Z",
-  "generatedLabel": "26 de dez. de 2026 · 17:37",
+  "generatedAt": "2026-12-27T02:23:14.919Z",
+  "generatedLabel": "26 de dez. de 2026 · 23:23",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 172831,
-      "forks": 17939,
-      "issues": 205,
+      "stars": 173060,
+      "forks": 17956,
+      "issues": 206,
       "language": "Python",
       "pushedAt": "2026-12-26T16:07:47Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 1280,
+      "pushedLabel": "push há 10h",
+      "trendingStarsToday": 1299,
       "score": 78,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 12689,
-      "forks": 1168,
-      "issues": 13,
+      "stars": 12989,
+      "forks": 1192,
+      "issues": 16,
       "language": "Python",
-      "pushedAt": "2026-12-26T18:40:32Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 1377,
+      "pushedAt": "2026-12-26T21:10:08Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 1380,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -191,13 +191,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 19431,
-      "forks": 2695,
-      "issues": 30,
+      "stars": 19697,
+      "forks": 2716,
+      "issues": 25,
       "language": "Python",
-      "pushedAt": "2026-12-26T14:56:52Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 1295,
+      "pushedAt": "2026-12-27T01:52:40Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 1276,
       "score": 74,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -235,7 +235,7 @@
       "title": "openui",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 910 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 938 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "The Open Standard for Generative UI",
       "broll": [
         "GitHub Trending",
@@ -244,13 +244,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thesysdev/openui",
-      "stars": 26691,
-      "forks": 1743,
-      "issues": 322,
+      "stars": 26864,
+      "forks": 1751,
+      "issues": 326,
       "language": "TypeScript",
       "pushedAt": "2026-12-26T17:32:56Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 910,
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": 938,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -261,7 +261,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 910 stars hoje",
+          "label": "GitHub Trending · 938 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -298,13 +298,13 @@
         "diff com falhas encontradas"
       ],
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 61826,
-      "forks": 4791,
-      "issues": 350,
+      "stars": 61930,
+      "forks": 4797,
+      "issues": 355,
       "language": "Go",
       "pushedAt": "2026-12-25T15:47:01Z",
       "pushedLabel": "push há 1d",
-      "trendingStarsToday": 437,
+      "trendingStarsToday": 433,
       "score": 69,
       "social": [
         {
@@ -335,7 +335,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 437 stars hoje",
+          "label": "GitHub Trending · 433 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -372,7 +372,7 @@
       "title": "agent-sprite-forge",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 519 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 512 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "broll": [
         "GitHub Trending",
@@ -381,13 +381,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 7949,
-      "forks": 760,
+      "stars": 8086,
+      "forks": 772,
       "issues": 18,
       "language": "Python",
       "pushedAt": "2026-12-26T01:12:57Z",
-      "pushedLabel": "push há 19h",
-      "trendingStarsToday": 519,
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 512,
       "score": 66,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -398,7 +398,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 519 stars hoje",
+          "label": "GitHub Trending · 512 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -425,7 +425,7 @@
       "title": "claude-code-action",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 251 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 253 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Tendência técnica recente que precisa de validação editorial.",
       "broll": [
         "GitHub Trending",
@@ -434,13 +434,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/anthropics/claude-code-action",
-      "stars": 10968,
-      "forks": 2418,
+      "stars": 11038,
+      "forks": 2422,
       "issues": 1031,
       "language": "TypeScript",
       "pushedAt": "2026-12-24T04:04:43Z",
       "pushedLabel": "push há 3d",
-      "trendingStarsToday": 251,
+      "trendingStarsToday": 253,
       "score": 55,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -451,7 +451,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 251 stars hoje",
+          "label": "GitHub Trending · 253 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -488,10 +488,10 @@
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31694,
       "forks": 3139,
-      "issues": 672,
+      "issues": 676,
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T14:06:22Z",
-      "pushedLabel": "push há 7h",
+      "pushedAt": "2026-12-27T02:10:26Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -533,12 +533,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 124991,
-      "forks": 11350,
-      "issues": 272,
+      "stars": 125243,
+      "forks": 11366,
+      "issues": 274,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 2d",
+      "pushedLabel": "push há 3d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
@@ -603,7 +603,7 @@
       "url": "https://news.ycombinator.com/item?id=51058737",
       "relatedUrl": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
       "points": 3,
-      "comments": 5,
+      "comments": 6,
       "publishedAt": "2026-12-26T08:13:05Z",
       "source": "Hacker News official API"
     },
@@ -626,6 +626,15 @@
       "source": "Hacker News official API"
     },
     {
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://news.ycombinator.com/item?id=51054102",
+      "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "points": 11,
+      "comments": 1,
+      "publishedAt": "2026-12-25T21:23:34Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
       "url": "https://news.ycombinator.com/item?id=51048403",
       "relatedUrl": "https://pydantic.dev/articles/trustworthy-agent-primitives",
@@ -635,72 +644,63 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "url": "https://news.ycombinator.com/item?id=51054102",
-      "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "points": 9,
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://news.ycombinator.com/item?id=51051770",
+      "relatedUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "points": 4,
       "comments": 1,
-      "publishedAt": "2026-12-25T21:23:34Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
-      "url": "https://news.ycombinator.com/item?id=51044950",
-      "relatedUrl": "https://eim1verse.com/#raft",
-      "points": 2,
-      "comments": 3,
-      "publishedAt": "2026-12-25T01:07:37Z",
+      "publishedAt": "2026-12-25T17:38:08Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "Thysrael/Horizon",
-      "starsToday": 1295
+      "starsToday": 1276
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
-      "starsToday": 519
+      "starsToday": 512
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "starsToday": 1280
+      "starsToday": 1299
     },
     {
       "repo": "google/or-tools",
-      "starsToday": 247
+      "starsToday": 207
     },
     {
       "repo": "kalil0321/reverse-api-engineer",
-      "starsToday": 1377
+      "starsToday": 1380
     },
     {
       "repo": "anthropics/claude-code-action",
-      "starsToday": 251
+      "starsToday": 253
     },
     {
       "repo": "thesysdev/openui",
-      "starsToday": 910
+      "starsToday": 938
     },
     {
       "repo": "alibaba/open-code-review",
-      "starsToday": 437
+      "starsToday": 433
     },
     {
       "repo": "google-gemini/demolab",
-      "starsToday": 736
+      "starsToday": 740
     },
     {
       "repo": "future-agi/future-agi",
-      "starsToday": 698
+      "starsToday": 906
     },
     {
       "repo": "sergebulaev/linkedin-skills",
-      "starsToday": 214
+      "starsToday": 71
     },
     {
       "repo": "meta/astryx",
-      "starsToday": 230
+      "starsToday": 183
     }
   ],
   "monitored": [
@@ -719,10 +719,10 @@
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31694,
       "forks": 3139,
-      "issues": 672,
+      "issues": 676,
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T14:06:22Z",
-      "pushedLabel": "push há 7h",
+      "pushedAt": "2026-12-27T02:10:26Z",
+      "pushedLabel": "push há 0h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -764,12 +764,12 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 124991,
-      "forks": 11350,
-      "issues": 272,
+      "stars": 125243,
+      "forks": 11366,
+      "issues": 274,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 2d",
+      "pushedLabel": "push há 3d",
       "trendingStarsToday": null,
       "score": 35,
       "social": [
