@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:14:18.966Z",
-  "generatedLabel": "27 de dez. de 2026 · 18:14",
+  "generatedAt": "2026-12-28T02:44:43.625Z",
+  "generatedLabel": "27 de dez. de 2026 · 23:44",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 20900,
-      "forks": 2823,
-      "issues": 17,
+      "stars": 21261,
+      "forks": 2850,
+      "issues": 19,
       "language": "Python",
-      "pushedAt": "2026-12-27T16:09:11Z",
-      "pushedLabel": "push há 5h",
-      "trendingStarsToday": 1578,
+      "pushedAt": "2026-12-28T02:41:47Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 1579,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -129,7 +129,7 @@
       "title": "MinerU",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 962 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 963 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "broll": [
         "GitHub Trending",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 87065,
-      "forks": 7100,
-      "issues": 15,
+      "stars": 87311,
+      "forks": 7115,
+      "issues": 32,
       "language": "Python",
-      "pushedAt": "2026-12-27T18:19:39Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 962,
+      "pushedAt": "2026-12-28T01:27:24Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 963,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -155,7 +155,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 962 stars hoje",
+          "label": "GitHub Trending · 963 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -190,13 +190,13 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 126490,
-      "forks": 11455,
+      "stars": 126962,
+      "forks": 11488,
       "issues": 293,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 3d",
-      "trendingStarsToday": 1925,
+      "pushedLabel": "push há 4d",
+      "trendingStarsToday": 1913,
       "score": 71,
       "social": [
         {
@@ -272,12 +272,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 8853,
-      "forks": 816,
+      "stars": 9203,
+      "forks": 829,
       "issues": 25,
       "language": "Python",
       "pushedAt": "2026-12-27T16:57:19Z",
-      "pushedLabel": "push há 4h",
+      "pushedLabel": "push há 10h",
       "trendingStarsToday": 770,
       "score": 69,
       "social": [],
@@ -316,7 +316,7 @@
       "title": "linkedin-skills",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 679 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 675 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "broll": [
         "GitHub Trending",
@@ -325,13 +325,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": 7935,
-      "forks": 1149,
+      "stars": 8149,
+      "forks": 1159,
       "issues": 26,
       "language": "Python",
       "pushedAt": "2026-12-23T18:12:59Z",
       "pushedLabel": "push há 4d",
-      "trendingStarsToday": 679,
+      "trendingStarsToday": 675,
       "score": 61,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -342,7 +342,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 679 stars hoje",
+          "label": "GitHub Trending · 675 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -369,7 +369,7 @@
       "title": "demolab",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 505 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 504 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "broll": [
         "GitHub Trending",
@@ -378,13 +378,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/google-gemini/demolab",
-      "stars": 11235,
-      "forks": 692,
+      "stars": 11360,
+      "forks": 701,
       "issues": 13,
       "language": "JavaScript",
       "pushedAt": "2026-12-24T15:00:21Z",
-      "pushedLabel": "push há 3d",
-      "trendingStarsToday": 505,
+      "pushedLabel": "push há 4d",
+      "trendingStarsToday": 504,
       "score": 60,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -395,7 +395,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 505 stars hoje",
+          "label": "GitHub Trending · 504 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -431,12 +431,12 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "stars": 1083,
-      "forks": 222,
+      "stars": 1242,
+      "forks": 238,
       "issues": 21,
       "language": "Python",
       "pushedAt": "2026-12-27T14:59:04Z",
-      "pushedLabel": "push há 6h",
+      "pushedLabel": "push há 12h",
       "trendingStarsToday": 227,
       "score": 58,
       "social": [],
@@ -483,12 +483,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31702,
-      "forks": 3143,
-      "issues": 685,
+      "stars": 31706,
+      "forks": 3145,
+      "issues": 693,
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T14:06:15Z",
-      "pushedLabel": "push há 7h",
+      "pushedAt": "2026-12-28T02:11:12Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -524,7 +524,7 @@
       "url": "https://news.ycombinator.com/item?id=51075714",
       "relatedUrl": "https://escape.tenetsecurity.ai/",
       "points": 1,
-      "comments": 3,
+      "comments": 4,
       "publishedAt": "2026-12-27T16:51:07Z",
       "source": "Hacker News official API"
     },
@@ -532,7 +532,7 @@
       "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
       "url": "https://news.ycombinator.com/item?id=51073855",
       "relatedUrl": "https://open-3d-london.maxharrison.me",
-      "points": 6,
+      "points": 8,
       "comments": 0,
       "publishedAt": "2026-12-27T13:57:07Z",
       "source": "Hacker News official API"
@@ -565,19 +565,19 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "url": "https://news.ycombinator.com/item?id=51054102",
-      "relatedUrl": "https://apps.apple.com/at/app/atlas-library/id6849308820",
-      "points": 11,
-      "comments": 1,
-      "publishedAt": "2026-12-25T21:23:34Z",
+      "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+      "url": "https://news.ycombinator.com/item?id=51067065",
+      "relatedUrl": "https://github.com/addisonhuddy/kite",
+      "points": 5,
+      "comments": 0,
+      "publishedAt": "2026-12-26T21:42:43Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "Thysrael/Horizon",
-      "starsToday": 1578
+      "starsToday": 1579
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
@@ -585,27 +585,27 @@
     },
     {
       "repo": "Panniantong/Agent-Reach",
-      "starsToday": 1925
+      "starsToday": 1913
     },
     {
       "repo": "sergebulaev/linkedin-skills",
-      "starsToday": 679
+      "starsToday": 675
     },
     {
       "repo": "google/or-tools",
-      "starsToday": 645
+      "starsToday": 649
     },
     {
       "repo": "opendatalab/MinerU",
-      "starsToday": 962
+      "starsToday": 963
     },
     {
       "repo": "google-gemini/demolab",
-      "starsToday": 505
+      "starsToday": 504
     },
     {
       "repo": "openai/whisper",
-      "starsToday": 249
+      "starsToday": 204
     },
     {
       "repo": "yushui2022/Moltskin-Browser",
@@ -613,15 +613,15 @@
     },
     {
       "repo": "HeyPuter/everything",
-      "starsToday": 1465
+      "starsToday": 1529
     },
     {
       "repo": "agegr/pi-web",
-      "starsToday": 196
+      "starsToday": 200
     },
     {
       "repo": "lusor-ai/lusor",
-      "starsToday": 46
+      "starsToday": 58
     }
   ],
   "monitored": [
@@ -638,13 +638,13 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 126490,
-      "forks": 11455,
+      "stars": 126962,
+      "forks": 11488,
       "issues": 293,
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "pushedLabel": "push há 3d",
-      "trendingStarsToday": 1925,
+      "pushedLabel": "push há 4d",
+      "trendingStarsToday": 1913,
       "score": 71,
       "social": [
         {
@@ -719,12 +719,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31702,
-      "forks": 3143,
-      "issues": 685,
+      "stars": 31706,
+      "forks": 3145,
+      "issues": 693,
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T14:06:15Z",
-      "pushedLabel": "push há 7h",
+      "pushedAt": "2026-12-28T02:11:12Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
