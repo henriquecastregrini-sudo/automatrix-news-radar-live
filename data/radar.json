@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T00:50:59.463Z",
-  "generatedLabel": "28 de dez. de 2026 · 21:50",
+  "generatedAt": "2026-12-29T04:36:11.326Z",
+  "generatedLabel": "29 de dez. de 2026 · 01:36",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -89,7 +89,7 @@
       "issues": 302,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
-      "pushedLabel": "push há 15h",
+      "pushedLabel": "push há 19h",
       "trendingStarsToday": 2232,
       "score": 78,
       "social": [
@@ -171,7 +171,7 @@
       "issues": 112,
       "language": "Python",
       "pushedAt": "2026-12-29T00:50:43Z",
-      "pushedLabel": "push há 0h",
+      "pushedLabel": "push há 4h",
       "trendingStarsToday": 1546,
       "score": 76,
       "social": [],
@@ -224,7 +224,7 @@
       "issues": 32,
       "language": "Python",
       "pushedAt": "2026-12-29T00:02:40Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 5h",
       "trendingStarsToday": 1853,
       "score": 75,
       "social": [],
@@ -277,7 +277,7 @@
       "issues": 12,
       "language": "Python",
       "pushedAt": "2026-12-28T13:38:02Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 15h",
       "trendingStarsToday": 1492,
       "score": 74,
       "social": [],
@@ -330,7 +330,7 @@
       "issues": 16,
       "language": "TypeScript",
       "pushedAt": "2026-12-28T22:49:51Z",
-      "pushedLabel": "push há 2h",
+      "pushedLabel": "push há 6h",
       "trendingStarsToday": 920,
       "score": 68,
       "social": [],
@@ -383,7 +383,7 @@
       "issues": 67,
       "language": "Rust",
       "pushedAt": "2026-12-28T11:16:17Z",
-      "pushedLabel": "push há 14h",
+      "pushedLabel": "push há 17h",
       "trendingStarsToday": 841,
       "score": 68,
       "social": [],
@@ -436,7 +436,7 @@
       "issues": 18,
       "language": "Python",
       "pushedAt": "2026-12-28T13:04:52Z",
-      "pushedLabel": "push há 12h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": 532,
       "score": 64,
       "social": [],
@@ -488,7 +488,7 @@
       "issues": 699,
       "language": "TypeScript",
       "pushedAt": "2026-12-28T14:08:13Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 14h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -520,6 +520,15 @@
   ],
   "news": [
     {
+      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+      "url": "https://news.ycombinator.com/item?id=51098368",
+      "relatedUrl": "https://buildwithchorus.com/review",
+      "points": 6,
+      "comments": 1,
+      "publishedAt": "2026-12-29T03:15:26Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "RedClaw, an open-source red team for AI agents",
       "url": "https://news.ycombinator.com/item?id=51093775",
       "relatedUrl": "https://github.com/1clawAI/redclaw",
@@ -544,15 +553,6 @@
       "points": 6,
       "comments": 1,
       "publishedAt": "2026-12-28T03:25:45Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "AI agents struggle when you change your mind",
-      "url": "https://news.ycombinator.com/item?id=51091134",
-      "relatedUrl": "https://arxiv.org/abs/2612.41016",
-      "points": 4,
-      "comments": 1,
-      "publishedAt": "2026-12-28T17:45:54Z",
       "source": "Hacker News official API"
     },
     {
@@ -639,7 +639,7 @@
       "issues": 302,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
-      "pushedLabel": "push há 15h",
+      "pushedLabel": "push há 19h",
       "trendingStarsToday": 2232,
       "score": 78,
       "social": [
@@ -720,7 +720,7 @@
       "issues": 699,
       "language": "TypeScript",
       "pushedAt": "2026-12-28T14:08:13Z",
-      "pushedLabel": "push há 11h",
+      "pushedLabel": "push há 14h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
