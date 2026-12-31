@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:32:28.048Z",
-  "generatedLabel": "31 de dez. de 2026 · 00:32",
+  "generatedAt": "2026-12-31T18:17:58.363Z",
+  "generatedLabel": "31 de dez. de 2026 · 15:17",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,245 +72,6 @@
   ],
   "repos": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "title": "Decepticon",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Autonomous Hacking Agent for Red Team",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32272,
-      "forks": 5677,
-      "issues": 105,
-      "language": "Python",
-      "pushedAt": "2026-12-31T03:31:01Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 2052,
-      "score": 76,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 2,1 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=BitterSecurity%20Decepticon%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Decepticon%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Decepticon%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "repo": "pbakaus/impeccable",
-      "title": "impeccable",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/pbakaus/impeccable",
-      "stars": 134137,
-      "forks": 8208,
-      "issues": 81,
-      "language": "Rust",
-      "pushedAt": "2026-12-29T15:40:39Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 1065,
-      "score": 76,
-      "social": [
-        {
-          "platform": "Reddit",
-          "label": "r/BestGitHubRepos · discussão nova sobre design de interfaces geradas por IA · votos não visíveis na checagem",
-          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wvg3vz/impeccable_is_a_design_language_that_actually/",
-          "publishedAt": "2026-10-02",
-          "verifiedAt": "03 OUT 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/pbakaus/impeccable",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1,1 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Reddit · r/BestGitHubRepos · discussão nova sobre design de interfaces geradas por IA · votos não visíveis na checagem",
-          "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1wvg3vz/impeccable_is_a_design_language_that_actually/",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=pbakaus%20impeccable%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=impeccable%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=impeccable%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "repo": "0x0funky/agent-sprite-forge",
-      "title": "agent-sprite-forge",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14970,
-      "forks": 1202,
-      "issues": 30,
-      "language": "Python",
-      "pushedAt": "2026-12-29T21:19:52Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 2326,
-      "score": 75,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 2,3 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=0x0funky%20agent-sprite-forge%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=agent-sprite-forge%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=agent-sprite-forge%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "title": "Hermes Agent",
-      "type": "Agente open-source",
-      "status": "Gravar agora",
-      "hook": "Enquanto todo mundo usa chatbot, esse agente open-source aprende a trabalhar com você.",
-      "thesis": "Agentes autônomos abertos desafiam o assistente fechado.",
-      "broll": [
-        "GitHub",
-        "terminal",
-        "tutorial",
-        "exemplos de automação"
-      ],
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278306,
-      "forks": 63959,
-      "issues": 57796,
-      "language": "Python",
-      "pushedAt": "2026-12-31T03:32:15Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 776,
-      "score": 75,
-      "social": [
-        {
-          "platform": "YouTube",
-          "label": "Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
-          "views": 225904,
-          "publishedAt": "2026-08-31",
-          "verifiedAt": "07 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/NousResearch/hermes-agent",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 776 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "YouTube · Metics Media · tutorial completo · 225k views · publicado 31 AGO",
-          "url": "https://www.youtube.com/watch?v=DYdvJCxWd6M",
-          "kind": "social"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=NousResearch%20hermes-agent%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Hermes%20Agent%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Hermes%20Agent%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "repo": "mattpocock/skills",
       "title": "Skills para agentes",
       "type": "Skills para agentes",
@@ -329,8 +90,8 @@
       "issues": 237,
       "language": "Shell",
       "pushedAt": "2026-12-28T16:13:44Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 1689,
+      "pushedLabel": "push há 3d",
+      "trendingStarsToday": 1482,
       "score": 73,
       "social": [
         {
@@ -383,7 +144,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,7 mil stars hoje",
+          "label": "GitHub Trending · 1,5 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -428,180 +189,60 @@
           "kind": "busca"
         }
       ],
-      "rank": 5
+      "rank": 1
     },
     {
-      "repo": "infiniflow/ragflow",
-      "title": "ragflow",
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "agent-sprite-forge",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 635 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "hook": "Este repositório ganhou 1,3 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/infiniflow/ragflow",
-      "stars": 97281,
-      "forks": 11921,
-      "issues": 678,
-      "language": "Go",
-      "pushedAt": "2026-12-31T03:30:50Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 635,
-      "score": 72,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/infiniflow/ragflow",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 635 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=infiniflow%20ragflow%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=ragflow%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=ragflow%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
-    },
-    {
-      "repo": "thisnick/agent-wechat",
-      "title": "agent-wechat",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Paused. Updates: thisnick.me/updates",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/thisnick/agent-wechat",
-      "stars": 5787,
-      "forks": 2347,
-      "issues": 82,
-      "language": "HTML",
-      "pushedAt": "2026-12-30T10:06:42Z",
-      "pushedLabel": "push há 17h",
-      "trendingStarsToday": 1024,
-      "score": 70,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/thisnick/agent-wechat",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 1 mil stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=thisnick%20agent-wechat%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=agent-wechat%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=agent-wechat%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 7
-    },
-    {
-      "repo": "coreyhaines31/marketingskills",
-      "title": "Marketing Skills",
-      "type": "Skills de marketing",
-      "status": "Gravar agora",
-      "hook": "Este repo transforma copy, SEO, CRO e analytics em habilidades reutilizáveis por agentes.",
-      "thesis": "Times de marketing estão começando a ser empacotados como infraestrutura para agentes.",
-      "broll": [
-        "diretório de skills",
-        "README",
-        "exemplos de copy e CRO",
-        "GitHub Trending"
-      ],
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 70038,
-      "forks": 10488,
-      "issues": 129,
-      "language": "JavaScript",
-      "pushedAt": "2026-12-29T08:53:44Z",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars": 14970,
+      "forks": 1202,
+      "issues": 30,
+      "language": "Python",
+      "pushedAt": "2026-12-29T21:19:52Z",
       "pushedLabel": "push há 2d",
-      "trendingStarsToday": 313,
-      "score": 67,
-      "social": [
-        {
-          "platform": "YouTube",
-          "label": "The Next New Thing · skills para Claude · 53,4k views · publicado 11 FEV",
-          "url": "https://www.youtube.com/watch?v=YajqB9RDdzI",
-          "views": 53450,
-          "publishedAt": "2026-02-11",
-          "verifiedAt": "08 SET 2026"
-        }
-      ],
-      "socialStatus": "somente referência histórica — sem prova social recente",
+      "trendingStarsToday": 1251,
+      "score": 73,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/coreyhaines31/marketingskills",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 313 stars hoje",
+          "label": "GitHub Trending · 1,3 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
-          "label": "YouTube · The Next New Thing · skills para Claude · 53,4k views · publicado 11 FEV",
-          "url": "https://www.youtube.com/watch?v=YajqB9RDdzI",
-          "kind": "social"
-        },
-        {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=coreyhaines31%20marketingskills%20AI",
+          "url": "https://www.youtube.com/results?search_query=0x0funky%20agent-sprite-forge%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=Marketing%20Skills%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=agent-sprite-forge%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=Marketing%20Skills%20AI",
+          "url": "https://www.tiktok.com/search?q=agent-sprite-forge%20AI",
           "kind": "busca"
         }
       ],
-      "rank": 8
+      "rank": 2
     },
     {
       "repo": "TencentCloud/TencentDB-Agent-Memory",
@@ -621,7 +262,7 @@
       "issues": 721,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T02:11:02Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -648,7 +289,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 3
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -724,7 +365,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 10
+      "rank": 4
     }
   ],
   "news": [
@@ -732,8 +373,8 @@
       "title": "Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0",
       "url": "https://news.ycombinator.com/item?id=51122024",
       "relatedUrl": "https://darklight1.substack.com/p/the-peoples-web-clawing-back-the",
-      "points": 6,
-      "comments": 3,
+      "points": 7,
+      "comments": 4,
       "publishedAt": "2026-12-30T18:15:16Z",
       "source": "Hacker News official API"
     },
@@ -747,90 +388,86 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://news.ycombinator.com/item?id=51102137",
-      "relatedUrl": "https://github.com/colombo-77/trapman",
-      "points": 190,
-      "comments": 52,
-      "publishedAt": "2026-12-29T11:30:35Z",
+      "title": "Why I'd Bet on Email over MCP for AI Agents",
+      "url": "https://news.ycombinator.com/item?id=51123833",
+      "relatedUrl": "https://deskofjim.com/blog/email/",
+      "points": 1,
+      "comments": 3,
+      "publishedAt": "2026-12-30T20:20:59Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://news.ycombinator.com/item?id=51106096",
-      "relatedUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "points": 45,
+      "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "url": "https://news.ycombinator.com/item?id=51114328",
+      "relatedUrl": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-30T04:22:46Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "FrostWire: BitTorrent Client for AI Agents",
+      "url": "https://news.ycombinator.com/item?id=51123756",
+      "relatedUrl": "https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/",
+      "points": 5,
       "comments": 0,
-      "publishedAt": "2026-12-29T16:35:56Z",
+      "publishedAt": "2026-12-30T20:15:45Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
-      "url": "https://news.ycombinator.com/item?id=51105024",
-      "relatedUrl": "https://agentnativeregistry.com/",
-      "points": 3,
-      "comments": 2,
-      "publishedAt": "2026-12-29T15:25:29Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
-      "url": "https://news.ycombinator.com/item?id=51104060",
-      "relatedUrl": "https://github.com/randomNinja64/NyoCoder",
-      "points": 3,
-      "comments": 2,
-      "publishedAt": "2026-12-29T14:20:05Z",
+      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+      "url": "https://news.ycombinator.com/item?id=51108296",
+      "relatedUrl": "https://github.com/Ixway-Labs/ixway",
+      "points": 6,
+      "comments": 1,
+      "publishedAt": "2026-12-29T19:07:27Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
-      "repo": "cursor/plugins",
-      "starsToday": 2574
-    },
-    {
       "repo": "0x0funky/agent-sprite-forge",
-      "starsToday": 2326
+      "starsToday": 1251
     },
     {
       "repo": "mattpocock/skills",
-      "starsToday": 1689
+      "starsToday": 1482
     },
     {
-      "repo": "OpenBMB/VoxCPM",
-      "starsToday": 495
-    },
-    {
-      "repo": "pbakaus/impeccable",
-      "starsToday": 1065
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "starsToday": 2052
-    },
-    {
-      "repo": "infiniflow/ragflow",
-      "starsToday": 635
-    },
-    {
-      "repo": "thisnick/agent-wechat",
-      "starsToday": 1024
-    },
-    {
-      "repo": "coreyhaines31/marketingskills",
-      "starsToday": 313
+      "repo": "KeygraphHQ/shannon",
+      "starsToday": 178
     },
     {
       "repo": "opendatalab/MinerU",
-      "starsToday": 403
+      "starsToday": 971
+    },
+    {
+      "repo": "soxoj/maigret",
+      "starsToday": 134
     },
     {
       "repo": "firecrawl/firecrawl",
-      "starsToday": 515
+      "starsToday": 1192
     },
     {
-      "repo": "obra/superpowers",
-      "starsToday": 541
+      "repo": "shinyobjectz/raea",
+      "starsToday": 430
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "starsToday": 22
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "starsToday": 403
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "starsToday": 1777
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "starsToday": 208
     }
   ],
   "monitored": [
@@ -852,7 +489,7 @@
       "issues": 721,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T02:11:02Z",
-      "pushedLabel": "push há 1h",
+      "pushedLabel": "push há 16h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -879,7 +516,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 9
+      "rank": 3
     },
     {
       "repo": "Panniantong/Agent-Reach",
@@ -955,7 +592,7 @@
           "kind": "busca"
         }
       ],
-      "rank": 10
+      "rank": 4
     }
   ]
 }
