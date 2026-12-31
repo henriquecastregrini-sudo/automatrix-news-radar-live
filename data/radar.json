@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:24:17.626Z",
-  "generatedLabel": "30 de dez. de 2026 · 20:24",
+  "generatedAt": "2026-12-31T03:32:28.048Z",
+  "generatedLabel": "31 de dez. de 2026 · 00:32",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -76,7 +76,7 @@
       "title": "Decepticon",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 2 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 2,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Autonomous Hacking Agent for Red Team",
       "broll": [
         "GitHub Trending",
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32018,
-      "forks": 5632,
+      "stars": 32272,
+      "forks": 5677,
       "issues": 105,
       "language": "Python",
-      "pushedAt": "2026-12-30T23:23:35Z",
+      "pushedAt": "2026-12-31T03:31:01Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 2028,
+      "trendingStarsToday": 2052,
       "score": 76,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -102,7 +102,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 2 mil stars hoje",
+          "label": "GitHub Trending · 2,1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 133963,
-      "forks": 8201,
+      "stars": 134137,
+      "forks": 8208,
       "issues": 81,
       "language": "Rust",
       "pushedAt": "2026-12-29T15:40:39Z",
-      "pushedLabel": "push há 1d",
-      "trendingStarsToday": 1077,
+      "pushedLabel": "push há 2d",
+      "trendingStarsToday": 1065,
       "score": 76,
       "social": [
         {
@@ -204,13 +204,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14723,
-      "forks": 1187,
-      "issues": 28,
+      "stars": 14970,
+      "forks": 1202,
+      "issues": 30,
       "language": "Python",
       "pushedAt": "2026-12-29T21:19:52Z",
       "pushedLabel": "push há 1d",
-      "trendingStarsToday": 2252,
+      "trendingStarsToday": 2326,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -257,13 +257,13 @@
         "exemplos de automação"
       ],
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278186,
-      "forks": 63947,
-      "issues": 58041,
+      "stars": 278306,
+      "forks": 63959,
+      "issues": 57796,
       "language": "Python",
-      "pushedAt": "2026-12-30T23:23:10Z",
+      "pushedAt": "2026-12-31T03:32:15Z",
       "pushedLabel": "push há 0h",
-      "trendingStarsToday": 779,
+      "trendingStarsToday": 776,
       "score": 75,
       "social": [
         {
@@ -283,7 +283,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 779 stars hoje",
+          "label": "GitHub Trending · 776 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -324,13 +324,13 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 362331,
-      "forks": 30635,
-      "issues": 234,
+      "stars": 362574,
+      "forks": 30658,
+      "issues": 237,
       "language": "Shell",
       "pushedAt": "2026-12-28T16:13:44Z",
       "pushedLabel": "push há 2d",
-      "trendingStarsToday": 1703,
+      "trendingStarsToday": 1689,
       "score": 73,
       "social": [
         {
@@ -435,7 +435,7 @@
       "title": "ragflow",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 626 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 635 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "broll": [
         "GitHub Trending",
@@ -444,13 +444,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/infiniflow/ragflow",
-      "stars": 97186,
-      "forks": 11915,
-      "issues": 675,
+      "stars": 97281,
+      "forks": 11921,
+      "issues": 678,
       "language": "Go",
-      "pushedAt": "2026-12-30T13:39:14Z",
-      "pushedLabel": "push há 10h",
-      "trendingStarsToday": 626,
+      "pushedAt": "2026-12-31T03:30:50Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 635,
       "score": 72,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -461,7 +461,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 626 stars hoje",
+          "label": "GitHub Trending · 635 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -488,7 +488,7 @@
       "title": "agent-wechat",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 978 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Paused. Updates: thisnick.me/updates",
       "broll": [
         "GitHub Trending",
@@ -497,13 +497,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/thisnick/agent-wechat",
-      "stars": 5770,
-      "forks": 2331,
+      "stars": 5787,
+      "forks": 2347,
       "issues": 82,
       "language": "HTML",
       "pushedAt": "2026-12-30T10:06:42Z",
-      "pushedLabel": "push há 13h",
-      "trendingStarsToday": 978,
+      "pushedLabel": "push há 17h",
+      "trendingStarsToday": 1024,
       "score": 70,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -514,7 +514,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 978 stars hoje",
+          "label": "GitHub Trending · 1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -550,14 +550,14 @@
         "GitHub Trending"
       ],
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 69896,
-      "forks": 10481,
+      "stars": 70038,
+      "forks": 10488,
       "issues": 129,
       "language": "JavaScript",
       "pushedAt": "2026-12-29T08:53:44Z",
       "pushedLabel": "push há 2d",
-      "trendingStarsToday": 409,
-      "score": 69,
+      "trendingStarsToday": 313,
+      "score": 67,
       "social": [
         {
           "platform": "YouTube",
@@ -576,7 +576,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 409 stars hoje",
+          "label": "GitHub Trending · 313 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -616,12 +616,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31755,
-      "forks": 3146,
-      "issues": 717,
+      "stars": 31756,
+      "forks": 3147,
+      "issues": 721,
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T14:08:06Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-31T02:11:02Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -663,9 +663,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 131232,
-      "forks": 11766,
-      "issues": 328,
+      "stars": 131324,
+      "forks": 11774,
+      "issues": 329,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
       "pushedLabel": "push há 3d",
@@ -738,21 +738,21 @@
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://news.ycombinator.com/item?id=51102137",
-      "relatedUrl": "https://github.com/colombo-77/trapman",
-      "points": 189,
-      "comments": 49,
-      "publishedAt": "2026-12-29T11:30:35Z",
+      "title": "Maybe that AI wedding that scared everyone wasn't such a bad thing?",
+      "url": "https://news.ycombinator.com/item?id=51123190",
+      "relatedUrl": "https://www.cnn.com/2026/12/30/business/openai-agents-marriage-daughter-analysis",
+      "points": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-30T19:39:36Z",
       "source": "Hacker News official API"
     },
     {
-      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
-      "url": "https://news.ycombinator.com/item?id=51098368",
-      "relatedUrl": "https://buildwithchorus.com/review",
-      "points": 77,
-      "comments": 1,
-      "publishedAt": "2026-12-29T03:15:26Z",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://news.ycombinator.com/item?id=51102137",
+      "relatedUrl": "https://github.com/colombo-77/trapman",
+      "points": 190,
+      "comments": 52,
+      "publishedAt": "2026-12-29T11:30:35Z",
       "source": "Hacker News official API"
     },
     {
@@ -786,51 +786,51 @@
   "trending": [
     {
       "repo": "cursor/plugins",
-      "starsToday": 2631
+      "starsToday": 2574
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
-      "starsToday": 2252
+      "starsToday": 2326
     },
     {
       "repo": "mattpocock/skills",
-      "starsToday": 1703
+      "starsToday": 1689
     },
     {
       "repo": "OpenBMB/VoxCPM",
-      "starsToday": 487
+      "starsToday": 495
     },
     {
       "repo": "pbakaus/impeccable",
-      "starsToday": 1077
+      "starsToday": 1065
     },
     {
       "repo": "BitterSecurity/Decepticon",
-      "starsToday": 2028
+      "starsToday": 2052
     },
     {
       "repo": "infiniflow/ragflow",
-      "starsToday": 626
+      "starsToday": 635
     },
     {
       "repo": "thisnick/agent-wechat",
-      "starsToday": 978
+      "starsToday": 1024
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "starsToday": 409
+      "starsToday": 313
     },
     {
       "repo": "opendatalab/MinerU",
-      "starsToday": 487
+      "starsToday": 403
     },
     {
       "repo": "firecrawl/firecrawl",
-      "starsToday": 504
+      "starsToday": 515
     },
     {
       "repo": "obra/superpowers",
-      "starsToday": 580
+      "starsToday": 541
     }
   ],
   "monitored": [
@@ -847,12 +847,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31755,
-      "forks": 3146,
-      "issues": 717,
+      "stars": 31756,
+      "forks": 3147,
+      "issues": 721,
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T14:08:06Z",
-      "pushedLabel": "push há 9h",
+      "pushedAt": "2026-12-31T02:11:02Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -894,9 +894,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 131232,
-      "forks": 11766,
-      "issues": 328,
+      "stars": 131324,
+      "forks": 11774,
+      "issues": 329,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
       "pushedLabel": "push há 3d",
