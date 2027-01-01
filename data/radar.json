@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T22:28:15.335Z",
-  "generatedLabel": "31 de dez. de 2026 · 19:28",
+  "generatedAt": "2027-01-01T03:40:43.317Z",
+  "generatedLabel": "1 de jan. de 2027 · 00:40",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -85,13 +85,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 227295,
-      "forks": 11850,
-      "issues": 1296,
+      "stars": 227460,
+      "forks": 11860,
+      "issues": 1299,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T20:42:32Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 1192,
+      "pushedLabel": "push há 7h",
+      "trendingStarsToday": 1189,
       "score": 78,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -129,7 +129,7 @@
       "title": "MinerU",
       "type": "Novo no GitHub Trending",
       "status": "Gravar agora",
-      "hook": "Este repositório ganhou 971 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 968 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "broll": [
         "GitHub Trending",
@@ -138,13 +138,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 90518,
-      "forks": 7269,
+      "stars": 90665,
+      "forks": 7275,
       "issues": 14,
       "language": "Python",
-      "pushedAt": "2026-12-31T21:19:20Z",
-      "pushedLabel": "push há 1h",
-      "trendingStarsToday": 971,
+      "pushedAt": "2027-01-01T03:23:47Z",
+      "pushedLabel": "push há 0h",
+      "trendingStarsToday": 968,
       "score": 75,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -155,7 +155,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 971 stars hoje",
+          "label": "GitHub Trending · 968 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -191,13 +191,13 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 363541,
-      "forks": 30736,
-      "issues": 248,
+      "stars": 363699,
+      "forks": 30755,
+      "issues": 249,
       "language": "Shell",
       "pushedAt": "2026-12-28T16:13:44Z",
       "pushedLabel": "push há 3d",
-      "trendingStarsToday": 1482,
+      "trendingStarsToday": 1489,
       "score": 73,
       "social": [
         {
@@ -311,13 +311,13 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 15888,
-      "forks": 1288,
+      "stars": 16049,
+      "forks": 1304,
       "issues": 7,
       "language": "Python",
       "pushedAt": "2026-12-31T19:33:36Z",
-      "pushedLabel": "push há 3h",
-      "trendingStarsToday": 1251,
+      "pushedLabel": "push há 8h",
+      "trendingStarsToday": 1260,
       "score": 73,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
@@ -355,7 +355,7 @@
       "title": "raea",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 430 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 318 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "broll": [
         "GitHub Trending",
@@ -364,14 +364,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/shinyobjectz/raea",
-      "stars": 9471,
-      "forks": 682,
-      "issues": 20,
+      "stars": 9683,
+      "forks": 692,
+      "issues": 25,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T16:31:02Z",
-      "pushedLabel": "push há 6h",
-      "trendingStarsToday": 430,
-      "score": 65,
+      "pushedAt": "2026-12-31T22:55:41Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 318,
+      "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -381,7 +381,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 430 stars hoje",
+          "label": "GitHub Trending · 318 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -408,7 +408,7 @@
       "title": "shannon",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 178 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 207 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "broll": [
         "GitHub Trending",
@@ -417,14 +417,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/KeygraphHQ/shannon",
-      "stars": 55963,
-      "forks": 6605,
-      "issues": 31,
+      "stars": 56048,
+      "forks": 6616,
+      "issues": 32,
       "language": "TypeScript",
       "pushedAt": "2026-12-30T20:22:47Z",
       "pushedLabel": "push há 1d",
-      "trendingStarsToday": 178,
-      "score": 63,
+      "trendingStarsToday": 207,
+      "score": 64,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -434,7 +434,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 178 stars hoje",
+          "label": "GitHub Trending · 207 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -461,7 +461,7 @@
       "title": "maigret",
       "type": "Novo no GitHub Trending",
       "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 134 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "hook": "Este repositório ganhou 152 estrelas hoje e entrou no radar dos desenvolvedores.",
       "thesis": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "broll": [
         "GitHub Trending",
@@ -470,14 +470,14 @@
         "histórico do projeto"
       ],
       "url": "https://github.com/soxoj/maigret",
-      "stars": 42877,
-      "forks": 3572,
-      "issues": 84,
+      "stars": 43021,
+      "forks": 3579,
+      "issues": 99,
       "language": "Python",
       "pushedAt": "2026-12-31T11:01:45Z",
-      "pushedLabel": "push há 11h",
-      "trendingStarsToday": 134,
-      "score": 60,
+      "pushedLabel": "push há 17h",
+      "trendingStarsToday": 152,
+      "score": 61,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
@@ -487,7 +487,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 134 stars hoje",
+          "label": "GitHub Trending · 152 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -523,11 +523,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31771,
-      "forks": 3150,
-      "issues": 733,
+      "forks": 3151,
+      "issues": 734,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T14:07:36Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2027-01-01T02:10:49Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -569,8 +569,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 131754,
-      "forks": 11822,
+      "stars": 131815,
+      "forks": 11828,
       "issues": 337,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
@@ -635,12 +635,21 @@
   ],
   "news": [
     {
-      "title": "Them AI: The first network of autonomous agents for people and business",
-      "url": "https://news.ycombinator.com/item?id=51133447",
-      "relatedUrl": "https://usethem.ai/",
-      "points": 4,
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://news.ycombinator.com/item?id=51141363",
+      "relatedUrl": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "points": 12,
       "comments": 0,
-      "publishedAt": "2026-12-31T14:45:05Z",
+      "publishedAt": "2027-01-01T01:24:45Z",
+      "source": "Hacker News official API"
+    },
+    {
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://news.ycombinator.com/item?id=51140342",
+      "relatedUrl": "https://arxiv.org/abs/2612.48240",
+      "points": 5,
+      "comments": 0,
+      "publishedAt": "2026-12-31T23:42:34Z",
       "source": "Hacker News official API"
     },
     {
@@ -678,61 +687,52 @@
       "comments": 2,
       "publishedAt": "2026-12-30T04:22:46Z",
       "source": "Hacker News official API"
-    },
-    {
-      "title": "FrostWire: BitTorrent Client for AI Agents",
-      "url": "https://news.ycombinator.com/item?id=51123756",
-      "relatedUrl": "https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/",
-      "points": 5,
-      "comments": 0,
-      "publishedAt": "2026-12-30T20:15:45Z",
-      "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "0x0funky/agent-sprite-forge",
-      "starsToday": 1251
+      "starsToday": 1260
     },
     {
       "repo": "mattpocock/skills",
-      "starsToday": 1482
+      "starsToday": 1489
     },
     {
       "repo": "KeygraphHQ/shannon",
-      "starsToday": 178
+      "starsToday": 207
     },
     {
       "repo": "opendatalab/MinerU",
-      "starsToday": 971
+      "starsToday": 968
     },
     {
       "repo": "soxoj/maigret",
-      "starsToday": 134
+      "starsToday": 152
     },
     {
       "repo": "firecrawl/firecrawl",
-      "starsToday": 1192
+      "starsToday": 1189
     },
     {
       "repo": "shinyobjectz/raea",
-      "starsToday": 430
+      "starsToday": 318
     },
     {
       "repo": "hatchet-dev/hatchet",
-      "starsToday": 22
+      "starsToday": 35
     },
     {
       "repo": "bytedance/deer-flow",
-      "starsToday": 403
+      "starsToday": 376
     },
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
-      "starsToday": 1777
+      "starsToday": 1774
     },
     {
       "repo": "OpenBMB/MiniCPM-o",
-      "starsToday": 208
+      "starsToday": 213
     }
   ],
   "monitored": [
@@ -750,11 +750,11 @@
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "stars": 31771,
-      "forks": 3150,
-      "issues": 733,
+      "forks": 3151,
+      "issues": 734,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T14:07:36Z",
-      "pushedLabel": "push há 8h",
+      "pushedAt": "2027-01-01T02:10:49Z",
+      "pushedLabel": "push há 1h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -796,8 +796,8 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 131754,
-      "forks": 11822,
+      "stars": 131815,
+      "forks": 11828,
       "issues": 337,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
