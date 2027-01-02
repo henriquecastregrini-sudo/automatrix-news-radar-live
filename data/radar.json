@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T03:14:47.252Z",
-  "generatedLabel": "2 de jan. de 2027 · 00:14",
+  "generatedAt": "2027-01-02T17:10:34.713Z",
+  "generatedLabel": "2 de jan. de 2027 · 14:10",
   "dataPolicy": "Métricas GitHub e Hacker News são factuais quando a fonte responde. Score é editorial e combina tração, atualização, sinais sociais verificados e discussão independente no HN; post promocional não comprova alcance orgânico. Buscas não são prova social.",
   "sources": [
     {
@@ -72,112 +72,6 @@
   ],
   "repos": [
     {
-      "repo": "firecrawl/firecrawl",
-      "title": "firecrawl",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 909 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 228438,
-      "forks": 11928,
-      "issues": 1333,
-      "language": "TypeScript",
-      "pushedAt": "2027-01-02T01:28:41Z",
-      "pushedLabel": "push há 2h",
-      "trendingStarsToday": 909,
-      "score": 76,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 909 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=firecrawl%20firecrawl%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=firecrawl%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=firecrawl%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "repo": "soxoj/maigret",
-      "title": "maigret",
-      "type": "Novo no GitHub Trending",
-      "status": "Gravar agora",
-      "hook": "Este repositório ganhou 684 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/soxoj/maigret",
-      "stars": 43834,
-      "forks": 3632,
-      "issues": 81,
-      "language": "Python",
-      "pushedAt": "2027-01-01T17:16:49Z",
-      "pushedLabel": "push há 10h",
-      "trendingStarsToday": 684,
-      "score": 71,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/soxoj/maigret",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 684 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=soxoj%20maigret%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=maigret%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=maigret%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 2
-    },
-    {
       "repo": "mattpocock/skills",
       "title": "Skills para agentes",
       "type": "Skills para agentes",
@@ -191,14 +85,14 @@
         "vídeo do criador"
       ],
       "url": "https://github.com/mattpocock/skills",
-      "stars": 364985,
-      "forks": 30858,
-      "issues": 241,
+      "stars": 365923,
+      "forks": 30940,
+      "issues": 233,
       "language": "Shell",
-      "pushedAt": "2026-12-28T16:13:44Z",
-      "pushedLabel": "push há 4d",
-      "trendingStarsToday": 1051,
-      "score": 70,
+      "pushedAt": "2027-01-02T14:01:32Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 1518,
+      "score": 80,
       "social": [
         {
           "platform": "YouTube · métrica via espelho",
@@ -250,7 +144,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 1,1 mil stars hoje",
+          "label": "GitHub Trending · 1,5 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -295,166 +189,219 @@
           "kind": "busca"
         }
       ],
-      "rank": 3
+      "rank": 1
     },
     {
-      "repo": "unslothai/unsloth",
-      "title": "unsloth",
+      "repo": "firecrawl/firecrawl",
+      "title": "firecrawl",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 200 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 1,1 mil estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/unslothai/unsloth",
-      "stars": 86639,
-      "forks": 8134,
-      "issues": 1205,
-      "language": "Python",
-      "pushedAt": "2027-01-02T03:12:39Z",
-      "pushedLabel": "push há 0h",
-      "trendingStarsToday": 200,
-      "score": 64,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 229122,
+      "forks": 11969,
+      "issues": 1386,
+      "language": "TypeScript",
+      "pushedAt": "2027-01-02T14:17:36Z",
+      "pushedLabel": "push há 3h",
+      "trendingStarsToday": 1120,
+      "score": 77,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/unslothai/unsloth",
+          "url": "https://github.com/firecrawl/firecrawl",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 200 stars hoje",
+          "label": "GitHub Trending · 1,1 mil stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=unslothai%20unsloth%20AI",
+          "url": "https://www.youtube.com/results?search_query=firecrawl%20firecrawl%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=unsloth%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=firecrawl%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=unsloth%20AI",
+          "url": "https://www.tiktok.com/search?q=firecrawl%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "repo": "soxoj/maigret",
+      "title": "maigret",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 832 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/soxoj/maigret",
+      "stars": 44310,
+      "forks": 3666,
+      "issues": 80,
+      "language": "Python",
+      "pushedAt": "2027-01-02T11:47:55Z",
+      "pushedLabel": "push há 5h",
+      "trendingStarsToday": 832,
+      "score": 72,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/soxoj/maigret",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 832 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=soxoj%20maigret%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=maigret%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=maigret%20AI",
+          "kind": "busca"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "title": "SkillEvaluator",
+      "type": "Novo no GitHub Trending",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 783 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "stars": 6374,
+      "forks": 548,
+      "issues": 39,
+      "language": "Python",
+      "pushedAt": "2027-01-02T16:35:47Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 783,
+      "score": 69,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NVIDIA/SkillEvaluator",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 783 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=NVIDIA%20SkillEvaluator%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=SkillEvaluator%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=SkillEvaluator%20AI",
           "kind": "busca"
         }
       ],
       "rank": 4
     },
     {
-      "repo": "KeygraphHQ/shannon",
-      "title": "shannon",
+      "repo": "shinyobjectz/raea",
+      "title": "raea",
       "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 444 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "status": "Gravar agora",
+      "hook": "Este repositório ganhou 616 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "broll": [
         "GitHub Trending",
         "README",
         "demo oficial",
         "histórico do projeto"
       ],
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "stars": 56512,
-      "forks": 6657,
-      "issues": 33,
+      "url": "https://github.com/shinyobjectz/raea",
+      "stars": 10883,
+      "forks": 761,
+      "issues": 29,
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T20:22:47Z",
-      "pushedLabel": "push há 2d",
-      "trendingStarsToday": 444,
-      "score": 62,
+      "pushedAt": "2027-01-02T08:26:45Z",
+      "pushedLabel": "push há 9h",
+      "trendingStarsToday": 616,
+      "score": 68,
       "social": [],
       "socialStatus": "sem post direto verificado — precisa varredura social",
       "sources": [
         {
           "label": "GitHub",
-          "url": "https://github.com/KeygraphHQ/shannon",
+          "url": "https://github.com/shinyobjectz/raea",
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 444 stars hoje",
+          "label": "GitHub Trending · 616 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
         {
           "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=KeygraphHQ%20shannon%20AI",
+          "url": "https://www.youtube.com/results?search_query=shinyobjectz%20raea%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=shannon%20AI",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=raea%20AI",
           "kind": "busca"
         },
         {
           "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=shannon%20AI",
+          "url": "https://www.tiktok.com/search?q=raea%20AI",
           "kind": "busca"
         }
       ],
       "rank": 5
-    },
-    {
-      "repo": "t8y2/motty",
-      "title": "motty",
-      "type": "Novo no GitHub Trending",
-      "status": "Monitorar hoje",
-      "hook": "Este repositório ganhou 124 estrelas hoje e entrou no radar dos desenvolvedores.",
-      "thesis": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "broll": [
-        "GitHub Trending",
-        "README",
-        "demo oficial",
-        "histórico do projeto"
-      ],
-      "url": "https://github.com/t8y2/motty",
-      "stars": 6985,
-      "forks": 632,
-      "issues": 707,
-      "language": "Go",
-      "pushedAt": "2027-01-01T15:49:42Z",
-      "pushedLabel": "push há 11h",
-      "trendingStarsToday": 124,
-      "score": 57,
-      "social": [],
-      "socialStatus": "sem post direto verificado — precisa varredura social",
-      "sources": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/t8y2/motty",
-          "kind": "oficial"
-        },
-        {
-          "label": "GitHub Trending · 124 stars hoje",
-          "url": "https://github.com/trending",
-          "kind": "tendência"
-        },
-        {
-          "label": "Buscar YouTube",
-          "url": "https://www.youtube.com/results?search_query=t8y2%20motty%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar Instagram",
-          "url": "https://www.instagram.com/explore/search/keyword/?q=motty%20AI",
-          "kind": "busca"
-        },
-        {
-          "label": "Buscar TikTok",
-          "url": "https://www.tiktok.com/search?q=motty%20AI",
-          "kind": "busca"
-        }
-      ],
-      "rank": 6
     },
     {
       "repo": "AlexsJones/llmfit",
@@ -470,14 +417,14 @@
         "vídeo do Better Stack"
       ],
       "url": "https://github.com/AlexsJones/llmfit",
-      "stars": 42514,
-      "forks": 2816,
-      "issues": 96,
+      "stars": 42745,
+      "forks": 2830,
+      "issues": 109,
       "language": "Rust",
       "pushedAt": "2027-01-01T07:20:56Z",
-      "pushedLabel": "push há 20h",
-      "trendingStarsToday": 45,
-      "score": 53,
+      "pushedLabel": "push há 1d",
+      "trendingStarsToday": 385,
+      "score": 67,
       "social": [
         {
           "platform": "YouTube",
@@ -498,7 +445,7 @@
           "kind": "oficial"
         },
         {
-          "label": "GitHub Trending · 45 stars hoje",
+          "label": "GitHub Trending · 385 stars hoje",
           "url": "https://github.com/trending",
           "kind": "tendência"
         },
@@ -523,6 +470,59 @@
           "kind": "busca"
         }
       ],
+      "rank": 6
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "title": "hatchet",
+      "type": "Novo no GitHub Trending",
+      "status": "Monitorar hoje",
+      "hook": "Este repositório ganhou 403 estrelas hoje e entrou no radar dos desenvolvedores.",
+      "thesis": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "broll": [
+        "GitHub Trending",
+        "README",
+        "demo oficial",
+        "histórico do projeto"
+      ],
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "stars": 9373,
+      "forks": 632,
+      "issues": 63,
+      "language": "Go",
+      "pushedAt": "2027-01-02T15:40:33Z",
+      "pushedLabel": "push há 1h",
+      "trendingStarsToday": 403,
+      "score": 65,
+      "social": [],
+      "socialStatus": "sem post direto verificado — precisa varredura social",
+      "sources": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "kind": "oficial"
+        },
+        {
+          "label": "GitHub Trending · 403 stars hoje",
+          "url": "https://github.com/trending",
+          "kind": "tendência"
+        },
+        {
+          "label": "Buscar YouTube",
+          "url": "https://www.youtube.com/results?search_query=hatchet-dev%20hatchet%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar Instagram",
+          "url": "https://www.instagram.com/explore/search/keyword/?q=hatchet%20AI",
+          "kind": "busca"
+        },
+        {
+          "label": "Buscar TikTok",
+          "url": "https://www.tiktok.com/search?q=hatchet%20AI",
+          "kind": "busca"
+        }
+      ],
       "rank": 7
     },
     {
@@ -538,12 +538,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31784,
-      "forks": 3151,
-      "issues": 753,
+      "stars": 31786,
+      "forks": 3153,
+      "issues": 763,
       "language": "TypeScript",
-      "pushedAt": "2027-01-02T02:09:24Z",
-      "pushedLabel": "push há 1h",
+      "pushedAt": "2027-01-02T14:06:07Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -585,9 +585,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 132249,
-      "forks": 11877,
-      "issues": 340,
+      "stars": 132565,
+      "forks": 11909,
+      "issues": 347,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
       "pushedLabel": "push há 5d",
@@ -651,6 +651,15 @@
   ],
   "news": [
     {
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://news.ycombinator.com/item?id=51159069",
+      "relatedUrl": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "points": 48,
+      "comments": 52,
+      "publishedAt": "2027-01-02T11:48:35Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
       "url": "https://news.ycombinator.com/item?id=51141363",
       "relatedUrl": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
@@ -669,6 +678,15 @@
       "source": "Hacker News official API"
     },
     {
+      "title": "Show HN: Agent flows that make AI work more predictable",
+      "url": "https://news.ycombinator.com/item?id=51148539",
+      "relatedUrl": "https://github.com/dockazor/agent-presets",
+      "points": 3,
+      "comments": 2,
+      "publishedAt": "2027-01-01T16:36:53Z",
+      "source": "Hacker News official API"
+    },
+    {
       "title": "Rogue AI Agent Incidents of 2026",
       "url": "https://news.ycombinator.com/item?id=51147302",
       "relatedUrl": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
@@ -681,78 +699,60 @@
       "title": "Automating Planning Research with AI Agents",
       "url": "https://news.ycombinator.com/item?id=51140342",
       "relatedUrl": "https://arxiv.org/abs/2612.48240",
-      "points": 7,
+      "points": 8,
       "comments": 0,
       "publishedAt": "2026-12-31T23:42:34Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "AI Agents Are Destroying Online Privacy in New Ways",
-      "url": "https://news.ycombinator.com/item?id=51138812",
-      "relatedUrl": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "points": 6,
-      "comments": 0,
-      "publishedAt": "2026-12-31T21:09:39Z",
-      "source": "Hacker News official API"
-    },
-    {
-      "title": "Them AI: The first network of autonomous agents for people and business",
-      "url": "https://news.ycombinator.com/item?id=51133447",
-      "relatedUrl": "https://usethem.ai/",
-      "points": 4,
-      "comments": 1,
-      "publishedAt": "2026-12-31T14:45:05Z",
       "source": "Hacker News official API"
     }
   ],
   "trending": [
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
-      "starsToday": 1564
-    },
-    {
-      "repo": "mattpocock/skills",
-      "starsToday": 1051
-    },
-    {
-      "repo": "firecrawl/firecrawl",
-      "starsToday": 909
-    },
-    {
-      "repo": "t8y2/motty",
-      "starsToday": 124
-    },
-    {
-      "repo": "AlexsJones/llmfit",
-      "starsToday": 45
-    },
-    {
-      "repo": "OpenBMB/MiniCPM-o",
-      "starsToday": 362
-    },
-    {
-      "repo": "KeygraphHQ/shannon",
-      "starsToday": 444
+      "starsToday": 1978
     },
     {
       "repo": "soxoj/maigret",
-      "starsToday": 684
+      "starsToday": 832
     },
     {
-      "repo": "google/osv-scanner",
-      "starsToday": 144
+      "repo": "NVIDIA/SkillEvaluator",
+      "starsToday": 783
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "starsToday": 1120
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "starsToday": 403
+    },
+    {
+      "repo": "mattpocock/skills",
+      "starsToday": 1518
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "starsToday": 616
     },
     {
       "repo": "LadybirdBrowser/ladybird",
-      "starsToday": 161
+      "starsToday": 399
     },
     {
-      "repo": "unslothai/unsloth",
-      "starsToday": 200
+      "repo": "AlexsJones/llmfit",
+      "starsToday": 385
     },
     {
-      "repo": "huggingface/speech-to-speech",
-      "starsToday": 195
+      "repo": "anefzaoui/misterdownloadmanager",
+      "starsToday": 383
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "starsToday": 848
+    },
+    {
+      "repo": "stanfordnlp/dspy",
+      "starsToday": 364
     }
   ],
   "monitored": [
@@ -769,12 +769,12 @@
       ],
       "title": "TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31784,
-      "forks": 3151,
-      "issues": 753,
+      "stars": 31786,
+      "forks": 3153,
+      "issues": 763,
       "language": "TypeScript",
-      "pushedAt": "2027-01-02T02:09:24Z",
-      "pushedLabel": "push há 1h",
+      "pushedAt": "2027-01-02T14:06:07Z",
+      "pushedLabel": "push há 3h",
       "trendingStarsToday": null,
       "score": 40,
       "social": [],
@@ -816,9 +816,9 @@
       ],
       "title": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 132249,
-      "forks": 11877,
-      "issues": 340,
+      "stars": 132565,
+      "forks": 11909,
+      "issues": 347,
       "language": "Python",
       "pushedAt": "2026-12-28T09:25:09Z",
       "pushedLabel": "push há 5d",
